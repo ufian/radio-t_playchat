@@ -1,0 +1,5341 @@
+{
+  "chat": [
+    {
+      "id": "65d60ca51920bff1318369e3",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Sergey Maksimenko",
+      "datetime": 1511634151,
+      "text": "News!"
+    },
+    {
+      "id": "65d60ca51920bff1318369e4",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511634155,
+      "text": "\u003cul\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"http://www.businessinsider.com/iphone-x-negative-review-2017-11\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eI\u0026#39;ve been using my iPhone X for nearly a month, and I\u0026#39;ve decided I hate it\u003c/a\u003e 2017-11-24\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"http://www.opennet.ru/opennews/art.shtml?num=47596\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eOpenNews: Анализ степени дублирования кода на GitHub\u003c/a\u003e 2017-11-25\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"http://www.opennet.ru/opennews/art.shtml?num=47586\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eOpenNews: GitHub добавил средства информирования об уязвимостях в репозиториях\u003c/a\u003e 2017-11-18\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"https://windsooon.github.io/2017/11/23/Why%20we%20never%20thank%20open%20source%20maintainers/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eWhy we never thank open source maintainers · Tech blog of Unicooo\u003c/a\u003e 2017-11-24\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"https://stationx.rocks/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eStation X Linux Machines\u003c/a\u003e 2017-11-23\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003e\u003ca href=\"https://news.radio-t.com\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eвсе новости и темы\u003c/a\u003e\u003c/strong\u003e\u003c/li\u003e\n\u003c/ul\u003e"
+    },
+    {
+      "id": "65d60ca51920bff1318369e5",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Sergey Maksimenko",
+      "datetime": 1511634213,
+      "text": "Айфон походу не отпускает"
+    },
+    {
+      "id": "65d60ca51920bff1318369e6",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Umputun",
+      "datetime": 1511639220,
+      "text": "ping"
+    },
+    {
+      "id": "65d60ca51920bff1318369e7",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511639221,
+      "text": "\u003cem\u003epong\u003c/em\u003e"
+    },
+    {
+      "id": "65d60ca51920bff1318369e8",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511639321,
+      "text": "Привет всем"
+    },
+    {
+      "id": "65d60ca51920bff1318369e9",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511639322,
+      "text": "\u003cstrong\u003ehello 💬\u003c/strong\u003e  Привет!"
+    },
+    {
+      "id": "65d60ca51920bff1318369ea",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "TigerShot89",
+      "datetime": 1511639443,
+      "text": "ping"
+    },
+    {
+      "id": "65d60ca51920bff1318369eb",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511639445,
+      "text": "\u003cem\u003epong\u003c/em\u003e"
+    },
+    {
+      "id": "65d60ca51920bff1318369ec",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511639457,
+      "text": "Бобук!"
+    },
+    {
+      "id": "65d60ca51920bff1318369ed",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511639458,
+      "text": "\u003cstrong\u003etweet-bot 💬\u003c/strong\u003e  \u003ca href=\"https://twitter.com/bobuk/status/934160325947088896\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://twitter.com/bobuk/status/934160325947088896\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff1318369ee",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511639679,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e что делать? Бросила девушка с которой прожил 6 лет. Она всегда хотела за муж за меня. Когда она ушла - позвал замуж, отказалась ( Как это все пережить теперь ?"
+    },
+    {
+      "id": "65d60ca51920bff1318369ef",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511639680,
+      "text": "\u003cstrong\u003ebrackets-bot 💬\u003c/strong\u003e  )\u003cbr/\u003eЗакрывай скобки, \u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e !!!"
+    },
+    {
+      "id": "65d60ca51920bff1318369f0",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "thoewr",
+      "datetime": 1511639686,
+      "text": "shodan.io продают премиум за $5 вместо 49"
+    },
+    {
+      "id": "65d60ca51920bff1318369f1",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511639687,
+      "text": "\u003cstrong\u003emoney-bot 💬\u003c/strong\u003e  \u003cstrong\u003e_thoewr\u003cem\u003etwitter\u003c/em\u003e\u003c/strong\u003e упомянул 5 USD\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth style=\"text-align:center\"\u003eUSD\u003c/th\u003e\n\u003cth style=\"text-align:center\"\u003e5\u003c/th\u003e\n\u003cth style=\"text-align:center\"\u003eКурсы\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eEUR\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e4.19\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e0.84\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eUAH\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e134.45\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e26.89\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eRUB\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e291.84\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e58.37\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eBYN\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e10\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e2.00\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eBTC\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e0\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e0.00\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e"
+    },
+    {
+      "id": "65d60ca51920bff1318369f8",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511639780,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e а цель у вас девушку вернуть или новую найти?"
+    },
+    {
+      "id": "65d60ca51920bff1318369f9",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511639959,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e цель - не сойти с ума и вер комья а комфортное состояние"
+    },
+    {
+      "id": "65d60ca51920bff1318369fa",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511639970,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e пей."
+    },
+    {
+      "id": "65d60ca51920bff1318369fb",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511639990,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e вам срочно нада других девушек тогда"
+    },
+    {
+      "id": "65d60ca51920bff1318369fc",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1511640004,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e делать выводы"
+    },
+    {
+      "id": "65d60ca51920bff1318369fd",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640009,
+      "text": "я бы для поднятия самооценки в стрип бар пошел бы"
+    },
+    {
+      "id": "65d60ca51920bff1318369fe",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511640030,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e такой совет работает только от близких друзей + требует срочных мер )"
+    },
+    {
+      "id": "65d60ca51920bff1318369ff",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1511640051,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e Там не самооценка поднимается, другие части тела скорее"
+    },
+    {
+      "id": "65d60ca51920bff131836a00",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640054,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"jnesspro\" class=\"mention\"\u003e@jnesspro\u003c/span\u003e да((("
+    },
+    {
+      "id": "65d60ca51920bff131836a01",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511640055,
+      "text": "\u003cstrong\u003ebrackets-bot 💬\u003c/strong\u003e  )))\u003cbr/\u003eЗакрывай скобки, \u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e !!!"
+    },
+    {
+      "id": "65d60ca51920bff131836a02",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "grn-it",
+      "datetime": 1511640059,
+      "text": "Наконец то подкаст про аниме начинается"
+    },
+    {
+      "id": "65d60ca51920bff131836a03",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511640067,
+      "text": "Да у меня походу радио-Т самое близкое что есть, после девушки )"
+    },
+    {
+      "id": "65d60ca51920bff131836a04",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640095,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e вообще мой вам совет если хотите девушку вернуть игнорьте ее но не в смысле удалите а в смысле спокойно все воспринимайте"
+    },
+    {
+      "id": "65d60ca51920bff131836a05",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640114,
+      "text": "типо скажите что друзьями хотите остаться и все понимаете"
+    },
+    {
+      "id": "65d60ca51920bff131836a06",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511640116,
+      "text": "1BTC"
+    },
+    {
+      "id": "65d60ca51920bff131836a07",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511640117,
+      "text": "\u003cstrong\u003emoney-bot 💬\u003c/strong\u003e  \u003cstrong\u003e\u003cem\u003eSvolentin\u003c/em\u003e\u003c/strong\u003e упомянул 1 BTC\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth style=\"text-align:center\"\u003eBTC\u003c/th\u003e\n\u003cth style=\"text-align:center\"\u003e1\u003c/th\u003e\n\u003cth style=\"text-align:center\"\u003eКурсы\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eUSD\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e8 620.69\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e8620.69\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eEUR\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e7 222.45\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e7222.45\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eUAH\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e231 810.34\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e231810.34\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eRUB\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e503 163.80\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e503163.80\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eBYN\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e17 244.51\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e17244.51\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836a0e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511640127,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e Я так и делал. В итоге девушку не вернул, а нашёл другую."
+    },
+    {
+      "id": "65d60ca51920bff131836a0f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Roman Golovin",
+      "datetime": 1511640132,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e Ну так себе совет, сильно от девушки зависит"
+    },
+    {
+      "id": "65d60ca51920bff131836a10",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kam1sh",
+      "datetime": 1511640132,
+      "text": "о, в радиот \u003cstrong\u003eо высоком\u003c/strong\u003e заговорили!"
+    },
+    {
+      "id": "65d60ca51920bff131836a11",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640139,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"pasha-gooff\" class=\"mention\"\u003e@pasha-gooff\u003c/span\u003e во безпроигрышный вариант"
+    },
+    {
+      "id": "65d60ca51920bff131836a12",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511640144,
+      "text": "23:03, можно начинать"
+    },
+    {
+      "id": "65d60ca51920bff131836a13",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1511640155,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Svolentin\" class=\"mention\"\u003e@Svolentin\u003c/span\u003e спасибо, генерал"
+    },
+    {
+      "id": "65d60ca51920bff131836a14",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511640161,
+      "text": "Да... все прошлые разы так делал. Возвращалась. Тут какой-то другой взгляд уже. И я теперь друг. Все 6 лет она за мной бегала...."
+    },
+    {
+      "id": "65d60ca51920bff131836a15",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640164,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Roman_GR_pb_twitter\" class=\"mention\"\u003e@Roman_GR_pb_twitter\u003c/span\u003e у девушки подруги есть симпатишные которые наверняка"
+    },
+    {
+      "id": "65d60ca51920bff131836a16",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511640182,
+      "text": "купил вчера дестини на пк на скидках - сука какя же красивая игра и затягивает не хуже вова в  свое время"
+    },
+    {
+      "id": "65d60ca51920bff131836a17",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640185,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e оооо имунитет штука страшная"
+    },
+    {
+      "id": "65d60ca51920bff131836a18",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640189,
+      "text": "вы ее испортили"
+    },
+    {
+      "id": "65d60ca51920bff131836a19",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511640194,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"qqalexqq\" class=\"mention\"\u003e@qqalexqq\u003c/span\u003e а ты смешной.\u003cbr/\u003eя же просто попытался призвать ведущих к эфиру"
+    },
+    {
+      "id": "65d60ca51920bff131836a1a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511640228,
+      "text": "Спасибо вам друзья . Вы все правильно говорите.  чуть легче, не так одиноко"
+    },
+    {
+      "id": "65d60ca51920bff131836a1b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "grn-it",
+      "datetime": 1511640243,
+      "text": "На эти 2 часа у нас только одна девушка будет"
+    },
+    {
+      "id": "65d60ca51920bff131836a1c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "grn-it",
+      "datetime": 1511640249,
+      "text": "у всех"
+    },
+    {
+      "id": "65d60ca51920bff131836a1d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511640254,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Svolentin\" class=\"mention\"\u003e@Svolentin\u003c/span\u003e какой уровень надо для того, чтобы призвать ведущего? Какой шанс успеха?"
+    },
+    {
+      "id": "65d60ca51920bff131836a1e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1511640256,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Svolentin\" class=\"mention\"\u003e@Svolentin\u003c/span\u003e ну а почему они вдруг должны призваться? Это как история с \u0026#34;песнями по заказу\u0026#34; на концертах - исполнитель сам выбирает что делает и когда, а не наоборот."
+    },
+    {
+      "id": "65d60ca51920bff131836a1f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511640272,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"grn-it\" class=\"mention\"\u003e@grn-it\u003c/span\u003e и то не факт."
+    },
+    {
+      "id": "65d60ca51920bff131836a20",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511640276,
+      "text": "ой всё"
+    },
+    {
+      "id": "65d60ca51920bff131836a21",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511640288,
+      "text": "Извините, что я со своими проблемами не по теме. Просто вот буквально все только что произошло. И пока подкаст не начался...."
+    },
+    {
+      "id": "65d60ca51920bff131836a22",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640289,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"grn-it\" class=\"mention\"\u003e@grn-it\u003c/span\u003e а будет ли"
+    },
+    {
+      "id": "65d60ca51920bff131836a23",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "grn-it",
+      "datetime": 1511640297,
+      "text": "Может и не будет"
+    },
+    {
+      "id": "65d60ca51920bff131836a24",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "grn-it",
+      "datetime": 1511640308,
+      "text": "хз"
+    },
+    {
+      "id": "65d60ca51920bff131836a25",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511640311,
+      "text": "Бобук будет ?"
+    },
+    {
+      "id": "65d60ca51920bff131836a26",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1511640328,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e делай выводы на будущее. 6 лет динамить - это круто, но зачем."
+    },
+    {
+      "id": "65d60ca51920bff131836a27",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511640332,
+      "text": "хз. в твиттере был только вчера"
+    },
+    {
+      "id": "65d60ca51920bff131836a28",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511640342,
+      "text": "Бобук!"
+    },
+    {
+      "id": "65d60ca51920bff131836a29",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511640344,
+      "text": "\u003cstrong\u003etweet-bot 💬\u003c/strong\u003e  \u003ca href=\"https://twitter.com/bobuk/status/934160325947088896\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://twitter.com/bobuk/status/934160325947088896\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836a2a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Zvezdochet",
+      "datetime": 1511640351,
+      "text": "Какая сегодня долгая унца, однако))"
+    },
+    {
+      "id": "65d60ca51920bff131836a2b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1511640367,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"zvezdochet\" class=\"mention\"\u003e@zvezdochet\u003c/span\u003e Новый вариант - удлинённый"
+    },
+    {
+      "id": "65d60ca51920bff131836a2c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "grn-it",
+      "datetime": 1511640374,
+      "text": "Умпутун настраивает все ручки"
+    },
+    {
+      "id": "65d60ca51920bff131836a2d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640384,
+      "text": "че всех так тихо то"
+    },
+    {
+      "id": "65d60ca51920bff131836a2e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511640389,
+      "text": "Я не динамит. Мы жили вместе. Просто я не звал замуж... ну да согласен по сути динамил. Да. Час виноват."
+    },
+    {
+      "id": "65d60ca51920bff131836a2f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511640410,
+      "text": "Ура, Бобук будет !"
+    },
+    {
+      "id": "65d60ca51920bff131836a30",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Roman Golovin",
+      "datetime": 1511640416,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e надо было поговорить об этом"
+    },
+    {
+      "id": "65d60ca51920bff131836a31",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "grn-it",
+      "datetime": 1511640431,
+      "text": "чот тихо как то"
+    },
+    {
+      "id": "65d60ca51920bff131836a32",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1511640431,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e ну ты всё понял. А так не парься, всяко может выйти ещё"
+    },
+    {
+      "id": "65d60ca51920bff131836a33",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "grn-it",
+      "datetime": 1511640442,
+      "text": "о, норм теперь"
+    },
+    {
+      "id": "65d60ca51920bff131836a34",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640443,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e  хватит обсуждать всякий бред - там человеку помощь нужна"
+    },
+    {
+      "id": "65d60ca51920bff131836a35",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1511640443,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e Запускай любимую IDE, а когда отпустит, поспи и сходи погулять."
+    },
+    {
+      "id": "65d60ca51920bff131836a36",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511640473,
+      "text": "Ксюша!"
+    },
+    {
+      "id": "65d60ca51920bff131836a37",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511640474,
+      "text": "\u003cstrong\u003eksenks-bot 💬\u003c/strong\u003e  Здесь такая не появлялась :disappointed:"
+    },
+    {
+      "id": "65d60ca51920bff131836a38",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511640484,
+      "text": "Одна женщина на всех будет!"
+    },
+    {
+      "id": "65d60ca51920bff131836a39",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1511640518,
+      "text": "Чем больше приложений Facebook ты установил..."
+    },
+    {
+      "id": "65d60ca51920bff131836a3a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "oleg kostyuk",
+      "datetime": 1511640543,
+      "text": "на андроиде уже сначала много приложений"
+    },
+    {
+      "id": "65d60ca51920bff131836a3b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1511640552,
+      "text": "Сегодня тут грустно. Парня девушка бросила."
+    },
+    {
+      "id": "65d60ca51920bff131836a3c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Roman Golovin",
+      "datetime": 1511640606,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"OiKostyuk_twitter\" class=\"mention\"\u003e@OiKostyuk_twitter\u003c/span\u003e ну вообще нет, только чистый не продают обычно"
+    },
+    {
+      "id": "65d60ca51920bff131836a3d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "thoewr",
+      "datetime": 1511640609,
+      "text": "Уберите женщину!"
+    },
+    {
+      "id": "65d60ca51920bff131836a3e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640615,
+      "text": "не только в подкасте сидит но еще и говорит в нем"
+    },
+    {
+      "id": "65d60ca51920bff131836a3f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640619,
+      "text": "безобразие"
+    },
+    {
+      "id": "65d60ca51920bff131836a40",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511640621,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e спасибо) если бы сейчас не было радио-т, я бы наверное в окно уже вышел. Но выпуск же нельзя пропускать)"
+    },
+    {
+      "id": "65d60ca51920bff131836a41",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511640628,
+      "text": "У бобука больше бокал"
+    },
+    {
+      "id": "65d60ca51920bff131836a42",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511640654,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e Эй!"
+    },
+    {
+      "id": "65d60ca51920bff131836a43",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640657,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e вам отвлечься нада на что-то не знаю посмотреть что"
+    },
+    {
+      "id": "65d60ca51920bff131836a44",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640664,
+      "text": "сериал или еще что"
+    },
+    {
+      "id": "65d60ca51920bff131836a45",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511640679,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e Надо кодить."
+    },
+    {
+      "id": "65d60ca51920bff131836a46",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640688,
+      "text": "future man от хулу вообще огонь"
+    },
+    {
+      "id": "65d60ca51920bff131836a47",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640696,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"pasha-gooff\" class=\"mention\"\u003e@pasha-gooff\u003c/span\u003e ооо я бы не смог"
+    },
+    {
+      "id": "65d60ca51920bff131836a48",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640714,
+      "text": "кодить я могу только когда я в себе уверен дико"
+    },
+    {
+      "id": "65d60ca51920bff131836a49",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511640718,
+      "text": "\u003ca href=\"https://www.businessinsider.in/Ive-been-using-my-iPhone-X-for-a-month-and-Ive-decided-I-hate-it/articleshow/61776032.cms\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.businessinsider.in/Ive-been-using-my-iPhone-X-for-a-month-and-Ive-decided-I-hate-it/articleshow/61776032.cms\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836a4a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511640720,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  The iPhone X is beautiful and exciting. The phone has one crucial flaw, however - it\u0026#39;s nearly impossible to use with just one-hand. The difficulty to use one-handed has changed the way I use my phone for the worse, so I\u0026#39;m selling mine. I still remember the feeling of excitement I had from peeling ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eI\u0026#39;ve been using my iPhone X for a month, and I\u0026#39;ve decided I hate it | Business Insider India\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836a4b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511640761,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e ну и обдумайте честно: оно вам надо? Потом обсудите с ней без призыва к чувствам и жалости. Ей, наверняка, сейчас легко и свободно, не будьте раздражающим фактором. Не делайте страдальческих тяжелых монологов и мягко, без требований ответа расскажите, что думаете о ней и вас. Исключительно в позитивном ключе. И извинитесь. Коротко. И не давите на ответ. Подумает - ответит. Или сразу ответит, если всё решила. Если откажет снова - меняйтесь сами"
+    },
+    {
+      "id": "65d60ca51920bff131836a4c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640780,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e если совсем грустно будет давайте поиграем в игру какую в стиме коопом"
+    },
+    {
+      "id": "65d60ca51920bff131836a4d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511640784,
+      "text": "потрещим голосами"
+    },
+    {
+      "id": "65d60ca51920bff131836a4e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Volodymyr Tartynskyi",
+      "datetime": 1511640804,
+      "text": "если девушка бросает, то ее не надо возвращать"
+    },
+    {
+      "id": "65d60ca51920bff131836a4f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511640849,
+      "text": "тут что в чатике филиал статусов фктонтакте?"
+    },
+    {
+      "id": "65d60ca51920bff131836a50",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Aleksandr Batalov",
+      "datetime": 1511640851,
+      "text": "ping"
+    },
+    {
+      "id": "65d60ca51920bff131836a51",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511640852,
+      "text": "\u003cem\u003epong\u003c/em\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836a52",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Volodymyr Tartynskyi",
+      "datetime": 1511640868,
+      "text": "ви хатите об этом поговорить?"
+    },
+    {
+      "id": "65d60ca51920bff131836a53",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511640900,
+      "text": "на Харви вон наехали ничо так"
+    },
+    {
+      "id": "65d60ca51920bff131836a54",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry Polishchuk",
+      "datetime": 1511640924,
+      "text": "А какая, кстати говоря, статистика? Сколько слушают?"
+    },
+    {
+      "id": "65d60ca51920bff131836a55",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511640960,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e круто, спасибо. Это очень круто даже что просто предложили. Буду писать, если совсем припрет!"
+    },
+    {
+      "id": "65d60ca51920bff131836a56",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Gregory Tereshko",
+      "datetime": 1511640960,
+      "text": "Я пришел"
+    },
+    {
+      "id": "65d60ca51920bff131836a57",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Gregory Tereshko",
+      "datetime": 1511640964,
+      "text": "Всем сап"
+    },
+    {
+      "id": "65d60ca51920bff131836a58",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511640969,
+      "text": "привет"
+    },
+    {
+      "id": "65d60ca51920bff131836a59",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Gregory Tereshko",
+      "datetime": 1511640970,
+      "text": "Можем начинать"
+    },
+    {
+      "id": "65d60ca51920bff131836a5a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511640971,
+      "text": "\u003cstrong\u003ehello 💬\u003c/strong\u003e  Привет!"
+    },
+    {
+      "id": "65d60ca51920bff131836a5b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1511640990,
+      "text": "Для биткоина нужна биткоинка."
+    },
+    {
+      "id": "65d60ca51920bff131836a5c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Gregory Tereshko",
+      "datetime": 1511641017,
+      "text": "Кремледун же"
+    },
+    {
+      "id": "65d60ca51920bff131836a5d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511641024,
+      "text": "кремдун"
+    },
+    {
+      "id": "65d60ca51920bff131836a5e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Gregory Tereshko",
+      "datetime": 1511641040,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e нет, у меня лучше"
+    },
+    {
+      "id": "65d60ca51920bff131836a5f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511641063,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"gtrsh\" class=\"mention\"\u003e@gtrsh\u003c/span\u003e не спорю"
+    },
+    {
+      "id": "65d60ca51920bff131836a60",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511641064,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"jnesspro\" class=\"mention\"\u003e@jnesspro\u003c/span\u003e да. спасибо. Да так получилось, что я сам ее почти выгнал, а потом понял, что жить без нее не могу... Такая легкая шизофрения."
+    },
+    {
+      "id": "65d60ca51920bff131836a61",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511641082,
+      "text": "а как кошка по-английски?"
+    },
+    {
+      "id": "65d60ca51920bff131836a62",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511641088,
+      "text": "Ладно, спасибо всем, не буду больше чат занимать. Спасибо большое всем, кто откликнулся"
+    },
+    {
+      "id": "65d60ca51920bff131836a63",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Gregory Tereshko",
+      "datetime": 1511641100,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e cisco"
+    },
+    {
+      "id": "65d60ca51920bff131836a64",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1511641154,
+      "text": "А ещё \u0026#34;Yes sir\u0026#34; заменяют на \u0026#34;Yes mA\u0026#39;am\u0026#34;?"
+    },
+    {
+      "id": "65d60ca51920bff131836a65",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641168,
+      "text": "женщины судьи что с радиотом"
+    },
+    {
+      "id": "65d60ca51920bff131836a66",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1511641183,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e Да, где аниме?"
+    },
+    {
+      "id": "65d60ca51920bff131836a67",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641186,
+      "text": "как женщину вообще в суд пускать можно"
+    },
+    {
+      "id": "65d60ca51920bff131836a68",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kam1sh",
+      "datetime": 1511641198,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e теперь это \u003cstrong\u003eлингво-т\u003c/strong\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836a69",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "grn-it",
+      "datetime": 1511641200,
+      "text": "нужно новое радио-п про политику запускать"
+    },
+    {
+      "id": "65d60ca51920bff131836a6a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641211,
+      "text": "ыыыыы"
+    },
+    {
+      "id": "65d60ca51920bff131836a6b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511641212,
+      "text": "давайте про аниме уже"
+    },
+    {
+      "id": "65d60ca51920bff131836a6c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Sergey Maksimenko",
+      "datetime": 1511641246,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"grn-it\" class=\"mention\"\u003e@grn-it\u003c/span\u003e тогда уж лучше радио-п - про порно"
+    },
+    {
+      "id": "65d60ca51920bff131836a6d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1511641266,
+      "text": "Марсоход Curiosity тоже she."
+    },
+    {
+      "id": "65d60ca51920bff131836a6e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641270,
+      "text": "три толстяка и ксюша"
+    },
+    {
+      "id": "65d60ca51920bff131836a6f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Volodymyr Tartynskyi",
+      "datetime": 1511641276,
+      "text": "судно тоже она"
+    },
+    {
+      "id": "65d60ca51920bff131836a70",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Volodymyr Tartynskyi",
+      "datetime": 1511641286,
+      "text": "(корабль всмысле)"
+    },
+    {
+      "id": "65d60ca51920bff131836a71",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1511641291,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"vosi\" class=\"mention\"\u003e@vosi\u003c/span\u003e ship или vessel?"
+    },
+    {
+      "id": "65d60ca51920bff131836a72",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Gregory Tereshko",
+      "datetime": 1511641300,
+      "text": "куда поехали то? сегодня гиковский выпуск??"
+    },
+    {
+      "id": "65d60ca51920bff131836a73",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641308,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"gtrsh\" class=\"mention\"\u003e@gtrsh\u003c/span\u003e не"
+    },
+    {
+      "id": "65d60ca51920bff131836a74",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1511641312,
+      "text": "Выпуск!"
+    },
+    {
+      "id": "65d60ca51920bff131836a75",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511641313,
+      "text": "\u003cstrong\u003ertnumber-bot 💬\u003c/strong\u003e  Выпуск # 573, не гиковский"
+    },
+    {
+      "id": "65d60ca51920bff131836a76",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Gregory Tereshko",
+      "datetime": 1511641315,
+      "text": "тогда фу"
+    },
+    {
+      "id": "65d60ca51920bff131836a77",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Gregory Tereshko",
+      "datetime": 1511641323,
+      "text": "фу на вас"
+    },
+    {
+      "id": "65d60ca51920bff131836a78",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641329,
+      "text": "слкдующий гыковский"
+    },
+    {
+      "id": "65d60ca51920bff131836a79",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Den",
+      "datetime": 1511641335,
+      "text": "привет"
+    },
+    {
+      "id": "65d60ca51920bff131836a7a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511641336,
+      "text": "\u003cstrong\u003ehello 💬\u003c/strong\u003e  Привет!"
+    },
+    {
+      "id": "65d60ca51920bff131836a7b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Volodymyr Tartynskyi",
+      "datetime": 1511641336,
+      "text": "и шип и вессел"
+    },
+    {
+      "id": "65d60ca51920bff131836a7c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641357,
+      "text": "бобук в чате честных людей обманывает"
+    },
+    {
+      "id": "65d60ca51920bff131836a7d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641368,
+      "text": "говорит вещи всякие типо"
+    },
+    {
+      "id": "65d60ca51920bff131836a7e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641378,
+      "text": "у дурова вконтакте не отжали"
+    },
+    {
+      "id": "65d60ca51920bff131836a7f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641383,
+      "text": "яндекс за вами не следит"
+    },
+    {
+      "id": "65d60ca51920bff131836a80",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641391,
+      "text": "сбербанк не покупал яндекс"
+    },
+    {
+      "id": "65d60ca51920bff131836a81",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511641399,
+      "text": ")))))"
+    },
+    {
+      "id": "65d60ca51920bff131836a82",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Den",
+      "datetime": 1511641406,
+      "text": "да, бобук нехороший"
+    },
+    {
+      "id": "65d60ca51920bff131836a83",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1511641411,
+      "text": "Яндекс с ФСБ не заодно."
+    },
+    {
+      "id": "65d60ca51920bff131836a84",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1511641412,
+      "text": "земля круглая еще. Вообще бездоказательная херня, все знают :((("
+    },
+    {
+      "id": "65d60ca51920bff131836a85",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511641413,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e ++"
+    },
+    {
+      "id": "65d60ca51920bff131836a86",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511641413,
+      "text": "\u003cstrong\u003ebrackets-bot 💬\u003c/strong\u003e  ))\u003cbr/\u003eЗакрывай скобки, \u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e !!!"
+    },
+    {
+      "id": "65d60ca51920bff131836a87",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511641415,
+      "text": "\u003cstrong\u003ekarma-bot 💬\u003c/strong\u003e  Карма пользователя \u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e увеличена (текущее значение: 18)."
+    },
+    {
+      "id": "65d60ca51920bff131836a88",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Den",
+      "datetime": 1511641463,
+      "text": "еще бобук маска поливал в прошлом выпуске необоснованно"
+    },
+    {
+      "id": "65d60ca51920bff131836a89",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511641475,
+      "text": "Кстати У кого iphone 6s и ниже не обновляйте iOS. Все тормозит дико"
+    },
+    {
+      "id": "65d60ca51920bff131836a8a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511641478,
+      "text": "у меня тоже из-за скайпа комп тупил вот в чем дело значит"
+    },
+    {
+      "id": "65d60ca51920bff131836a8b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511641491,
+      "text": "==\u0026gt; I\u0026#39;ve been using my iPhone X for nearly a month, and I\u0026#39;ve decided I hate it - \u003ca href=\"http://www.businessinsider.com/iphone-x-negative-review-2017-11\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttp://www.businessinsider.com/iphone-x-negative-review-2017-11\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836a8c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511641504,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e se - все ок"
+    },
+    {
+      "id": "65d60ca51920bff131836a8d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511641532,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e на 6 и бете в плане тормозов все ок - их практически нет)"
+    },
+    {
+      "id": "65d60ca51920bff131836a8e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511641605,
+      "text": "да кому нужен этот X? вот главная новость недели\u003cbr/\u003e\u003ca href=\"https://www.macworld.co.uk/news/iphone/new-iphone-se-2-latest-rumours-uk-release-date-price-features-specs-2017-3500611/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.macworld.co.uk/news/iphone/new-iphone-se-2-latest-rumours-uk-release-date-price-features-specs-2017-3500611/\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836a8f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511641607,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  If you prefer your iPhone to be on the smaller and cheaper side, then you may be pleased to hear that rumours are pointing to a new iPhone SE (or at least a new, cheaper version of the iPhone) launching in 2018. Want to know more? Well this is our iPhone SE2 release date rumours article, in which ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eiPhone SE 2 release date, latest rumours, UK price, features \u0026amp; specs - Macworld UK\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836a90",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1511641644,
+      "text": "А когда-то айфонофилы смеялись над большими Андроидами. гы"
+    },
+    {
+      "id": "65d60ca51920bff131836a91",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511641661,
+      "text": "У меня 6s. Часто после открытия приложения 3-6 секунды не реагирует на нажатия в последнем iOS"
+    },
+    {
+      "id": "65d60ca51920bff131836a92",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511641701,
+      "text": "Да у меня такая же фигня с 6с, но в последних апдейтах почти пропало"
+    },
+    {
+      "id": "65d60ca51920bff131836a93",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511641702,
+      "text": "Я обновлял... не с нуля ставил... возможно поэтому"
+    },
+    {
+      "id": "65d60ca51920bff131836a94",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641702,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Mansiper\" class=\"mention\"\u003e@Mansiper\u003c/span\u003e они еще над разными размерами дисплеев смеялись долго теперь они выпустили телефон с неквадратным экраном"
+    },
+    {
+      "id": "65d60ca51920bff131836a95",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Den",
+      "datetime": 1511641712,
+      "text": "у меня 3с ифон - более 6 лет, все летает, батарея 3 суток норм"
+    },
+    {
+      "id": "65d60ca51920bff131836a96",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511641713,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e у меня такое на старом йпад мини но я там только книжки читаю так что не парит. а se вообще термозит"
+    },
+    {
+      "id": "65d60ca51920bff131836a97",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641714,
+      "text": "с хренью на верхушке странной"
+    },
+    {
+      "id": "65d60ca51920bff131836a98",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641805,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"spaceblock\" class=\"mention\"\u003e@spaceblock\u003c/span\u003e а вы не боитесь хакеров?"
+    },
+    {
+      "id": "65d60ca51920bff131836a99",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641815,
+      "text": "на старой оси"
+    },
+    {
+      "id": "65d60ca51920bff131836a9a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511641828,
+      "text": "с браузера вряд ли что-то открыть можно"
+    },
+    {
+      "id": "65d60ca51920bff131836a9b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Den",
+      "datetime": 1511641857,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e ось предудущая да"
+    },
+    {
+      "id": "65d60ca51920bff131836a9c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511641870,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"umputun\" class=\"mention\"\u003e@umputun\u003c/span\u003e  вот! Я вообще думаю себе SE купить, хочу чтобы телефон не был заметен вообще в кармане. Что значит маленький? Чем это неудобно? Зрение / пальцы или интерфейсы сейчас не для маленьких?"
+    },
+    {
+      "id": "65d60ca51920bff131836a9d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Belenkov",
+      "datetime": 1511641921,
+      "text": "перешел на iphone в тот момент когда вышла ios 11.0\u003cbr/\u003eатмосфера праздника была убита сразу же"
+    },
+    {
+      "id": "65d60ca51920bff131836a9e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511641944,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"jnesspro\" class=\"mention\"\u003e@jnesspro\u003c/span\u003e в таких случаях нужно брать SE, пользоваться некоторое время, а потом брать больший экран – и тогда сразу понятно для чего нужен большой экран"
+    },
+    {
+      "id": "65d60ca51920bff131836a9f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1511641981,
+      "text": "Кому-то сыровато."
+    },
+    {
+      "id": "65d60ca51920bff131836aa0",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511642081,
+      "text": "А на новом OnePlus 5T не сразу после взгляда сразу на хомскрин переходит"
+    },
+    {
+      "id": "65d60ca51920bff131836aa1",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511642110,
+      "text": "интересно другие фирмы уже начинают воровать/лицензировать аналог фейсайди для других платформ?"
+    },
+    {
+      "id": "65d60ca51920bff131836aa2",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642134,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Erusy\" class=\"mention\"\u003e@Erusy\u003c/span\u003e а ведь раблокировка по лицу уже давно была в андроидах"
+    },
+    {
+      "id": "65d60ca51920bff131836aa3",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642149,
+      "text": "просто не фейс айди"
+    },
+    {
+      "id": "65d60ca51920bff131836aa4",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642163,
+      "text": "можно и маской и ребенком и чем хотите обмануть"
+    },
+    {
+      "id": "65d60ca51920bff131836aa5",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511642166,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e но тут-то по точкам, я именно про технологию эпла"
+    },
+    {
+      "id": "65d60ca51920bff131836aa6",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511642189,
+      "text": "чтобы эмиттер был для измерения глубины"
+    },
+    {
+      "id": "65d60ca51920bff131836aa7",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511642190,
+      "text": "\u003cblockquote\u003e\nпросто не фейс айди\u003c/blockquote\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836aa8",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642193,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Erusy\" class=\"mention\"\u003e@Erusy\u003c/span\u003e да это интересно"
+    },
+    {
+      "id": "65d60ca51920bff131836aa9",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511642208,
+      "text": "суть же как раз в том что секьюрность повыше"
+    },
+    {
+      "id": "65d60ca51920bff131836aaa",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511642232,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Erusy\" class=\"mention\"\u003e@Erusy\u003c/span\u003e есть книжка для литературы, есть ipad для технической литературы. В телефоне ничего не читаю. Можете вспомнить что-то неприятное? Или просто - общее впечатление от всего лучше на большом?"
+    },
+    {
+      "id": "65d60ca51920bff131836aab",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511642233,
+      "text": "\u003cstrong\u003eMemberBerries 💬\u003c/strong\u003e  О! Я помню..."
+    },
+    {
+      "id": "65d60ca51920bff131836aac",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511642258,
+      "text": "прекрасно перешел с плюса на се . правда в игры я не играю"
+    },
+    {
+      "id": "65d60ca51920bff131836aad",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642258,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"zedwizard\" class=\"mention\"\u003e@zedwizard\u003c/span\u003e нууу там  секьюрность в странных ситуациях лучше"
+    },
+    {
+      "id": "65d60ca51920bff131836aae",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642266,
+      "text": "в ситуации когда вор знает вас в лицо"
+    },
+    {
+      "id": "65d60ca51920bff131836aaf",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642277,
+      "text": "и ему не в лом подделывать вашу внешность"
+    },
+    {
+      "id": "65d60ca51920bff131836ab0",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642283,
+      "text": "чтобы ифончик разблокировать"
+    },
+    {
+      "id": "65d60ca51920bff131836ab1",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642309,
+      "text": "я не знаю что должно быть на фоне чтобы так заморачиваться"
+    },
+    {
+      "id": "65d60ca51920bff131836ab2",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511642347,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e видели видео: китаец подошел к спящему коллеге, взял его iphone, и никакой проблемы с разблокировкой. Перевел себе 100 йен"
+    },
+    {
+      "id": "65d60ca51920bff131836ab3",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642365,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"jnesspro\" class=\"mention\"\u003e@jnesspro\u003c/span\u003e ахахаха"
+    },
+    {
+      "id": "65d60ca51920bff131836ab4",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642368,
+      "text": "ыыыыы"
+    },
+    {
+      "id": "65d60ca51920bff131836ab5",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642373,
+      "text": "да это круто"
+    },
+    {
+      "id": "65d60ca51920bff131836ab6",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642397,
+      "text": "вообще технология интересна тк можно смотреть куда чел смотрит мониторить"
+    },
+    {
+      "id": "65d60ca51920bff131836ab7",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642407,
+      "text": "и жесты распознавать наверное"
+    },
+    {
+      "id": "65d60ca51920bff131836ab8",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642428,
+      "text": "если доступ в апи к этому будет"
+    },
+    {
+      "id": "65d60ca51920bff131836ab9",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511642449,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e видимо, непросто iphon\u0026#39;у было понять, куда китаец смотрит, когда спит. Разблокировался"
+    },
+    {
+      "id": "65d60ca51920bff131836aba",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511642501,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"jnesspro\" class=\"mention\"\u003e@jnesspro\u003c/span\u003e общее впечатление – контролы в музыкальном плеере, набор и чтение СМС, информации помещается как раз столько сколько нужно (сужу о пяти дюймах – это не сильно много на самом деле).\u003cbr/\u003eЕсли только звонить и иногда набирать СМС, то наверное SE идеальный формат (или как второй телефон)."
+    },
+    {
+      "id": "65d60ca51920bff131836abb",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642520,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"jnesspro\" class=\"mention\"\u003e@jnesspro\u003c/span\u003e сейчас дикое какое то кол-во стартапов по аналитике для приложений - если будет аналитика в виде хиап карты как чел приложение пользует будет круто"
+    },
+    {
+      "id": "65d60ca51920bff131836abc",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511642544,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Erusy\" class=\"mention\"\u003e@Erusy\u003c/span\u003e спасибо"
+    },
+    {
+      "id": "65d60ca51920bff131836abd",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511642565,
+      "text": "\u003cblockquote\u003e\n\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e видели видео: китаец подошел к спящему коллеге, взял его iphone, и никакой проблемы с разблокировкой. Перевел себе 100 йен\u003cbr/\u003eВидео фейк – иены у японцев, а у китайцев юани.\u003c/blockquote\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836abe",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642592,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Erusy\" class=\"mention\"\u003e@Erusy\u003c/span\u003e ооо"
+    },
+    {
+      "id": "65d60ca51920bff131836abf",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511642607,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Erusy\" class=\"mention\"\u003e@Erusy\u003c/span\u003e не, это вы меня схватили язык, йены/юани - это для меня одно и тоже"
+    },
+    {
+      "id": "65d60ca51920bff131836ac0",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511642630,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Erusy\" class=\"mention\"\u003e@Erusy\u003c/span\u003e канал-то не про аниме. Тут за такое не забанят?)"
+    },
+    {
+      "id": "65d60ca51920bff131836ac1",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511642644,
+      "text": "100 JPY"
+    },
+    {
+      "id": "65d60ca51920bff131836ac2",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642656,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"jnesspro\" class=\"mention\"\u003e@jnesspro\u003c/span\u003e да кто умпутуна знает за что он банит"
+    },
+    {
+      "id": "65d60ca51920bff131836ac3",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511642664,
+      "text": "почему валютный робот не реагирует на йены?"
+    },
+    {
+      "id": "65d60ca51920bff131836ac4",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511642671,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"jnesspro\" class=\"mention\"\u003e@jnesspro\u003c/span\u003e главное не говори ничего плохого про вайфу умпутуна"
+    },
+    {
+      "id": "65d60ca51920bff131836ac5",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642791,
+      "text": "ооо тяжелое детство бобука"
+    },
+    {
+      "id": "65d60ca51920bff131836ac6",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511642833,
+      "text": "news!"
+    },
+    {
+      "id": "65d60ca51920bff131836ac7",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511642835,
+      "text": "\u003cul\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"http://www.businessinsider.com/iphone-x-negative-review-2017-11\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eI\u0026#39;ve been using my iPhone X for nearly a month, and I\u0026#39;ve decided I hate it\u003c/a\u003e 2017-11-24\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"http://www.opennet.ru/opennews/art.shtml?num=47596\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eOpenNews: Анализ степени дублирования кода на GitHub\u003c/a\u003e 2017-11-25\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"http://www.opennet.ru/opennews/art.shtml?num=47586\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eOpenNews: GitHub добавил средства информирования об уязвимостях в репозиториях\u003c/a\u003e 2017-11-18\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"https://windsooon.github.io/2017/11/23/Why%20we%20never%20thank%20open%20source%20maintainers/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eWhy we never thank open source maintainers · Tech blog of Unicooo\u003c/a\u003e 2017-11-24\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"https://stationx.rocks/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eStation X Linux Machines\u003c/a\u003e 2017-11-23\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003e\u003ca href=\"https://news.radio-t.com\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eвсе новости и темы\u003c/a\u003e\u003c/strong\u003e\u003c/li\u003e\n\u003c/ul\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836ac8",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511642864,
+      "text": "ну хотя бы не теряет заряд)))"
+    },
+    {
+      "id": "65d60ca51920bff131836ac9",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511642899,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"jnesspro\" class=\"mention\"\u003e@jnesspro\u003c/span\u003e так и отпечатки пальцев так же работают, в чем проблема то?"
+    },
+    {
+      "id": "65d60ca51920bff131836aca",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511642924,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"zedwizard\" class=\"mention\"\u003e@zedwizard\u003c/span\u003e наверное, навести легче, чем приложить к руке и не разбудить"
+    },
+    {
+      "id": "65d60ca51920bff131836acb",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511642964,
+      "text": "\u003cp\u003e\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e \u003c/p\u003e\u003cblockquote\u003e\n\u003cp\u003eи ему не в лом подделывать вашу внешность\u003c/p\u003e\u003c/blockquote\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836acc",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511642970,
+      "text": "ну не знаю, девочки в метро с шестидюймовыми девайсами пользуются"
+    },
+    {
+      "id": "65d60ca51920bff131836acd",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511642973,
+      "text": "ну да, не в лом отсканировать лицо))"
+    },
+    {
+      "id": "65d60ca51920bff131836ace",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511642997,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"zedwizard\" class=\"mention\"\u003e@zedwizard\u003c/span\u003e да и я же не продвигаю способ, как универсальный. Просто забавный вариант, в то время, как люди делают специальные маски и т.п"
+    },
+    {
+      "id": "65d60ca51920bff131836acf",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643003,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"zedwizard\" class=\"mention\"\u003e@zedwizard\u003c/span\u003e ну а как чел который спер у вас телефон должен еще и лицо вам отсканировать"
+    },
+    {
+      "id": "65d60ca51920bff131836ad0",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511643039,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"jnesspro\" class=\"mention\"\u003e@jnesspro\u003c/span\u003e не знаю как у кого, но мои тесты не показали возможность разблокировки с закрытыми глазами, т.е. или руками открывать или будить))"
+    },
+    {
+      "id": "65d60ca51920bff131836ad1",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511643047,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e пусть так, чем палец будет отнимать )"
+    },
+    {
+      "id": "65d60ca51920bff131836ad2",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643064,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"zedwizard\" class=\"mention\"\u003e@zedwizard\u003c/span\u003e вообще вы правы - в телефонах сейчас доступ ко всем онлайн кошелькам"
+    },
+    {
+      "id": "65d60ca51920bff131836ad3",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643078,
+      "text": "у меня у знакомого так деньги все украли"
+    },
+    {
+      "id": "65d60ca51920bff131836ad4",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643089,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"jnesspro\" class=\"mention\"\u003e@jnesspro\u003c/span\u003e ++ ыыыы"
+    },
+    {
+      "id": "65d60ca51920bff131836ad5",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511643090,
+      "text": "\u003cstrong\u003ekarma-bot 💬\u003c/strong\u003e  Карма пользователя \u003cspan data-link-type=\"mention\" data-screen-name=\"jnesspro\" class=\"mention\"\u003e@jnesspro\u003c/span\u003e увеличена (текущее значение: 1)."
+    },
+    {
+      "id": "65d60ca51920bff131836ad6",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511643091,
+      "text": "в самсунге есть такая клавиатура"
+    },
+    {
+      "id": "65d60ca51920bff131836ad7",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511643103,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"zedwizard\" class=\"mention\"\u003e@zedwizard\u003c/span\u003e хех) ну хорошо, если так. Можете попробовать еще включить китайскую локаль, вдруг он там политкорректнее и на всякий случай разблокирует )"
+    },
+    {
+      "id": "65d60ca51920bff131836ad8",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1511643110,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Erusy\" class=\"mention\"\u003e@Erusy\u003c/span\u003e В Андроиде всё есть."
+    },
+    {
+      "id": "65d60ca51920bff131836ad9",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Aleksandr Batalov",
+      "datetime": 1511643188,
+      "text": "ping"
+    },
+    {
+      "id": "65d60ca51920bff131836ada",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511643190,
+      "text": "\u003cem\u003epong\u003c/em\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836adb",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511643251,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"jnesspro\" class=\"mention\"\u003e@jnesspro\u003c/span\u003e практика показывает что все \u0026#34;чудо-разблокировки\u0026#34; фэйс айди после одного обучения, но в реальности же после какого-то количества разблокировок лицом оно обучается и уже так не путает"
+    },
+    {
+      "id": "65d60ca51920bff131836adc",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Gregory Tereshko",
+      "datetime": 1511643274,
+      "text": "xD"
+    },
+    {
+      "id": "65d60ca51920bff131836add",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Den",
+      "datetime": 1511643293,
+      "text": "fire! fire!"
+    },
+    {
+      "id": "65d60ca51920bff131836ade",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643296,
+      "text": "чеее восемь часов ифон настраивать"
+    },
+    {
+      "id": "65d60ca51920bff131836adf",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nikolay Fominykh",
+      "datetime": 1511643298,
+      "text": "я что-то непонимаю.."
+    },
+    {
+      "id": "65d60ca51920bff131836ae0",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643306,
+      "text": "ааа бекап"
+    },
+    {
+      "id": "65d60ca51920bff131836ae1",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nikolay Fominykh",
+      "datetime": 1511643308,
+      "text": "запустить айфон - 8 часов?"
+    },
+    {
+      "id": "65d60ca51920bff131836ae2",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643319,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"tigrus\" class=\"mention\"\u003e@tigrus\u003c/span\u003e да не бекап через итюнс"
+    },
+    {
+      "id": "65d60ca51920bff131836ae3",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643323,
+      "text": "это норма"
+    },
+    {
+      "id": "65d60ca51920bff131836ae4",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643331,
+      "text": "8 еще хорошо"
+    },
+    {
+      "id": "65d60ca51920bff131836ae5",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511643348,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"ksenks\" class=\"mention\"\u003e@ksenks\u003c/span\u003e  ну почему же все миграцию со старого телефона быстро проходят а ты 8 часов?? Какие бэкапы??"
+    },
+    {
+      "id": "65d60ca51920bff131836ae6",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1511643353,
+      "text": "Фича сужения осталась - нужно подержать кнопку переключения языка чуть дольше"
+    },
+    {
+      "id": "65d60ca51920bff131836ae7",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511643362,
+      "text": "а зачем восстанавливать новый телефон из бекапа?"
+    },
+    {
+      "id": "65d60ca51920bff131836ae8",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643393,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e аппы"
+    },
+    {
+      "id": "65d60ca51920bff131836ae9",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511643425,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e что аппы? миллион их что ли?"
+    },
+    {
+      "id": "65d60ca51920bff131836aea",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643452,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e ну их много и настраивать нада - у ксюши же яблочная ферма и часы и все на свете"
+    },
+    {
+      "id": "65d60ca51920bff131836aeb",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511643503,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e что настраивать? приложения держат настройки в клауде"
+    },
+    {
+      "id": "65d60ca51920bff131836aec",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mystery rain",
+      "datetime": 1511643529,
+      "text": "Жестом она удобно вызывалась сама когда надо)"
+    },
+    {
+      "id": "65d60ca51920bff131836aed",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "bubuger",
+      "datetime": 1511643541,
+      "text": "Жест доброй воли?"
+    },
+    {
+      "id": "65d60ca51920bff131836aee",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511643561,
+      "text": "воу"
+    },
+    {
+      "id": "65d60ca51920bff131836aef",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643574,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e аааа я андроид прост)))"
+    },
+    {
+      "id": "65d60ca51920bff131836af0",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511643579,
+      "text": "блин, мне показалось что это телефон"
+    },
+    {
+      "id": "65d60ca51920bff131836af1",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643586,
+      "text": "я  после 4с перешел на андроиды"
+    },
+    {
+      "id": "65d60ca51920bff131836af2",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1511643587,
+      "text": "Еще одна прикольная фича - нажать на клавиатуру с усилием (форс тач)"
+    },
+    {
+      "id": "65d60ca51920bff131836af3",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643612,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e ++ да тогда непонятн зачем бекап"
+    },
+    {
+      "id": "65d60ca51920bff131836af4",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511643614,
+      "text": "\u003cstrong\u003ekarma-bot 💬\u003c/strong\u003e  Карма пользователя \u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e увеличена (текущее значение: 9)."
+    },
+    {
+      "id": "65d60ca51920bff131836af5",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511643634,
+      "text": "Вот все ж тут шарящие."
+    },
+    {
+      "id": "65d60ca51920bff131836af6",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511643639,
+      "text": "\u003ca href=\"https://support.apple.com/ru-ru/HT201269#quick\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://support.apple.com/ru-ru/HT201269#quick\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836af7",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511643641,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e вот и я о том же бекап это атавизм из 90-х"
+    },
+    {
+      "id": "65d60ca51920bff131836af8",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511643642,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Перенос содержимого с использовавшегося ранее устройства с iOS на новое устройство iPhone, iPad или iPod touch В этой статье описывается, как настроить новое устройство с iOS, используя для этого резервную копию данных с использовавшегося ранее iPhone, iPad или iPod touch. Подготовка Если у вас ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eПеренос содержимого с использовавшегося ранее устройства с iOS на новое устройство iPhone, iPad или iPod touch - Служба поддержки Apple\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836af9",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "vinsentru",
+      "datetime": 1511643664,
+      "text": "там цена на LG OLED упала, я бы брал его"
+    },
+    {
+      "id": "65d60ca51920bff131836afa",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511643684,
+      "text": "==\u0026gt; OpenNews: Анализ степени дублирования кода на GitHub - \u003ca href=\"http://www.opennet.ru/opennews/art.shtml?num=47596\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttp://www.opennet.ru/opennews/art.shtml?num=47596\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836afb",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643695,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"vinsentru\" class=\"mention\"\u003e@vinsentru\u003c/span\u003e сейчас телефонов диких много вышло"
+    },
+    {
+      "id": "65d60ca51920bff131836afc",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "vinsentru",
+      "datetime": 1511643717,
+      "text": "я про телек а не про телефон"
+    },
+    {
+      "id": "65d60ca51920bff131836afd",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "vinsentru",
+      "datetime": 1511643733,
+      "text": "лучшая картинка на рынке у LG"
+    },
+    {
+      "id": "65d60ca51920bff131836afe",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "vinsentru",
+      "datetime": 1511643748,
+      "text": "и там как раз WebOS"
+    },
+    {
+      "id": "65d60ca51920bff131836aff",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643754,
+      "text": "аааа блин"
+    },
+    {
+      "id": "65d60ca51920bff131836b00",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643767,
+      "text": "а я уже сцыль нашел \u003ca href=\"https://www.att.com/cellphones/zte/axon-m.html?utm_source=ZTE\u0026amp;utm_campaign=Axon%20M\u0026amp;utm_term=smartphone\u0026amp;utm_content=UT#sku=sku8570458\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.att.com/cellphones/zte/axon-m.html?utm_source=ZTE\u0026amp;utm_campaign=Axon%20M\u0026amp;utm_term=smartphone\u0026amp;utm_content=UT#sku=sku8570458\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b01",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511643770,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Preloaded apps from AT\u0026amp;T AT\u0026amp;T App Select, AT\u0026amp;T Call Protect, AT\u0026amp;T Hot Spots, AT\u0026amp;T ProTech, Device Help, DIRECTV Now, AT\u0026amp;T DriveModeÂ®, Mobile Security, AT\u0026amp;T Remote Support, AT\u0026amp;T Setup \u0026amp; Transfer, Smart LimitsSM, Visual Voicemail, YPmobileÂ® Included apps ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003e\u003cbr/\u003e                ZTE Axon M - Price, Features and Specs - AT\u0026amp;T \n    \u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b02",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511643833,
+      "text": "так они файлы сравнивали или содержимое?"
+    },
+    {
+      "id": "65d60ca51920bff131836b03",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643843,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e индекс делали"
+    },
+    {
+      "id": "65d60ca51920bff131836b04",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643849,
+      "text": "содержимое"
+    },
+    {
+      "id": "65d60ca51920bff131836b05",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643857,
+      "text": "и еще содержимое умно сравнивали"
+    },
+    {
+      "id": "65d60ca51920bff131836b06",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511643899,
+      "text": "да в джаве 90% это церемонии которые почти одни и теже везде"
+    },
+    {
+      "id": "65d60ca51920bff131836b07",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643960,
+      "text": "а в гитхабе есть ограничение на размер загружаемых файлов?"
+    },
+    {
+      "id": "65d60ca51920bff131836b08",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643969,
+      "text": "может туда бекапы на холяву делать"
+    },
+    {
+      "id": "65d60ca51920bff131836b09",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643980,
+      "text": "арком"
+    },
+    {
+      "id": "65d60ca51920bff131836b0a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511643983,
+      "text": "арком"
+    },
+    {
+      "id": "65d60ca51920bff131836b0b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kostya",
+      "datetime": 1511644039,
+      "text": "6%  вродь"
+    },
+    {
+      "id": "65d60ca51920bff131836b0c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kostya",
+      "datetime": 1511644048,
+      "text": "обижаете )"
+    },
+    {
+      "id": "65d60ca51920bff131836b0d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644051,
+      "text": "copy-paste driven-development"
+    },
+    {
+      "id": "65d60ca51920bff131836b0e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511644070,
+      "text": "не нельзя бекапы"
+    },
+    {
+      "id": "65d60ca51920bff131836b0f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644116,
+      "text": "да современное программирование это настройка конфигов и использование уже написанного чего тут удивляться?"
+    },
+    {
+      "id": "65d60ca51920bff131836b10",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kostya",
+      "datetime": 1511644118,
+      "text": "В C# все чисто и благородно зато"
+    },
+    {
+      "id": "65d60ca51920bff131836b11",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511644119,
+      "text": "тут в теме важно другое все вот эти сравнения языков которые в радиоте обсуждали от гитхаба совсем неадекватные"
+    },
+    {
+      "id": "65d60ca51920bff131836b12",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644136,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"found10f_twitter\" class=\"mention\"\u003e@found10f_twitter\u003c/span\u003e просто он никому не нужен"
+    },
+    {
+      "id": "65d60ca51920bff131836b13",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511644161,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e как не нужен а на чем виндовс аппы писать"
+    },
+    {
+      "id": "65d60ca51920bff131836b14",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644173,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e электрон же))"
+    },
+    {
+      "id": "65d60ca51920bff131836b15",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511644181,
+      "text": "ыыыыы"
+    },
+    {
+      "id": "65d60ca51920bff131836b16",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kostya",
+      "datetime": 1511644230,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e Всем нужен. На нем все можно писать. И на мобилочки и вебчик и даже ОС на ней Майкрософт рисерч писал."
+    },
+    {
+      "id": "65d60ca51920bff131836b17",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644233,
+      "text": "да все так pip просто хипстерам нужно всегда что-то новое"
+    },
+    {
+      "id": "65d60ca51920bff131836b18",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644251,
+      "text": "просто сначала нужно virtenv а потом pip а не наоборот"
+    },
+    {
+      "id": "65d60ca51920bff131836b19",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644282,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"found10f_twitter\" class=\"mention\"\u003e@found10f_twitter\u003c/span\u003e да да я тоже слышал об этом"
+    },
+    {
+      "id": "65d60ca51920bff131836b1a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Belenkov",
+      "datetime": 1511644341,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e на чем же игрушечки писать?)"
+    },
+    {
+      "id": "65d60ca51920bff131836b1b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511644360,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"underscorekadji\" class=\"mention\"\u003e@underscorekadji\u003c/span\u003e на плюсах на шарпе никто их не пишет"
+    },
+    {
+      "id": "65d60ca51920bff131836b1c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644377,
+      "text": "это тоже много говорит а качестве js разработчиков на ноде если они не умеют в гитигнор папку добавить"
+    },
+    {
+      "id": "65d60ca51920bff131836b1d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Gleb YP",
+      "datetime": 1511644405,
+      "text": "Да просто чуваки в JS мире не знают про .gitignore"
+    },
+    {
+      "id": "65d60ca51920bff131836b1e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644407,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"underscorekadji\" class=\"mention\"\u003e@underscorekadji\u003c/span\u003e далек я от игр но на плюсах наверно"
+    },
+    {
+      "id": "65d60ca51920bff131836b1f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Belenkov",
+      "datetime": 1511644424,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e unity"
+    },
+    {
+      "id": "65d60ca51920bff131836b20",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kostya",
+      "datetime": 1511644426,
+      "text": "Типа те жабаскриптеры что не на ноде , те умеют."
+    },
+    {
+      "id": "65d60ca51920bff131836b21",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511644478,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"underscorekadji\" class=\"mention\"\u003e@underscorekadji\u003c/span\u003e \u003ca href=\"https://answers.unity.com/questions/9675/is-unity-engine-written-in-monoc-or-c.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://answers.unity.com/questions/9675/is-unity-engine-written-in-monoc-or-c.html\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b22",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511644480,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Sign in Ask a question Default Help Room META Moderators Topics Questions Users ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eIs Unity Engine written in Mono/C#? or C++ - Unity Answers\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b23",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511644492,
+      "text": "Кто-то открыл бутылку"
+    },
+    {
+      "id": "65d60ca51920bff131836b24",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644508,
+      "text": "The guts of Unity are written in C++."
+    },
+    {
+      "id": "65d60ca51920bff131836b25",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kostya",
+      "datetime": 1511644518,
+      "text": "Что такое Путуну не нравятся яблоКарты? Что-то в лесу сдохло если он плохо об Апле заговорил."
+    },
+    {
+      "id": "65d60ca51920bff131836b26",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "grn-it",
+      "datetime": 1511644519,
+      "text": "Подкаст Anti-PHP блин..."
+    },
+    {
+      "id": "65d60ca51920bff131836b27",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511644521,
+      "text": "\u003cstrong\u003eПятиминутка PHP 💬\u003c/strong\u003e  Не подумайте, что PHP используется только для простых сайтов и блогов. На PHP пишут и большие enterprise и e-commerce системы с использованием CQRS и DDD. При этом скорость разработки и включения новых разработчиков в проект очень высока."
+    },
+    {
+      "id": "65d60ca51920bff131836b28",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Belenkov",
+      "datetime": 1511644531,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e ответ Jan 04, 2010"
+    },
+    {
+      "id": "65d60ca51920bff131836b29",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511644546,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"found10f_twitter\" class=\"mention\"\u003e@found10f_twitter\u003c/span\u003e а вы когда нибудь вообще слышали чтобы умпутун о чем то хорошо говорил"
+    },
+    {
+      "id": "65d60ca51920bff131836b2a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511644551,
+      "text": "хоть когда нибудь"
+    },
+    {
+      "id": "65d60ca51920bff131836b2b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511644561,
+      "text": "если не сильно ругает значит что-то хорошее"
+    },
+    {
+      "id": "65d60ca51920bff131836b2c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644567,
+      "text": "Written in    C, C++ (Runtime)\u003cbr/\u003eC# (Unity API)[1]"
+    },
+    {
+      "id": "65d60ca51920bff131836b2d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511644569,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"underscorekadji\" class=\"mention\"\u003e@underscorekadji\u003c/span\u003e оооо"
+    },
+    {
+      "id": "65d60ca51920bff131836b2e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511644573,
+      "text": "==\u0026gt; OpenNews: GitHub добавил средства информирования об уязвимостях в репозиториях - \u003ca href=\"http://www.opennet.ru/opennews/art.shtml?num=47586\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttp://www.opennet.ru/opennews/art.shtml?num=47586\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b2f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kostya",
+      "datetime": 1511644577,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e Об Аппле хорошо всегда говорит."
+    },
+    {
+      "id": "65d60ca51920bff131836b30",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644588,
+      "text": "бьет значит любит"
+    },
+    {
+      "id": "65d60ca51920bff131836b31",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511644595,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"found10f_twitter\" class=\"mention\"\u003e@found10f_twitter\u003c/span\u003e ну из того что я слышал нет"
+    },
+    {
+      "id": "65d60ca51920bff131836b32",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511644622,
+      "text": "он сначала 2 часа расказывает как все плохо и заканчивает а у остальных все еще хуже"
+    },
+    {
+      "id": "65d60ca51920bff131836b33",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644624,
+      "text": "по-моему это уж обсуждали несколько выпусков назад"
+    },
+    {
+      "id": "65d60ca51920bff131836b34",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644651,
+      "text": "герцог"
+    },
+    {
+      "id": "65d60ca51920bff131836b35",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kostya",
+      "datetime": 1511644678,
+      "text": "Да, обсуждали. Путун забыл, наверно."
+    },
+    {
+      "id": "65d60ca51920bff131836b36",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Umputun",
+      "datetime": 1511644725,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"found10f_twitter\" class=\"mention\"\u003e@found10f_twitter\u003c/span\u003e  забанить? у нас тут легко"
+    },
+    {
+      "id": "65d60ca51920bff131836b37",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644727,
+      "text": "скоро будем обсуждать что это никому не нужно и закрыли проект"
+    },
+    {
+      "id": "65d60ca51920bff131836b38",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644829,
+      "text": "а вот реально если с гитхабом что-нибудь случится что будет?"
+    },
+    {
+      "id": "65d60ca51920bff131836b39",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511644838,
+      "text": "и не на час а навсегда"
+    },
+    {
+      "id": "65d60ca51920bff131836b3a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511644863,
+      "text": "обсуждали, бобук тогда ещё говорил про issue-трекер гитхаба"
+    },
+    {
+      "id": "65d60ca51920bff131836b3b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511644886,
+      "text": "что его трудно потом куда-то перенести"
+    },
+    {
+      "id": "65d60ca51920bff131836b3c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511644888,
+      "text": "==\u0026gt; Station X Linux Machines - \u003ca href=\"https://stationx.rocks/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://stationx.rocks/\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b3d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511644891,
+      "text": "Тогда Все быстро уйдут в bitbucket видимо"
+    },
+    {
+      "id": "65d60ca51920bff131836b3e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511644906,
+      "text": "а битбакет прикольный кстати"
+    },
+    {
+      "id": "65d60ca51920bff131836b3f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511644922,
+      "text": "Самое главное - бесплатный )"
+    },
+    {
+      "id": "65d60ca51920bff131836b40",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Streltsov",
+      "datetime": 1511644978,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e и он ляжет. И уже не встанет от такого"
+    },
+    {
+      "id": "65d60ca51920bff131836b41",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645000,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"jnesspro\" class=\"mention\"\u003e@jnesspro\u003c/span\u003e тогда все в гитлаб"
+    },
+    {
+      "id": "65d60ca51920bff131836b42",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645003,
+      "text": "свой"
+    },
+    {
+      "id": "65d60ca51920bff131836b43",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511645013,
+      "text": "что за хипстеры танцуют?"
+    },
+    {
+      "id": "65d60ca51920bff131836b44",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645017,
+      "text": "чето на сайте по ссылке какие-то неправильные нерды"
+    },
+    {
+      "id": "65d60ca51920bff131836b45",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511645023,
+      "text": "куда катится это все"
+    },
+    {
+      "id": "65d60ca51920bff131836b46",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645028,
+      "text": "где вы таких нердов видели"
+    },
+    {
+      "id": "65d60ca51920bff131836b47",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511645038,
+      "text": "это нерды 21 века"
+    },
+    {
+      "id": "65d60ca51920bff131836b48",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511645103,
+      "text": "слово killer встречается всего лишь 1 раз на странице"
+    },
+    {
+      "id": "65d60ca51920bff131836b49",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "lego",
+      "datetime": 1511645201,
+      "text": "13"
+    },
+    {
+      "id": "65d60ca51920bff131836b4a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645201,
+      "text": "зачем вам в линуксе качественная матрица"
+    },
+    {
+      "id": "65d60ca51920bff131836b4b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645212,
+      "text": "вы всеравно будете кривые шрифты смотреть"
+    },
+    {
+      "id": "65d60ca51920bff131836b4c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645220,
+      "text": "с кривым сглаживанием"
+    },
+    {
+      "id": "65d60ca51920bff131836b4d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511645220,
+      "text": "так в линуксе же не поддерживаются hidpi экраны"
+    },
+    {
+      "id": "65d60ca51920bff131836b4e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511645253,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Erusy\" class=\"mention\"\u003e@Erusy\u003c/span\u003e подерживаются только криво почти во всех DE"
+    },
+    {
+      "id": "65d60ca51920bff131836b4f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511645261,
+      "text": "ну ок это отстой. А какая сейчас есть альтернатива макбуку но дешевле?"
+    },
+    {
+      "id": "65d60ca51920bff131836b50",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645269,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e с"
+    },
+    {
+      "id": "65d60ca51920bff131836b51",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511645285,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"polyx\" class=\"mention\"\u003e@polyx\u003c/span\u003e ну т.е. не поддерживаются, а скомпилировать и запустить на горе скриптов везде можно"
+    },
+    {
+      "id": "65d60ca51920bff131836b52",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511645291,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e xps 15\u0026#34;, thinkpad"
+    },
+    {
+      "id": "65d60ca51920bff131836b53",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645299,
+      "text": "\u003ca href=\"http://www.mi.com/en/mibookair/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttp://www.mi.com/en/mibookair/\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b54",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511645300,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  NVIDIA GeForce 940MX graphics card 1G GDDR5 RAM, frequency 5GHz Supports up to 3 displays and dual 4K video playback You can add 2 4K resolution displays, in full HD mode 3 screens are able to display different content USB Type-C and HDMI video output Supports 1080p resolution (up to 60Hz) Supports ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003e  Mi Global Home\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b55",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645330,
+      "text": "яблока нет он точно лучше макбука"
+    },
+    {
+      "id": "65d60ca51920bff131836b56",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645335,
+      "text": ")))"
+    },
+    {
+      "id": "65d60ca51920bff131836b57",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645351,
+      "text": "бобук ну как э135о500"
+    },
+    {
+      "id": "65d60ca51920bff131836b58",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Egor Gartman",
+      "datetime": 1511645356,
+      "text": "thinkpad\u0026#39;ы годные никогда не были особо дешевле макбуков"
+    },
+    {
+      "id": "65d60ca51920bff131836b59",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "HITMINION™",
+      "datetime": 1511645385,
+      "text": "Альтернатива макбуку, но дешевле - макбук 14/15 года"
+    },
+    {
+      "id": "65d60ca51920bff131836b5a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511645389,
+      "text": "да про конечно же кому нафиг нужен просто макбук"
+    },
+    {
+      "id": "65d60ca51920bff131836b5b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Andrey Ostanin",
+      "datetime": 1511645390,
+      "text": "Бобук, какую библиотеку нужно скачать и с какими юз-флагами собрать чтобы убрать шг?"
+    },
+    {
+      "id": "65d60ca51920bff131836b5c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Belenkov",
+      "datetime": 1511645398,
+      "text": "13\u0026#34; 2015"
+    },
+    {
+      "id": "65d60ca51920bff131836b5d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511645419,
+      "text": "хорошая альтернатива макбуку это макбук без тачбара"
+    },
+    {
+      "id": "65d60ca51920bff131836b5e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511645442,
+      "text": "а сяомишный ноут классно выглядит"
+    },
+    {
+      "id": "65d60ca51920bff131836b5f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "bobomurod",
+      "datetime": 1511645452,
+      "text": "пожалуйста"
+    },
+    {
+      "id": "65d60ca51920bff131836b60",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "lego",
+      "datetime": 1511645453,
+      "text": ":3"
+    },
+    {
+      "id": "65d60ca51920bff131836b61",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "bobomurod",
+      "datetime": 1511645458,
+      "text": "скажите про thinkpad новый"
+    },
+    {
+      "id": "65d60ca51920bff131836b62",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "bobomurod",
+      "datetime": 1511645458,
+      "text": "\u003ca href=\"https://3dnews.ru/959538\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://3dnews.ru/959538\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b63",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511645463,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Если вы заметили ошибку — выделите ее мышью и нажмите CTRL+ENTER. Компания Lenovo, купившая в 2005 году бизнес по производству ПК у IBM, трепетно чтит наследие Голубого гиганта. Большая часть торговых марок, ряд фирменных технологий, стиль и некоторые другие атрибуты машин IBM Think перекочевала в ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eLenovo представила ThinkPad Anniversary Edition 25: ThinkPad T470 в стиле ретро\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b64",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "bobomurod",
+      "datetime": 1511645479,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e \u003ca href=\"https://3dnews.ru/959538\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://3dnews.ru/959538\u003c/a\u003e чуть-чуть расскажите про это"
+    },
+    {
+      "id": "65d60ca51920bff131836b65",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511645483,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Если вы заметили ошибку — выделите ее мышью и нажмите CTRL+ENTER. Компания Lenovo, купившая в 2005 году бизнес по производству ПК у IBM, трепетно чтит наследие Голубого гиганта. Большая часть торговых марок, ряд фирменных технологий, стиль и некоторые другие атрибуты машин IBM Think перекочевала в ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eLenovo представила ThinkPad Anniversary Edition 25: ThinkPad T470 в стиле ретро\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b66",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511645493,
+      "text": "==\u0026gt; I just don’t want to be a software developer anymore - \u003ca href=\"https://medium.com/@melissamcewen/i-just-dont-want-to-be-a-software-developer-anymore-a371422069a1\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://medium.com/@melissamcewen/i-just-dont-want-to-be-a-software-developer-anymore-a371422069a1\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b67",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "bobomurod",
+      "datetime": 1511645500,
+      "text": "Thinkpad Unniversary Edition"
+    },
+    {
+      "id": "65d60ca51920bff131836b68",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mature Lady",
+      "datetime": 1511645540,
+      "text": "Умпутун опять про жизнь миллионеров рассказывает!?"
+    },
+    {
+      "id": "65d60ca51920bff131836b69",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511645553,
+      "text": "я вот сейчас как-раз выбираю новый ноут - у новых мак буков это вечная проблема с адаптерами и не надежной клавой, xps 15\u0026#34; тоже многие жалуются на проблемы то экран мирцает то просто вырубается рандомно, а surface book дорогой"
+    },
+    {
+      "id": "65d60ca51920bff131836b6a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kostya",
+      "datetime": 1511645569,
+      "text": "Мужики делают работу тяжелой. Ясно жеж."
+    },
+    {
+      "id": "65d60ca51920bff131836b6b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511645615,
+      "text": "а почему нет известных женщин художников, композиторов и математиков?"
+    },
+    {
+      "id": "65d60ca51920bff131836b6c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645657,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e да вы че полно их"
+    },
+    {
+      "id": "65d60ca51920bff131836b6d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645663,
+      "text": "их так много что пипец"
+    },
+    {
+      "id": "65d60ca51920bff131836b6e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "HITMINION™",
+      "datetime": 1511645669,
+      "text": "\u003ca href=\"https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%96%D0%B5%D0%BD%D1%89%D0%B8%D0%BD%D1%8B-%D0%BC%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B8\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%96%D0%B5%D0%BD%D1%89%D0%B8%D0%BD%D1%8B-%D0%BC%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B8\u003c/a\u003e парам-парам-пам"
+    },
+    {
+      "id": "65d60ca51920bff131836b6f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511645671,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Категория:Женщины-математики Материал из Википедии — свободной энциклопедии Страницы в категории «Женщины-математики» Показано 45 страниц из 45, находящихся в данной ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eКатегория:Женщины-математики — Википедия\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b70",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645679,
+      "text": "весь индустриальный дизайн это сплошные чудо женщины"
+    },
+    {
+      "id": "65d60ca51920bff131836b71",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511645680,
+      "text": "может эта тетка из статьи просто не делает больших проектов?"
+    },
+    {
+      "id": "65d60ca51920bff131836b72",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511645690,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e ага без википедии хотябы пять назвать сможете? вряд ли"
+    },
+    {
+      "id": "65d60ca51920bff131836b73",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645725,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e могу с ютубом - \u003ca href=\"https://www.youtube.com/user/HistoryofID/videos\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.youtube.com/user/HistoryofID/videos\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b74",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511645727,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Watch Queue Queue Watch QueueQueue The next video is ...\u003c/p\u003e\u003cp\u003e  _  HistoryofID\u003c/p\u003e\u003cul\u003e\n\u003cli\u003eYouTube_\u003c/li\u003e\n\u003c/ul\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b75",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kostya",
+      "datetime": 1511645736,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e  Много женщин попадается с ПхД в математике."
+    },
+    {
+      "id": "65d60ca51920bff131836b76",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645736,
+      "text": "))) это жульничество немного"
+    },
+    {
+      "id": "65d60ca51920bff131836b77",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645746,
+      "text": "но там реально крутые тетки очень"
+    },
+    {
+      "id": "65d60ca51920bff131836b78",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645752,
+      "text": "мужики на их фоне ничто"
+    },
+    {
+      "id": "65d60ca51920bff131836b79",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645776,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e я могу математика любимую мою назвать хана фрай"
+    },
+    {
+      "id": "65d60ca51920bff131836b7a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511645846,
+      "text": "ну ок есть пара в математике художники и композиторы есть?"
+    },
+    {
+      "id": "65d60ca51920bff131836b7b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645881,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e \u003ca href=\"https://www.youtube.com/watch?v=lCjspXB5F4A\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.youtube.com/watch?v=lCjspXB5F4A\u003c/a\u003e во смотрите какая красавица и умницп"
+    },
+    {
+      "id": "65d60ca51920bff131836b7c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511645884,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Thanks Audible: \u003ca href=\"http://www\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttp://www\u003c/a\u003e. audible. com/numberphile More links \u0026amp; stuff in full description below ↓↓↓ Hannah Fry on the mathematics of crime and terrorism, on which she has co-authored a new paper. The paper: \u003ca href=\"http://bit\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttp://bit\u003c/a\u003e. ly/1nKR7Lk (open access version) Support us on Patreon: \u003ca href=\"http://www\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttp://www\u003c/a\u003e. patreon. ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eThe Mathematics of Crime and Terrorism  - Numberphile - YouTube\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b7d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645885,
+      "text": "ой"
+    },
+    {
+      "id": "65d60ca51920bff131836b7e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511645889,
+      "text": "ща поправлю"
+    },
+    {
+      "id": "65d60ca51920bff131836b7f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511645949,
+      "text": "ну могла бы пойти в управление"
+    },
+    {
+      "id": "65d60ca51920bff131836b80",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511645959,
+      "text": "и определять как оно будет от начала и до конца"
+    },
+    {
+      "id": "65d60ca51920bff131836b81",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511646018,
+      "text": "==\u0026gt; YouTube returns to the Amazon Echo Show - \u003ca href=\"https://techcrunch.com/2017/11/21/youtube-returns-to-the-amazon-echo-show/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://techcrunch.com/2017/11/21/youtube-returns-to-the-amazon-echo-show/\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b82",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511646022,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e художницы есть выше но я их не помню по именам а вот композиторов \u003ca href=\"http://www.youtube.com/watch?v=AlhkwHSZMyg\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ewww.youtube.com/watch?v=AlhkwHSZMyg\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b83",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511646031,
+      "text": "женщины вообще молодцы"
+    },
+    {
+      "id": "65d60ca51920bff131836b84",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511646045,
+      "text": "эко-шоу)"
+    },
+    {
+      "id": "65d60ca51920bff131836b85",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511646049,
+      "text": "зои хеатинг"
+    },
+    {
+      "id": "65d60ca51920bff131836b86",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511646067,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e рукалицо"
+    },
+    {
+      "id": "65d60ca51920bff131836b87",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511646107,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e че она крутой компазитр"
+    },
+    {
+      "id": "65d60ca51920bff131836b88",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511646116,
+      "text": "я ее слушаю и мне нра"
+    },
+    {
+      "id": "65d60ca51920bff131836b89",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511646123,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e окей ))"
+    },
+    {
+      "id": "65d60ca51920bff131836b8a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511646212,
+      "text": "а на новый киндл будет?"
+    },
+    {
+      "id": "65d60ca51920bff131836b8b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexandr Duplishchev",
+      "datetime": 1511646283,
+      "text": "какая тонкая подводка! мастерство)"
+    },
+    {
+      "id": "65d60ca51920bff131836b8c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511646291,
+      "text": "а у vscale будуд скидосы в киберпонедельник?"
+    },
+    {
+      "id": "65d60ca51920bff131836b8d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511646335,
+      "text": "==\u0026gt; maxpert/raspchat - \u003ca href=\"https://github.com/maxpert/raspchat/releases/tag/v1.0.0-alpha\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://github.com/maxpert/raspchat/releases/tag/v1.0.0-alpha\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b8e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Den",
+      "datetime": 1511646572,
+      "text": "на редис выносят - там есть паб саб"
+    },
+    {
+      "id": "65d60ca51920bff131836b8f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Den",
+      "datetime": 1511646769,
+      "text": "а как передавать кроме json?"
+    },
+    {
+      "id": "65d60ca51920bff131836b90",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry Polishchuk",
+      "datetime": 1511646803,
+      "text": "точнее что вместо json? тоже интересует"
+    },
+    {
+      "id": "65d60ca51920bff131836b91",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Viacheslav Makarov",
+      "datetime": 1511646835,
+      "text": "\u0026#34;Фуксию\u0026#34;"
+    },
+    {
+      "id": "65d60ca51920bff131836b92",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511646855,
+      "text": "че на свифт гонят"
+    },
+    {
+      "id": "65d60ca51920bff131836b93",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1511646858,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Avally\" class=\"mention\"\u003e@Avally\u003c/span\u003e Я передавал сообщения простым текстом, отделяя новое сообщение символом с кодом 1 в начале - минимум затрат."
+    },
+    {
+      "id": "65d60ca51920bff131836b94",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511646885,
+      "text": "swift это как groovy"
+    },
+    {
+      "id": "65d60ca51920bff131836b95",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511646891,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e аааааааа"
+    },
+    {
+      "id": "65d60ca51920bff131836b96",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Den",
+      "datetime": 1511646930,
+      "text": "так на стороне браузера норм мессадж баф будет?"
+    },
+    {
+      "id": "65d60ca51920bff131836b97",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511647097,
+      "text": "==\u0026gt; Google collects Android users\u0026#39; locations even when location services are disabled - \u003ca href=\"https://qz.com/1131515/google-collects-android-users-locations-even-when-location-services-are-disabled/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://qz.com/1131515/google-collects-android-users-locations-even-when-location-services-are-disabled/\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b98",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dima Tolkach",
+      "datetime": 1511647456,
+      "text": "3g не переключает внезапно. он пользуется двумя сразу в зависимости от уровня сигнала"
+    },
+    {
+      "id": "65d60ca51920bff131836b99",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dima Tolkach",
+      "datetime": 1511647536,
+      "text": "\u003ca href=\"https://ru.wikipedia.org/wiki/3G\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://ru.wikipedia.org/wiki/3G\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b9a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511647538,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Материал из Википедии — свободной энциклопедии 3G (от англ.  third generation — третье поколение), технологии мобильной связи 3 поколения — набор услуг, который объединяет как высокоскоростной мобильный доступ с услугами сети Интернет, так и технологию радиосвязи, которая создаёт канал передачи ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003e3G — Википедия\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836b9b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511647598,
+      "text": "Спасибо, у меня Алиса проснулась"
+    },
+    {
+      "id": "65d60ca51920bff131836b9c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511647854,
+      "text": "а разве имгур кто-то юзает кроме как хостинг картинок для реддита"
+    },
+    {
+      "id": "65d60ca51920bff131836b9d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1511647862,
+      "text": "конечно"
+    },
+    {
+      "id": "65d60ca51920bff131836b9e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511647882,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"polyx\" class=\"mention\"\u003e@polyx\u003c/span\u003e у меня по умолчанию все скрины туда грузятся автоматом"
+    },
+    {
+      "id": "65d60ca51920bff131836b9f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1511647887,
+      "text": "реддит сейчас сам хостит картинки"
+    },
+    {
+      "id": "65d60ca51920bff131836ba0",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511647892,
+      "text": "даже те которые случайно делаю"
+    },
+    {
+      "id": "65d60ca51920bff131836ba1",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511647900,
+      "text": "но я удаляю все раз в месяц"
+    },
+    {
+      "id": "65d60ca51920bff131836ba2",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511647905,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e ну многие по привычке грузят на имгур"
+    },
+    {
+      "id": "65d60ca51920bff131836ba3",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511647939,
+      "text": "в православии черти жи"
+    },
+    {
+      "id": "65d60ca51920bff131836ba4",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511647948,
+      "text": "какие там демоны"
+    },
+    {
+      "id": "65d60ca51920bff131836ba5",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Viacheslav Makarov",
+      "datetime": 1511648084,
+      "text": "начиная с Android Oreo эту лавочку свободы потихоньку закрывают. Уже нельзя просто так жить в бэкграунде без видимости для пользователя"
+    },
+    {
+      "id": "65d60ca51920bff131836ba6",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kostya",
+      "datetime": 1511648145,
+      "text": "чтоб фейсАйди сработал надо перекреститься."
+    },
+    {
+      "id": "65d60ca51920bff131836ba7",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1511648164,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"ksenks\" class=\"mention\"\u003e@ksenks\u003c/span\u003e какие ещё 3 типа ? (Плеер, навигатор..) какие ещё?"
+    },
+    {
+      "id": "65d60ca51920bff131836ba8",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511648164,
+      "text": "вместо правовой информации и лицензий жития святых и отче наш"
+    },
+    {
+      "id": "65d60ca51920bff131836ba9",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Stas Burnashev",
+      "datetime": 1511648181,
+      "text": "Так с аплейтами новые демоны"
+    },
+    {
+      "id": "65d60ca51920bff131836baa",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511648197,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e может кажется просто?"
+    },
+    {
+      "id": "65d60ca51920bff131836bab",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511648226,
+      "text": "добро пожаловать в капитализм, железо стареет, ухудшается сопротивление контактов и всё становится медленнее"
+    },
+    {
+      "id": "65d60ca51920bff131836bac",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511648263,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e музыкальные приложения, например для гитары"
+    },
+    {
+      "id": "65d60ca51920bff131836bad",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexandr Duplishchev",
+      "datetime": 1511648298,
+      "text": "как с виндой - та тоже спустя год начинает тормозить"
+    },
+    {
+      "id": "65d60ca51920bff131836bae",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry Polishchuk",
+      "datetime": 1511648310,
+      "text": "да это всё заговор, чтобы покупали новые телефоны"
+    },
+    {
+      "id": "65d60ca51920bff131836baf",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511648318,
+      "text": "запрограммированное устаревание. старые айфоны, например 4s тоже сейчас тормозят, даже после всех возможных ресетов"
+    },
+    {
+      "id": "65d60ca51920bff131836bb0",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511648336,
+      "text": "какая фрагментация на flash-девайсах?"
+    },
+    {
+      "id": "65d60ca51920bff131836bb1",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511648350,
+      "text": "в смысле там же дефрагментация не нужна же"
+    },
+    {
+      "id": "65d60ca51920bff131836bb2",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Sergii Pechenizkyi",
+      "datetime": 1511648460,
+      "text": "Бобук, в этот раз пошли. Начиная с marsmallow начали подрезать бекграунд. и сейчас уже хорошо продвинулись в этом направлении \u003ca href=\"https://developer.android.com/about/versions/oreo/background.html#services\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://developer.android.com/about/versions/oreo/background.html#services\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836bb3",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511648462,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  OverviewBackground Service LimitationsBroadcast LimitationsMigration Guide Whenever an app runs in the background, it consumes some of the device\u0026#39;slimited resources, like RAM. This can result in an impaired user experience,especially if the user is using a resource-intensive app, such as playing ...\u003c/p\u003e\u003cp\u003e  _\u003c/p\u003e\u003cp\u003e  Background Execution Limits | Android Developers\u003c/p\u003e\u003cp\u003e_\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836bb4",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511648469,
+      "text": "flash-память из коробки фрагментирована же, ало"
+    },
+    {
+      "id": "65d60ca51920bff131836bb5",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511648477,
+      "text": "т.е. айфон дефрагментирует память ?"
+    },
+    {
+      "id": "65d60ca51920bff131836bb6",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Sergey Ohriménko",
+      "datetime": 1511648477,
+      "text": "да просто обновленный софт более требователен к ресурсам (больше анимации и т.д.)"
+    },
+    {
+      "id": "65d60ca51920bff131836bb7",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kostya",
+      "datetime": 1511648517,
+      "text": "В винде вроде как сервис дефрагментации отключен для ССД."
+    },
+    {
+      "id": "65d60ca51920bff131836bb8",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1511648584,
+      "text": "Svolentin что ты имеешь ввиду?"
+    },
+    {
+      "id": "65d60ca51920bff131836bb9",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511648594,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"found10f_twitter\" class=\"mention\"\u003e@found10f_twitter\u003c/span\u003e везде отключена - дефрагментация срок работы ссд уменьшает безумно"
+    },
+    {
+      "id": "65d60ca51920bff131836bba",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1511648608,
+      "text": "флеши память из коробки не линейна"
+    },
+    {
+      "id": "65d60ca51920bff131836bbb",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1511648615,
+      "text": "это да"
+    },
+    {
+      "id": "65d60ca51920bff131836bbc",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511648649,
+      "text": "а без аналогий можно объяснить ?"
+    },
+    {
+      "id": "65d60ca51920bff131836bbd",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1511648650,
+      "text": "но чем больше у тебя хаотичная занятость \u0026#34;диска\u0026#34;, тем больше времени на сохранение и чтение."
+    },
+    {
+      "id": "65d60ca51920bff131836bbe",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511648671,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e я о том, что железо устаревает физически (окисляется там итд), тормозит не потому, что фрагментация памяти, даже если бы, допустим, это влияло"
+    },
+    {
+      "id": "65d60ca51920bff131836bbf",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511648675,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e трим же если включить не будет хаотичной занятомти"
+    },
+    {
+      "id": "65d60ca51920bff131836bc0",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kostya",
+      "datetime": 1511648694,
+      "text": "Обычная история. Провайдеры лоббируют свои интересы и хотят срубить денег с Ютуба и Нетфликса."
+    },
+    {
+      "id": "65d60ca51920bff131836bc1",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511648696,
+      "text": "т.е. андроидный девайс имеет смысл сбрасывать до заводских настроек и заново накатывать весь софт раз в год?"
+    },
+    {
+      "id": "65d60ca51920bff131836bc2",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1511648715,
+      "text": "Svolentin да нефига, это ж не объясняет почему айфон тормозит через 4 года, а андроид через год, при том что они сделаны на одном пегатроне или фоксконе"
+    },
+    {
+      "id": "65d60ca51920bff131836bc3",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511648796,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e может у телефонов с андроедом железо более неочень, чем у айфонов?"
+    },
+    {
+      "id": "65d60ca51920bff131836bc4",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1511648810,
+      "text": "не, они почти одинаковые по железу"
+    },
+    {
+      "id": "65d60ca51920bff131836bc5",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511648926,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Svolentin\" class=\"mention\"\u003e@Svolentin\u003c/span\u003e ксения намекала на деградацию комплектующих да"
+    },
+    {
+      "id": "65d60ca51920bff131836bc6",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511648956,
+      "text": "Грей опять начал свою русофобию."
+    },
+    {
+      "id": "65d60ca51920bff131836bc7",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511648977,
+      "text": "но на топовых самсунгах класс комплектующих тоже первый, как и у айфонов"
+    },
+    {
+      "id": "65d60ca51920bff131836bc8",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "screed",
+      "datetime": 1511648979,
+      "text": "тебя ещё и могут на подписку оформить просто так"
+    },
+    {
+      "id": "65d60ca51920bff131836bc9",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511648987,
+      "text": "ну значит изза того что андроед  открыт как винда и засирается за год, а айфон не дает себя засирать, но всё равно, любое новое устройство работает отлично, даже если не топчик,  и наоборот, даже топчик будет со временем тормозить, к сожалению :("
+    },
+    {
+      "id": "65d60ca51920bff131836bca",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511649023,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"screed\" class=\"mention\"\u003e@screed\u003c/span\u003e И чато тебя подписывают на платную подписку?"
+    },
+    {
+      "id": "65d60ca51920bff131836bcb",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "screed",
+      "datetime": 1511649056,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"pasha-gooff\" class=\"mention\"\u003e@pasha-gooff\u003c/span\u003e было пару раз, когда просто заходил на сайт из поиска"
+    },
+    {
+      "id": "65d60ca51920bff131836bcc",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511649089,
+      "text": "интересно начнёт ли гугл в этой ситуации разрешать установку блокировщика рекламы в хром на андроиде"
+    },
+    {
+      "id": "65d60ca51920bff131836bcd",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1511649090,
+      "text": "Хм... У меня небыло ни разу на Мегафоне. На МТС боло сомтоянно."
+    },
+    {
+      "id": "65d60ca51920bff131836bce",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511649092,
+      "text": "да ну сложный"
+    },
+    {
+      "id": "65d60ca51920bff131836bcf",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511649094,
+      "text": "2 недели в среднем нужно чтобы перейти к соседнему оператору"
+    },
+    {
+      "id": "65d60ca51920bff131836bd0",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511649098,
+      "text": "все просто и быстро было"
+    },
+    {
+      "id": "65d60ca51920bff131836bd1",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511649114,
+      "text": "1 заявление в любом офисе, приехать с пачпортом"
+    },
+    {
+      "id": "65d60ca51920bff131836bd2",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Stas Burnashev",
+      "datetime": 1511649399,
+      "text": ". Есть n26 в Европе. Туда перетекают"
+    },
+    {
+      "id": "65d60ca51920bff131836bd3",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "screed",
+      "datetime": 1511649412,
+      "text": "приложение же мастхэв для банка"
+    },
+    {
+      "id": "65d60ca51920bff131836bd4",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1511649571,
+      "text": "\u003ca href=\"https://www.gazeta.ru/tech/news/2017/11/25/n_10860848.shtml\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.gazeta.ru/tech/news/2017/11/25/n_10860848.shtml\u003c/a\u003e говорят из-за иконок Apple стала популярна. Серьёзно, так и говорят, что дело в иконках."
+    },
+    {
+      "id": "65d60ca51920bff131836bd5",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "HITMINION™",
+      "datetime": 1511649572,
+      "text": "Тинькофф банк по-украински"
+    },
+    {
+      "id": "65d60ca51920bff131836bd6",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511649574,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Митрополит Волоколамский Иларион связал популярность продукции компании Apple с тем, что она использовала опыт, практикующийся в церкви. Об этом он рассказал в программе «Церковь и мир» на телеканале «Россия-24», передает «Интерфакс». «Когда компьютеры только создавались, а я имел возможность ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003e В РПЦ рассказали, как Apple вдохновлялась опытом церкви - Газета.Ru | Новости  \u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836bd7",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Stas Burnashev",
+      "datetime": 1511649590,
+      "text": "В России встреча с агентом это требование ЦБ"
+    },
+    {
+      "id": "65d60ca51920bff131836bd8",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511649608,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"qqalexqq\" class=\"mention\"\u003e@qqalexqq\u003c/span\u003e они правы"
+    },
+    {
+      "id": "65d60ca51920bff131836bd9",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511649626,
+      "text": "пользователи покупают приложения из-за иконок"
+    },
+    {
+      "id": "65d60ca51920bff131836bda",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511649628,
+      "text": "Святой Стив"
+    },
+    {
+      "id": "65d60ca51920bff131836bdb",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511649630,
+      "text": "в основном"
+    },
+    {
+      "id": "65d60ca51920bff131836bdc",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1511649632,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e Действительно, всё дело в иконах. Назови они их документами - всё пздц"
+    },
+    {
+      "id": "65d60ca51920bff131836bdd",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511649649,
+      "text": "и покупка приложения для них сравнима с покупкой че го то физического"
+    },
+    {
+      "id": "65d60ca51920bff131836bde",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511649653,
+      "text": "на  это исследования были"
+    },
+    {
+      "id": "65d60ca51920bff131836bdf",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511649662,
+      "text": "так что да иконка очень важна"
+    },
+    {
+      "id": "65d60ca51920bff131836be0",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1511649687,
+      "text": "Потому что святая"
+    },
+    {
+      "id": "65d60ca51920bff131836be1",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511649717,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e ну ваще то это порча трафика"
+    },
+    {
+      "id": "65d60ca51920bff131836be2",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Stas Burnashev",
+      "datetime": 1511649738,
+      "text": "А в ssl они тоже вставляют??"
+    },
+    {
+      "id": "65d60ca51920bff131836be3",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511649762,
+      "text": "А это новое или было уже?\u003cbr/\u003e\u003ca href=\"https://i.redd.it/ygatitymd5001.jpg\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://i.redd.it/ygatitymd5001.jpg\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836be4",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511649827,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e я не видел"
+    },
+    {
+      "id": "65d60ca51920bff131836be5",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511649830,
+      "text": "ооо текен"
+    },
+    {
+      "id": "65d60ca51920bff131836be6",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511649836,
+      "text": "ТЕКЕН"
+    },
+    {
+      "id": "65d60ca51920bff131836be7",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511649857,
+      "text": "кто читает договор в игре"
+    },
+    {
+      "id": "65d60ca51920bff131836be8",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511649881,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"umputun\" class=\"mention\"\u003e@umputun\u003c/span\u003e попробуйте \u003ca href=\"http://store.steampowered.com/app/268910/Cuphead/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttp://store.steampowered.com/app/268910/Cuphead/\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836be9",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511649883,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  © 2017 StudioMDHR Entertainment Inc. All Rights Reserved. Cuphead™ and StudioMDHR™ are trademarks and/or registered trademarks of StudioMDHR Entertainment Inc. throughout the world. About This Game Cuphead is a classic run and gun action game heavily focused on boss battles. Inspired by cartoons of ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eCuphead on Steam\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836bea",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511649939,
+      "text": "а они в JSON тоже вставляют рекламу?"
+    },
+    {
+      "id": "65d60ca51920bff131836beb",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511650010,
+      "text": "мегафон браузер хаха"
+    },
+    {
+      "id": "65d60ca51920bff131836bec",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650067,
+      "text": "в законе черным по белому"
+    },
+    {
+      "id": "65d60ca51920bff131836bed",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650077,
+      "text": "запрещены любые средства обхода"
+    },
+    {
+      "id": "65d60ca51920bff131836bee",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650084,
+      "text": "только в случае"
+    },
+    {
+      "id": "65d60ca51920bff131836bef",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511650088,
+      "text": "оружием же нельзя пользоваться без разрешения так и впн сделают"
+    },
+    {
+      "id": "65d60ca51920bff131836bf0",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650091,
+      "text": "если средства"
+    },
+    {
+      "id": "65d60ca51920bff131836bf1",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650104,
+      "text": "использовались для доступа к сайтам"
+    },
+    {
+      "id": "65d60ca51920bff131836bf2",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650135,
+      "text": "из списка черного"
+    },
+    {
+      "id": "65d60ca51920bff131836bf3",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650320,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e ну оружие в рф всегда запрещено было"
+    },
+    {
+      "id": "65d60ca51920bff131836bf4",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650325,
+      "text": "вообще всегда"
+    },
+    {
+      "id": "65d60ca51920bff131836bf5",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650337,
+      "text": "даже после второй мировой всех разуружили"
+    },
+    {
+      "id": "65d60ca51920bff131836bf6",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650341,
+      "text": "сразу"
+    },
+    {
+      "id": "65d60ca51920bff131836bf7",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511650475,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e и что?"
+    },
+    {
+      "id": "65d60ca51920bff131836bf8",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650510,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"malamud\" class=\"mention\"\u003e@malamud\u003c/span\u003e то что с впном не так"
+    },
+    {
+      "id": "65d60ca51920bff131836bf9",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511650527,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e посмотрим"
+    },
+    {
+      "id": "65d60ca51920bff131836bfa",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511650723,
+      "text": "оддержка XFS была удалена в FreeBSD 10."
+    },
+    {
+      "id": "65d60ca51920bff131836bfb",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "asapelkin",
+      "datetime": 1511650755,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e Оружие в РФ запрещено? Это какое? В магазинах дробовики, снайперские винтовки, пулеметы,  карабины. Все кроме пистолетов."
+    },
+    {
+      "id": "65d60ca51920bff131836bfc",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650779,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"asapelkin\" class=\"mention\"\u003e@asapelkin\u003c/span\u003e вы разрешение на них получить попробуйте"
+    },
+    {
+      "id": "65d60ca51920bff131836bfd",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650800,
+      "text": "любой огнестрел так просто не купить"
+    },
+    {
+      "id": "65d60ca51920bff131836bfe",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "asapelkin",
+      "datetime": 1511650834,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e Эм, пробовал, получил на две единицы. В чем проблема?"
+    },
+    {
+      "id": "65d60ca51920bff131836bff",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650851,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"asapelkin\" class=\"mention\"\u003e@asapelkin\u003c/span\u003e ооо у меня сейчас разрыв шаблона"
+    },
+    {
+      "id": "65d60ca51920bff131836c00",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650868,
+      "text": "мне все втирают что это нереально и я верю"
+    },
+    {
+      "id": "65d60ca51920bff131836c01",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "asapelkin",
+      "datetime": 1511650904,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e Заморочно в разрешиловку было ходить в рабочее время 2 раза, это да. Но так как большая часть действий через интернет (получение охот билета и подачи заявляений) то в принципе не проблема."
+    },
+    {
+      "id": "65d60ca51920bff131836c02",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650949,
+      "text": "вы вкурсе что новая гельветика это ариал?"
+    },
+    {
+      "id": "65d60ca51920bff131836c03",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511650956,
+      "text": "че вы там несете"
+    },
+    {
+      "id": "65d60ca51920bff131836c04",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "neurohunter",
+      "datetime": 1511651003,
+      "text": "А можно ссылку на обсуждаемое?"
+    },
+    {
+      "id": "65d60ca51920bff131836c05",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Sergey Petrenko",
+      "datetime": 1511651034,
+      "text": "\u003ca href=\"https://www.youtube.com/watch?v=xcs9snQnkJs\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.youtube.com/watch?v=xcs9snQnkJs\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836c06",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511651035,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  \u0026#34;Eye On\u0026#34; is a film series focusing on the increasingly convergent worlds of science, technology and art. In this segment, we introduce IBM Plex, our first bespoke typeface. Watch \u0026#34;Eye On\u0026#34; Episode 2: The Make Lab: \u003ca href=\"https://youtu\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://youtu\u003c/a\u003e. ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003e\u0026#34;Eye On\u0026#34; Episode 2: The Font - YouTube\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836c07",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511651043,
+      "text": "\u003ca href=\"https://www.fontsquirrel.com/fonts/ibm-plex\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.fontsquirrel.com/fonts/ibm-plex\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836c08",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511651044,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  SIL Open Font License v1.10 This license can also be found at this permalink: \u003ca href=\"https://www\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www\u003c/a\u003e. fontsquirrel. com/license/ibm-plex # IBM Plex Typeface Copyright Â© 2017 IBM Corp. with Reserved Font Name “Plex” This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eIBM Plex Font Free by IBM » Font Squirrel\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836c09",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511651122,
+      "text": "\u003cp\u003eПовторюсь... Вот скажите, кто тут мигрировал на новые айфоны, разве эта штука не все переносит?\u003cbr/\u003e\u003ca href=\"https://support.apple.com/ru-ru/HT201269#quick\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://support.apple.com/ru-ru/HT201269#quick\u003c/a\u003e\u003c/p\u003e\u003cp\u003eК чему Ксюша бекапит через айтюнс 8 часов, зачем эти извращения?\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836c0a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511651123,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Перенос содержимого с использовавшегося ранее устройства с iOS на новое устройство iPhone, iPad или iPod touch В этой статье описывается, как настроить новое устройство с iOS, используя для этого резервную копию данных с использовавшегося ранее iPhone, iPad или iPod touch. Подготовка Если у вас ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eПеренос содержимого с использовавшегося ранее устройства с iOS на новое устройство iPhone, iPad или iPod touch - Служба поддержки Apple\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836c0b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651135,
+      "text": "вы клевые"
+    },
+    {
+      "id": "65d60ca51920bff131836c0c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Sergey Petrenko",
+      "datetime": 1511651137,
+      "text": "Картинка для послешоу \u003ca href=\"https://blognot.co/wp-content/uploads/2017/11/DPQTRd0VQAAAb5s.jpg\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://blognot.co/wp-content/uploads/2017/11/DPQTRd0VQAAAb5s.jpg\u003c/a\u003e — реальная статуя во дворе католической школы в Австралии."
+    },
+    {
+      "id": "65d60ca51920bff131836c0d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651139,
+      "text": "спасибо"
+    },
+    {
+      "id": "65d60ca51920bff131836c0e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651159,
+      "text": "посмотрите все future man от хулу пожалуйста"
+    },
+    {
+      "id": "65d60ca51920bff131836c0f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651166,
+      "text": "я хочу второй сезон"
+    },
+    {
+      "id": "65d60ca51920bff131836c10",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651170,
+      "text": "так что давайтен"
+    },
+    {
+      "id": "65d60ca51920bff131836c11",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511651194,
+      "text": "Еще must watch - Dirk Gently"
+    },
+    {
+      "id": "65d60ca51920bff131836c12",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "screed",
+      "datetime": 1511651200,
+      "text": "А панишер по мясу жестче сорвиголовы?"
+    },
+    {
+      "id": "65d60ca51920bff131836c13",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651212,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"polyx\" class=\"mention\"\u003e@polyx\u003c/span\u003e ооо спс как раз мне что то новое надо"
+    },
+    {
+      "id": "65d60ca51920bff131836c14",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "screed",
+      "datetime": 1511651216,
+      "text": "27 членов"
+    },
+    {
+      "id": "65d60ca51920bff131836c15",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511651239,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Modi34\" class=\"mention\"\u003e@Modi34\u003c/span\u003e имей ввиду там несколько разных - смотри тот который начался в 2016"
+    },
+    {
+      "id": "65d60ca51920bff131836c16",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651250,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"polyx\" class=\"mention\"\u003e@polyx\u003c/span\u003e оки"
+    },
+    {
+      "id": "65d60ca51920bff131836c17",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Stas Burnashev",
+      "datetime": 1511651299,
+      "text": "Mr Mercedes норм"
+    },
+    {
+      "id": "65d60ca51920bff131836c18",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651311,
+      "text": "\u003ca href=\"https://unix.stackexchange.com/questions/405783/why-does-man-print-gimme-gimme-gimme-at-0030\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://unix.stackexchange.com/questions/405783/why-does-man-print-gimme-gimme-gimme-at-0030\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836c19",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511651313,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Dear \u003cspan data-link-type=\"mention\" data-screen-name=\"colmmacuait\" class=\"mention\"\u003e@colmmacuait\u003c/span\u003e, I think that if you type \u0026#34;man\u0026#34; at 0001 hours it should print \u0026#34;gimme gimme gimme\u0026#34;. #abba \u003cspan data-link-type=\"mention\" data-screen-name=\"marnanel\" class=\"mention\"\u003e@marnanel\u003c/span\u003e - 3 November 2011 er, that was my fault, I suggested it. Sorry. Pretty much the whole story is in the commit. The maintainer of man is a good friend of mine, and one day six years ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003edate - Why does man print \u0026#34;gimme gimme gimme\u0026#34; at 00:30? - Unix \u0026amp; Linux Stack Exchange\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836c1a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511651393,
+      "text": "Еще фан факт - он создался когда чувак написал сюжет для доктора а его не приняли в итоге он взял и переделал немного сюжет и получился Dirk Gently"
+    },
+    {
+      "id": "65d60ca51920bff131836c1b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651395,
+      "text": "ыыыыыыыы"
+    },
+    {
+      "id": "65d60ca51920bff131836c1c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651398,
+      "text": "слуги народа"
+    },
+    {
+      "id": "65d60ca51920bff131836c1d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511651418,
+      "text": "Схолистическое агенство Дирка Джентли кстати первый сезон вполне ок"
+    },
+    {
+      "id": "65d60ca51920bff131836c1e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511651422,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e а где ты смотришь сериалы? Качаешь с торентов?"
+    },
+    {
+      "id": "65d60ca51920bff131836c1f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "screed",
+      "datetime": 1511651438,
+      "text": "Mindhunter попробуйте"
+    },
+    {
+      "id": "65d60ca51920bff131836c20",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511651446,
+      "text": "В пунктах домашнего проката)"
+    },
+    {
+      "id": "65d60ca51920bff131836c21",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651448,
+      "text": "сейчас же новый сериал с хабенским какой то хороший все говорят"
+    },
+    {
+      "id": "65d60ca51920bff131836c22",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511651450,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"zedwizard\" class=\"mention\"\u003e@zedwizard\u003c/span\u003e второй прям супер"
+    },
+    {
+      "id": "65d60ca51920bff131836c23",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Andrey Ostanin",
+      "datetime": 1511651460,
+      "text": "Мне, кстати, больше зашёл британский Дирк Джентли."
+    },
+    {
+      "id": "65d60ca51920bff131836c24",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511651478,
+      "text": "Британский это какой?"
+    },
+    {
+      "id": "65d60ca51920bff131836c25",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511651486,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"kaberc\" class=\"mention\"\u003e@kaberc\u003c/span\u003e я его попробовал после нового както не то."
+    },
+    {
+      "id": "65d60ca51920bff131836c26",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511651489,
+      "text": "сериал должен быть с окончанием"
+    },
+    {
+      "id": "65d60ca51920bff131836c27",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511651499,
+      "text": "смотреть что-то лет десть никакого толку нет"
+    },
+    {
+      "id": "65d60ca51920bff131836c28",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651508,
+      "text": "вот нашел \u003ca href=\"https://www.kinopoisk.ru/film/trockiy-2017-1008339/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.kinopoisk.ru/film/trockiy-2017-1008339/\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836c29",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511651514,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  1940 год. Укрывающийся в Мексике политический эмигрант Лев Троцкий, потеряв за одиннадцать лет изгнания всех близких, понимает: Сталин будет преследовать его до конца дней. От него можно бежать, но нельзя спрятаться. Троцкий остается, чтобы дать бой. Но его оружием станут не пули, а слова. ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eТроцкий (2017, сериал, 1 сезон) — КиноПоиск\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836c2a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Andrey Ostanin",
+      "datetime": 1511651515,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"zedwizard\" class=\"mention\"\u003e@zedwizard\u003c/span\u003e \u003ca href=\"https://soap4.me/soap/Dirk_Gently/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://soap4.me/soap/Dirk_Gently/\u003c/a\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836c2b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1511651516,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  0 0 0 retweet Dirk Gently (Дирк Джентли) Эксцентричный частный детектив Дирк Джентли использует «холистические» методы — он верит, что все во вселенной взаимосвязано. Когда Дирка нанимает для нахождения кота престарелая Рус, он вместе с невольным помощником Ричардом МакДаффом обыскивают ангар, ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eDirk Gently (Дирк Джентли) | soap4.me\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d60ca51920bff131836c2c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511651516,
+      "text": "один сезон 8-10 серий и все"
+    },
+    {
+      "id": "65d60ca51920bff131836c2d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651521,
+      "text": "я если переборю тот факт что он из рф посмотрю"
+    },
+    {
+      "id": "65d60ca51920bff131836c2e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511651529,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"zedwizard\" class=\"mention\"\u003e@zedwizard\u003c/span\u003e Тот который старый. Новый 2016 года от BBC US, а было еще несколько попыток от BBC UK"
+    },
+    {
+      "id": "65d60ca51920bff131836c2f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511651583,
+      "text": "кстати кто знает куда кинопаб переехал?"
+    },
+    {
+      "id": "65d60ca51920bff131836c30",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651591,
+      "text": "почему ведущие не сделают стрим на твиче?????"
+    },
+    {
+      "id": "65d60ca51920bff131836c31",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651599,
+      "text": "давайте кооп бобук и умпутун"
+    },
+    {
+      "id": "65d60ca51920bff131836c32",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "screed",
+      "datetime": 1511651602,
+      "text": "скайрим же на свитче"
+    },
+    {
+      "id": "65d60ca51920bff131836c33",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "malamud",
+      "datetime": 1511651636,
+      "text": "вот вам охото смотреть на это?"
+    },
+    {
+      "id": "65d60ca51920bff131836c34",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651640,
+      "text": "ахахаха"
+    },
+    {
+      "id": "65d60ca51920bff131836c35",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511651650,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e да ладно всем будет пофиг - говорящих голов достаточно, все будут рады"
+    },
+    {
+      "id": "65d60ca51920bff131836c36",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "screed",
+      "datetime": 1511651652,
+      "text": "донаты ещё"
+    },
+    {
+      "id": "65d60ca51920bff131836c37",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "thoewr",
+      "datetime": 1511651669,
+      "text": "Пусть лучше девочки танцуют"
+    },
+    {
+      "id": "65d60ca51920bff131836c38",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651675,
+      "text": "я хочу посмотреть как ведущие тупят"
+    },
+    {
+      "id": "65d60ca51920bff131836c39",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Oleg Buylov",
+      "datetime": 1511651680,
+      "text": "в игры это клево"
+    },
+    {
+      "id": "65d60ca51920bff131836c3a",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1511651727,
+      "text": "Голосование зрителей, кто сегодня какашка"
+    },
+    {
+      "id": "65d60ca51920bff131836c3b",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1511651741,
+      "text": "используйте какашки разных цветов и гендеров"
+    },
+    {
+      "id": "65d60ca51920bff131836c3c",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Valentin",
+      "datetime": 1511651743,
+      "text": "не нужно, надо наоборот, УГАДАЙ КТО КАКАШКА"
+    },
+    {
+      "id": "65d60ca51920bff131836c3d",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "screed",
+      "datetime": 1511651817,
+      "text": "Всем пока"
+    },
+    {
+      "id": "65d60ca51920bff131836c3e",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "zedwizard",
+      "datetime": 1511651864,
+      "text": "Пакеда"
+    },
+    {
+      "id": "65d60ca51920bff131836c3f",
+      "issue": 573,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1511651919,
+      "text": "Всем пока"
+    }
+  ]
+}

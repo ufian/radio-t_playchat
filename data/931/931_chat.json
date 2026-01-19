@@ -1,0 +1,896 @@
+{
+  "chat": [
+    {
+      "id": "671dd547a9339179d10dfc99",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "winogradoff",
+      "author_name": "Ivan Vinogradov",
+      "datetime": 1729367761,
+      "text": "Увы эти технологии утеряны)"
+    },
+    {
+      "id": "671dd547a9339179d10dfc9a",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "GrigoryKoposov",
+      "author_name": "Grigory Koposov",
+      "datetime": 1729367827,
+      "text": "что-то с сигналом а точнее с каналом жмется по цифровому =("
+    },
+    {
+      "id": "671dd547a9339179d10dfc9b",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "Pomoinytskyi",
+      "author_name": "Vitalii Pomoinytskyi",
+      "datetime": 1729367854,
+      "text": "У меня норм звук"
+    },
+    {
+      "id": "671dd547a9339179d10dfc9c",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "winogradoff",
+      "author_name": "Ivan Vinogradov",
+      "datetime": 1729367877,
+      "text": "Да, что-то похрустывает временами"
+    },
+    {
+      "id": "671dd547a9339179d10dfc9d",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "GrigoryKoposov",
+      "author_name": "Grigory Koposov",
+      "datetime": 1729367879,
+      "text": "на 11 ноде вот заикалось =)"
+    },
+    {
+      "id": "671dd547a9339179d10dfc9e",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1729367895,
+      "text": "Это возрастное"
+    },
+    {
+      "id": "671dd547a9339179d10dfc9f",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "Pomoinytskyi",
+      "author_name": "Vitalii Pomoinytskyi",
+      "datetime": 1729367901,
+      "text": "Заикание было :)"
+    },
+    {
+      "id": "671dd547a9339179d10dfca0",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "Pomoinytskyi",
+      "author_name": "Vitalii Pomoinytskyi",
+      "datetime": 1729368238,
+      "text": "Было б интерестно перед стримом пустить подкаст сгенерирован Гугловым интеллектом, на темы подкаста"
+    },
+    {
+      "id": "671dd547a9339179d10dfca1",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1729368397,
+      "text": "вообще не интересно"
+    },
+    {
+      "id": "671dd547a9339179d10dfca2",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "npanov2020",
+      "author_name": "Nikolay",
+      "datetime": 1729368552,
+      "text": "Маринку!"
+    },
+    {
+      "id": "671dd547a9339179d10dfca3",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729368631,
+      "text": "⚠️ Вещание подкаста началось - \u003ca href=\"https://stream.radio-t.com/\"\u003ehttps://stream.radio-t.com/\u003c/a\u003e"
+    },
+    {
+      "id": "671dd547a9339179d10dfca4",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "leskov_ilia",
+      "author_name": "Илья",
+      "datetime": 1729368767,
+      "text": "без унцы"
+    },
+    {
+      "id": "671dd547a9339179d10dfca5",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Gusto",
+      "datetime": 1729368905,
+      "text": "Эпичное интервью) а сколько комментариев в результате )"
+    },
+    {
+      "id": "671dd547a9339179d10dfca6",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729368924,
+      "text": "⚠️ Focus on decisions, not tasks - \u003ca href=\"https://technicalwriting.dev/strategy/decisions.html\"\u003ehttps://technicalwriting.dev/strategy/decisions.html\u003c/a\u003e"
+    },
+    {
+      "id": "671dd547a9339179d10dfca7",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729368926,
+      "text": "\u003cstrong\u003eFocus on decisions, not tasks\u003c/strong\u003e\u003cbr/\u003e\u003cbr/\u003e**Краткое резюме:**\u003cbr/\u003eФокусируйтесь на принятии решений, а не на задачах в техническом письме. Важнее предоставлять информацию для поддержки решений, чем только обучать процессам. Документирование контекста помогает пользователям принимать обоснованные решения.\u003cbr/\u003e\u003cbr/\u003e- В техническом письме акцент на поддержке решений.\u003cbr/\u003e- Информация полезнее, чем просто инструкции по операциям.\u003cbr/\u003e- Документация должна передавать контекст ситуации.\u003cbr/\u003e- Осведомляйте пользователей о необходимых решениях.\u003cbr/\u003e- Показывайте последствия принимаемых решений.\u003cbr/\u003e- Направляйте к ресурсам для поддержки выбора.\u003cbr/\u003e- Простой документ не всегда достаточен для понимания."
+    },
+    {
+      "id": "671dd547a9339179d10dfca8",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "npanov2020",
+      "author_name": "Nikolay",
+      "datetime": 1729369563,
+      "text": "Поставил в pre-commit ruff check на наличие документации в каждой функции кода."
+    },
+    {
+      "id": "671dd547a9339179d10dfca9",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "leskov_ilia",
+      "author_name": "Илья",
+      "datetime": 1729369806,
+      "text": "кнопку ткнул - миллион потерял"
+    },
+    {
+      "id": "671dd547a9339179d10dfcaa",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729370040,
+      "text": "⚠️ Meet the all-new Kindle family, including the first color Kindle - \u003ca href=\"https://www.aboutamazon.com/news/devices/new-kindle-color-scribe-paperwhite-entry\"\u003ehttps://www.aboutamazon.com/news/devices/new-kindle-color-scribe-paperwhite-entry\u003c/a\u003e"
+    },
+    {
+      "id": "671dd547a9339179d10dfcab",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729370043,
+      "text": "\u003cstrong\u003eAmazon reveals first color Kindle, new Kindle Scribe, and more\u003c/strong\u003e\u003cbr/\u003e\u003cbr/\u003e**Краткое содержание:**  \u003cbr/\u003eAmazon представляет первый цветной Kindle и новый Kindle Scribe, предлагающий уникальную возможность писать прямо в книге. С помощью встроенного ИИ можно быстро суммировать заметки, поддерживая их ясность и выразительность.\u003cbr/\u003e\u003cbr/\u003e- Новый Kindle Scribe предлагает уникальный опыт написания в книге.\u003cbr/\u003e- Возможность написания заметок прямо на страницах книги с изменяемым шрифтом.\u003cbr/\u003e- Заметки сохраняются в контексте, даже при изменении макета.\u003cbr/\u003e- Встроенная функция активного холста для удобного внесения идей.\u003cbr/\u003e- Заметки можно скрывать в боковой панели, если они не нужны.\u003cbr/\u003e- ИИ-ноутбук быстро суммирует множество заметок в сокращенные списки.\u003cbr/\u003e- Заметки можно оформлять в шрифт, чтобы они выглядели как рукописные."
+    },
+    {
+      "id": "671dd547a9339179d10dfcac",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1729370071,
+      "text": "я пользуюсь, а как книги читать?"
+    },
+    {
+      "id": "671dd547a9339179d10dfcad",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1729370084,
+      "text": "фи, ушами"
+    },
+    {
+      "id": "671dd547a9339179d10dfcae",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "ksenofobious",
+      "author_name": "ksenobite",
+      "datetime": 1729370103,
+      "text": "ушами тяжело заметки делать и потом возвращаться к ним"
+    },
+    {
+      "id": "671dd547a9339179d10dfcaf",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1729370118,
+      "text": "книжки с кодом ушами тоже сложно слушать)"
+    },
+    {
+      "id": "671dd547a9339179d10dfcb0",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "cusnirati",
+      "author_name": "atimati",
+      "datetime": 1729370127,
+      "text": "Kindle Oasis имеет Audible и bluetooth"
+    },
+    {
+      "id": "671dd547a9339179d10dfcb1",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1729370155,
+      "text": "у меня до сих пор пейпервайт 3го поколения"
+    },
+    {
+      "id": "671dd547a9339179d10dfcb2",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1729370175,
+      "text": "разве что ради смены теплоты экрана поменять можно"
+    },
+    {
+      "id": "671dd547a9339179d10dfcb3",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Gusto",
+      "datetime": 1729370189,
+      "text": "Мне казалось Umputun в отпуске изучает новые языки программирования"
+    },
+    {
+      "id": "671dd547a9339179d10dfcb4",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "stordev",
+      "author_name": "Dmitry",
+      "datetime": 1729370189,
+      "text": "Oasis был лучшим среди всех kindle"
+    },
+    {
+      "id": "671dd547a9339179d10dfcb5",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "bobuk",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1729370239,
+      "text": "я подкаст не слушаю, но Oasis реально лучший"
+    },
+    {
+      "id": "671dd547a9339179d10dfcb6",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "bobuk",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1729370250,
+      "text": "лучший софтрок коллектив нашего времени"
+    },
+    {
+      "id": "671dd547a9339179d10dfcb7",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "cusnirati",
+      "author_name": "atimati",
+      "datetime": 1729370280,
+      "text": "Paperwhite помещается в задний карман джинс, а Оазис нет"
+    },
+    {
+      "id": "671dd547a9339179d10dfcb8",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "stordev",
+      "author_name": "Dmitry",
+      "datetime": 1729370316,
+      "text": "Зато у Oasis батарейка в чехле"
+    },
+    {
+      "id": "671dd547a9339179d10dfcb9",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "V",
+      "datetime": 1729370347,
+      "text": "Там главное не заметки, 10\u0026#34; для pdf"
+    },
+    {
+      "id": "671dd547a9339179d10dfcba",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "ksenofobious",
+      "author_name": "ksenobite",
+      "datetime": 1729370352,
+      "text": "есть такой метод как правильно читать, через какое-то время после прочтения возвращаешься к заметкам, и значительно улучшается то что ты запомнил из книги"
+    },
+    {
+      "id": "671dd547a9339179d10dfcbb",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "maxlilt",
+      "author_name": "MaxLilt",
+      "datetime": 1729370401,
+      "text": "А какие модели будут с глянцем, какие без?"
+    },
+    {
+      "id": "671dd547a9339179d10dfcbc",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Gusto",
+      "datetime": 1729370426,
+      "text": "Как вам такая новость - \u003cstrong\u003eAmazon discontinues the last Kindle with physical buttons\u003c/strong\u003e / The company says it won’t be restocking the Kindle Oasis once it’s sold out"
+    },
+    {
+      "id": "671dd547a9339179d10dfcbd",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "alek_sys",
+      "author_name": "Alexey Nesterov",
+      "datetime": 1729370439,
+      "text": "Blur же"
+    },
+    {
+      "id": "671dd547a9339179d10dfcbe",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "bobuk",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1729370476,
+      "text": "блер не софтрок. ну и рэдиохед больше блюра"
+    },
+    {
+      "id": "671dd547a9339179d10dfcbf",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "alek_sys",
+      "author_name": "Alexey Nesterov",
+      "datetime": 1729370537,
+      "text": "Ну это больше шутка про Blur vs Oasis. Так-то конечно The Verve наше все."
+    },
+    {
+      "id": "671dd547a9339179d10dfcc0",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "ruslanbotashev",
+      "author_name": "Ruslan Botashev",
+      "datetime": 1729370551,
+      "text": "А что лучше Kindle Scribe или Remarkable 2?"
+    },
+    {
+      "id": "671dd547a9339179d10dfcc1",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "umputun",
+      "author_name": "Umputun U",
+      "datetime": 1729370591,
+      "image_url": "https://chat.radio-t.com/logs/931/AgACAgEAAx0CUPxcWQABCLOuZxQZ3_EVxFE-0KeViEPIMTBnRmwAAritMRsL6aFErj09a-KDj60BAAMCAAN5AAM2BA",
+      "image_width": 921,
+      "image_height": 1280,
+      "text": ""
+    },
+    {
+      "id": "671dd547a9339179d10dfcc2",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1729370694,
+      "text": "умеет умеет, там БТ"
+    },
+    {
+      "id": "671dd547a9339179d10dfcc3",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "cusnirati",
+      "author_name": "atimati",
+      "datetime": 1729370767,
+      "text": "к сожалению Umputun прав - если смотреть на популярность статьи или книги в тексте, и её ютуб аналагом, большинство \u0026#34;читателей\u0026#34; у \u0026#34;ютуба\u0026#34;.\u003cbr/\u003eс другой стороны детей лучше на e-ink подсаживать, а не тиктоки. минимум для глаз e-ink круто"
+    },
+    {
+      "id": "671dd547a9339179d10dfcc4",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1729370877,
+      "text": "я все жду когда хайсенс выпустят смартфон с еинк и NFC"
+    },
+    {
+      "id": "671dd547a9339179d10dfcc5",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "bobuk",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1729370965,
+      "text": "если что, миф про “для глаз вредно” про экраны уже сто лет как опровергнут"
+    },
+    {
+      "id": "671dd547a9339179d10dfcc6",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "bobuk",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1729370985,
+      "text": "для глаз вредно рассматривать мелкие обьекты все время. а светится этот экран или это бумага - пофигу"
+    },
+    {
+      "id": "671dd547a9339179d10dfcc7",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "psssste",
+      "author_name": "P D",
+      "datetime": 1729371105,
+      "text": "душнила"
+    },
+    {
+      "id": "671dd547a9339179d10dfcc8",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1729371110,
+      "text": "Душнила"
+    },
+    {
+      "id": "671dd547a9339179d10dfcc9",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "leskov_ilia",
+      "author_name": "Илья",
+      "datetime": 1729371118,
+      "text": "это называется Грей"
+    },
+    {
+      "id": "671dd547a9339179d10dfcca",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "roman_gr",
+      "author_name": "Roman",
+      "datetime": 1729371121,
+      "text": "Так Ютуб ещё лучше для глаз, можно чисто слушать"
+    },
+    {
+      "id": "671dd547a9339179d10dfccb",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fcoder",
+      "author_name": "Andrew Demonov",
+      "datetime": 1729371218,
+      "text": "для меня встроеный AI будет полезным когда научится сам рекламу в тиктоке и на сайтах проматывать"
+    },
+    {
+      "id": "671dd547a9339179d10dfccc",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "leskov_ilia",
+      "author_name": "Илья",
+      "datetime": 1729371422,
+      "text": "а так отдал кучу денег и совсем не пользуешься?"
+    },
+    {
+      "id": "671dd547a9339179d10dfccd",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729371446,
+      "text": "⚠️ Build Systems, Not Heroes - \u003ca href=\"https://vitonsky.net/blog/2024/10/11/system-approach/\"\u003ehttps://vitonsky.net/blog/2024/10/11/system-approach/\u003c/a\u003e"
+    },
+    {
+      "id": "671dd547a9339179d10dfcce",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729371449,
+      "text": "\u003cstrong\u003eBuild Systems, Not Heroes\u003c/strong\u003e\u003cbr/\u003e\u003cbr/\u003e### Краткое содержание\u003cbr/\u003eСоздание систем, а не зависимость от героев, помогает управлять сложностью в программировании. Важно полагаться на процессы и системы, чтобы избежать ошибок и обеспечить стабильность, несмотря на смену персонала.\u003cbr/\u003e\u003cbr/\u003e### Основные моменты\u003cbr/\u003e- **Системный подход**: Оптимизация рабочих процессов важнее, чем индивидуальные достижения сотрудников.\u003cbr/\u003e- **Стабильность системы**: Процессы должны оставаться эффективными, даже если команда полностью меняется.\u003cbr/\u003e- **Предотвращение ошибок**: Автоматизируйте управление ошибками через четкие правила и тестирование.\u003cbr/\u003e- **Роль артефактов**: Работа должна производить заметные артефакты, такие как документация и код.\u003cbr/\u003e- **Сопротивление изменениям**: Внедрение систем может встретить сопротивление со стороны экспертов из-за страха потерять влияние.\u003cbr/\u003e- **Обоснованность решений**: Любые изменения должны основываться на фактических данных и анализе.\u003cbr/\u003e- **Качество кода**: Требуйте тестирования изменений кода и соблюдения строгих стандартов."
+    },
+    {
+      "id": "671dd547a9339179d10dfccf",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "leskov_ilia",
+      "author_name": "Илья",
+      "datetime": 1729371584,
+      "text": "а как же сайтики на тильде?"
+    },
+    {
+      "id": "671dd547a9339179d10dfcd0",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "grayodesa",
+      "author_name": "Sergiy Petrenko",
+      "datetime": 1729371620,
+      "text": "тьфу на вас, вордпресс еще обсудим обязательно"
+    },
+    {
+      "id": "671dd547a9339179d10dfcd1",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "HawkeyePierce89",
+      "author_name": "Anton Karmanov",
+      "datetime": 1729372266,
+      "text": "во фронтенде если объект не мемоизировать то будут перерендеры, а они во фронтеде считаются самым страшным злом"
+    },
+    {
+      "id": "671dd547a9339179d10dfcd2",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "devasync",
+      "author_name": "Передописец",
+      "datetime": 1729372409,
+      "text": "1. Не во фронтенде, а в реакте\u003cbr/\u003e2. Только если ты объект каждый раз новый создаешь, когда он на самом деле меняться не должен"
+    },
+    {
+      "id": "671dd547a9339179d10dfcd3",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729372625,
+      "text": "⚠️ Why GitHub Actually Won - \u003ca href=\"https://blog.gitbutler.com/why-github-actually-won/\"\u003ehttps://blog.gitbutler.com/why-github-actually-won/\u003c/a\u003e"
+    },
+    {
+      "id": "671dd547a9339179d10dfcd4",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "npanov2020",
+      "author_name": "Nikolay",
+      "datetime": 1729372629,
+      "text": "Voyage был лучшим. Очень лёгкий!"
+    },
+    {
+      "id": "671dd547a9339179d10dfcd5",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729372629,
+      "text": "\u003cstrong\u003eWhy GitHub Actually Won\u003c/strong\u003e\u003cbr/\u003e\u003cbr/\u003e### Краткое резюме\u003cbr/\u003eGitHub стал доминирующей платформой для размещения кода благодаря удачному времени и акценту на пользовательском опыте. Основатели GitHub понимали потребности разработчиков, предлагая простые и интуитивно понятные инструменты, что стало их ключевым преимуществом.\u003cbr/\u003e\u003cbr/\u003e### Основные моменты\u003cbr/\u003e- **Удачное время**: GitHub появился на фоне роста интереса к распределённым системам контроля версий.\u003cbr/\u003e  \u003cbr/\u003e- **Фокус на пользователе**: Основатели GitHub знали, что важно создать удобный опыт использования для разработчиков.\u003cbr/\u003e\u003cbr/\u003e- **Проблемы конкурентов**: Другие платформы, такие как SourceForge, не предоставили соответствующий опыт или функциональность.\u003cbr/\u003e\u003cbr/\u003e- **Упрощённый процесс**: GitHub упростил процесс, позволяя легко делиться проектами и вносить изменения.\u003cbr/\u003e\u003cbr/\u003e- **Поддержка сообщества**: Линус Торвальдс и сообщество Linux сыграли значительную роль в популяризации Git.\u003cbr/\u003e\u003cbr/\u003e- **Кроссплатформенная поддержка**: GitHub легко интегрировался с различными операционными системами и платформами.\u003cbr/\u003e\u003cbr/\u003e- **Постоянные улучшения**: GitHub последовательно внедрял новшества для улучшения пользовательского опыта и функциональности."
+    },
+    {
+      "id": "671dd547a9339179d10dfcd6",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "devasync",
+      "author_name": "Передописец",
+      "datetime": 1729372935,
+      "text": "Поясни за дизлайк 🗿"
+    },
+    {
+      "id": "671dd547a9339179d10dfcd7",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729373138,
+      "text": "⚠️ Response to DHH | Matt Mullenweg - \u003ca href=\"https://archive.is/2024.10.15-041615/https://ma.tt/2024/10/on-dhh/\"\u003ehttps://archive.is/2024.10.15-041615/https://ma.tt/2024/10/on-dhh/\u003c/a\u003e"
+    },
+    {
+      "id": "671dd547a9339179d10dfcd8",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729373140,
+      "text": "\u003ca href=\"https://archive.is\"\u003earchive.is\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e**Резюме:**  \u003cbr/\u003eЧтобы предотвратить заражение устройства, выполните сканирование на вирусы, если вы подключены к личной сети, или попросите администратора сети просканировать общее подключение.\u003cbr/\u003e\u003cbr/\u003e- Проводите регулярное сканирование на вирусы на своих устройствах.\u003cbr/\u003e- Если вы используете общую сеть, обращайтесь к администратору.\u003cbr/\u003e- Проверяйте конфигурацию своих сетевых устройств на наличие проблем.\u003cbr/\u003e- Обновляйте программное обеспечение для защиты от вирусов.\u003cbr/\u003e- Избегайте открывания подозрительных ссылок или вложений.\u003cbr/\u003e- Используйте надежные и защищенные сети Wi-Fi.\u003cbr/\u003e- Поддерживайте безопасность вашего домашнего окружения."
+    },
+    {
+      "id": "671dd547a9339179d10dfcd9",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "HawkeyePierce89",
+      "author_name": "Anton Karmanov",
+      "datetime": 1729373195,
+      "text": "душный комментарий который непонятно зачем нужен ибо непонятно что он контраргументирует\u003cbr/\u003e\u003cbr/\u003eреакт является частью фронтенда, это первое, второе что во vue тоже может быть ситуация с перерендером в случае передачи нового объекта структура которого повторяет предыдущий объект\u003cbr/\u003e\u003cbr/\u003eвторой пункт ещё более непонятный зачем нужен, понятное дело что перерендеры будут если передавать новый объект — для этого и делается мемоизация"
+    },
+    {
+      "id": "671dd547a9339179d10dfcda",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "illiachen",
+      "author_name": "Ilya",
+      "datetime": 1729373278,
+      "text": "фронтенд это не только react или vue"
+    },
+    {
+      "id": "671dd547a9339179d10dfcdb",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "HawkeyePierce89",
+      "author_name": "Anton Karmanov",
+      "datetime": 1729373386,
+      "text": "второй абзац моего предыдущего сообщения, часть предложения до первой запятой"
+    },
+    {
+      "id": "671dd547a9339179d10dfcdc",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "devasync",
+      "author_name": "Передописец",
+      "datetime": 1729373570,
+      "text": "Изначальный комментарий «объекты надо мемоизироваьть», оч спорный без контекста)"
+    },
+    {
+      "id": "671dd547a9339179d10dfcdd",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "HawkeyePierce89",
+      "author_name": "Anton Karmanov",
+      "datetime": 1729373682,
+      "text": "у меня не было такого комментария"
+    },
+    {
+      "id": "671dd547a9339179d10dfcde",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "grayodesa",
+      "author_name": "Sergiy Petrenko",
+      "datetime": 1729373937,
+      "text": "\u003ca href=\"https://x.com/photomatt/status/1846392547989663965?s=61\u0026amp;t=VSJktTe3wNnIDwBdRQiYjA\"\u003ehttps://x.com/photomatt/status/1846392547989663965?s=61\u0026amp;t=VSJktTe3wNnIDwBdRQiYjA\u003c/a\u003e"
+    },
+    {
+      "id": "671dd547a9339179d10dfcdf",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "cusnirati",
+      "author_name": "atimati",
+      "datetime": 1729374167,
+      "text": "shots fired"
+    },
+    {
+      "id": "671dd547a9339179d10dfce0",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729374331,
+      "text": "⚠️ Using Cloudflare on your website could be blocking RSS users - \u003ca href=\"https://openrss.org/blog/using-cloudflare-on-your-website-could-be-blocking-rss-users\"\u003ehttps://openrss.org/blog/using-cloudflare-on-your-website-could-be-blocking-rss-users\u003c/a\u003e"
+    },
+    {
+      "id": "671dd547a9339179d10dfce1",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729374335,
+      "text": "\u003cstrong\u003eUsing Cloudflare on your website could be blocking RSS users - Open RSS\u003c/strong\u003e\u003cbr/\u003e\u003cbr/\u003e### Краткое резюме\u003cbr/\u003eИспользование Cloudflare на сайте может блокировать пользователей RSS, не осознающих этого. Защитные инструменты Cloudflare, такие как режим борьбы с ботами, блокируют доступ законных RSS-ридеров, что создает трудности для пользователей и владельцев сайтов.\u003cbr/\u003e\u003cbr/\u003e### Основные моменты\u003cbr/\u003e- Cloudflare блокирует RSS-ридеры, распознавая их как злонамеренные боты.\u003cbr/\u003e- Пользователям приходится обращаться к владельцам сайтов для разблокировки доступов RSS.\u003cbr/\u003e- Возможно создание пользовательских правил для разблокировки на уровне IP-адреса или user agent.\u003cbr/\u003e- Существует программа верификации ботов, не гарантирующая успех и обладающая проблемами.\u003cbr/\u003e- Verified RSS-ридеры все равно могут быть заблокированы Cloudflare.\u003cbr/\u003e- Необходимо улучшение механизмов разблокировки RSS-ридеров для удобства пользователей и владельцев сайтов.\u003cbr/\u003e- Open RSS — некоммерческая организация, зависящая от добровольных пожертвований, предлагает следить за этой проблемой через специальные фиды."
+    },
+    {
+      "id": "671dd547a9339179d10dfce2",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "nurbolatkyzzy",
+      "author_name": "...",
+      "datetime": 1729374753,
+      "image_url": "https://chat.radio-t.com/logs/931/AgACAgIAAx0CUPxcWQABCLPQZxQqIcAyrl4STMdwddLWjv_f3j4AAnvrMRu7eaBIaB7Mq6epOC4BAAMCAAN5AAM2BA",
+      "image_width": 1179,
+      "image_height": 1256,
+      "text": "\u003cstrong\u003e👑 Пополнил 3000р, за 3 минуты поднял 20к.\u003cbr/\u003e\u003cbr/\u003e💸 Играю тут ➡️ t.\u003c/strong\u003e\u003ca href=\"me/jeton_games/bonus?startapp=cdUEARBGdwq\\x00\\x00\"\u003eme/jeton_games/bonus?startapp=cdUEARBGdwq\u003c/a\u003e"
+    },
+    {
+      "id": "671dd547a9339179d10dfce3",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729374870,
+      "text": "⚠️ Темы слушателей 931 - \u003ca href=\"https://radio-t.com/p/2024/10/15/prep-931/\"\u003ehttps://radio-t.com/p/2024/10/15/prep-931/\u003c/a\u003e"
+    },
+    {
+      "id": "671dd547a9339179d10dfce4",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729374880,
+      "text": "[1/14] \u003cstrong\u003e+11\u003c/strong\u003e от \u003cstrong\u003eAlex Lavrenov\u003c/strong\u003e\u003cbr/\u003e\u003ca href=\"https://www.reuters.com/graphics/ISRAEL-PALESTINIANS/HEZBOLLAH-PAGERS/mopawkkwjpa/\"\u003ehttps://www.reuters.com/graphics/ISRAEL-PALES...\u003c/a\u003e\u003cem\u003e на случай если ведущие захотят вернуться к обсуждению того как с помощью специальной батарейки взрывали пейджеры. Теперь подтверждено расследованием\u003c/em\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cstrong\u003eHow Israel’s bulky pager fooled Hezbollah\u003c/strong\u003e\u003cbr/\u003e\u003cbr/\u003e### Краткое содержание\u003cbr/\u003eИзраиль поразил Хезболлах, используя изменённые пейджеры с невидимыми взрывчатыми веществами. Упаковка скрыла взрывное устройство, и тысячи пейджеров одновременно взорвались, приведя к жертвам. Операция обозначила новую эскалацию конфликта в регионе.\u003cbr/\u003e\u003cbr/\u003e### Основные моменты\u003cbr/\u003e- **Пейджеры и взрывчатка**: Пейджеры содержали взрывное вещество, невидимое для рентгеновских лучей.\u003cbr/\u003e- **Создание легенды**: Израильские агенты разработали фальшивые онлайн-магазины для внедрения в Хезболлах.\u003cbr/\u003e- **Взрывы в Ливане**: В сентябре 2023 года произошло массовое взрывоопасное событие, унесшее 39 жизней.\u003cbr/\u003e- **Отказ от комментариев**: Израиль и Хезболлах не комментируют операции.\u003cbr/\u003e- **Необычная конструкция**: В пейджерах использовался специальный активатор для взрывчатки, лишенный металлических деталей.\u003cbr/\u003e- **Последствия конфликта**: Эскалация на фоне солидарности с ХАМАС; началась полномасштабная война.\u003cbr/\u003e- **Внутреннее расследование**: Хезболлах проводит расследование, пытаясь выявить мoles."
+    },
+    {
+      "id": "671dd547a9339179d10dfce5",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729374881,
+      "text": "[2/14] \u003cstrong\u003e+5\u003c/strong\u003e от \u003cstrong\u003eNikita Podelenko\u003c/strong\u003e\u003cbr/\u003e\u003ca href=\"https://www.tomshardware.com/tech-industry/winamp-owner-deletes-open-source-repository-after-a-bumpy-month-on-github\"\u003ehttps://www.tomshardware.com/tech-industry/wi...\u003c/a\u003e\u003cem\u003e\u003cbr/\u003e\u003cbr/\u003eСпустя месяц исходный код Winamp пропал с гитхаба\u003c/em\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cstrong\u003eWinamp owner deletes \u0026#39;Open Source\u0026#39; repository after a bumpy month on GitHub | Tom\u0026#39;s Hardware\u003c/strong\u003e\u003cbr/\u003e\u003cbr/\u003e**Summary:**\u003cbr/\u003eWinamp\u0026#39;s GitHub repository was deleted after criticism from the FOSS community over its restrictive license. The original license prohibited forking and distribution of modified versions of the software, revealing confusion over its open-source status and ownership of certain code pieces.\u003cbr/\u003e\u003cbr/\u003e- Winamp\u0026#39;s “open source” repository deleted after less than a month.\u003cbr/\u003e- Llama Group faced backlash for the restrictive Winamp Collaborative License (WCL).\u003cbr/\u003e- Original license prohibited forking; revised to restrict distribution of modified versions.\u003cbr/\u003e- Users noted non-owned code in Winamp’s release, including Shoutcast DNAS.\u003cbr/\u003e- Llama Group sold Shoutcast, losing rights to associated code.\u003cbr/\u003e- Proprietary code from Microsoft and Intel led to potential legal issues.\u003cbr/\u003e- Difficulties in transforming Winamp into a true open-source platform remain.  \u003cbr/\u003e\u003cbr/\u003e**Русский перевод:**\u003cbr/\u003e**Краткое содержание:**\u003cbr/\u003eРепозиторий Winamp на GitHub был удалён после критики сообщества FOSS по поводу его ограничительной лицензии. Исходная лицензия запрещала форкинг и распространение модифицированных версий программного обеспечения, что выявило путаницу в его статусе открытого исходного кода и прав на определённые кодовые части.\u003cbr/\u003e\u003cbr/\u003e- Репозиторий Winamp \u0026#34;открытого исходного кода\u0026#34; удалён менее чем через месяц.\u003cbr/\u003e- Группа Llama столкнулась с критикой за ограничительную лицензию Winamp Collaborative License (WCL).\u003cbr/\u003e- Исходная лицензия запрещала форкинг; пересмотрена с ограничением на распространение модифицированных версий.\u003cbr/\u003e- Пользователи отметили отсутствие прав на код в релизе Winamp, включая Shoutcast DNAS.\u003cbr/\u003e- Группа Llama продала Shoutcast, потеряв права на связанный код.\u003cbr/\u003e- Обнаружен проприетарный код от Microsoft и Intel, что может привести к legales проблемам.\u003cbr/\u003e- Преобразование Winamp в истинный открытый исходный код остаётся затруднительным."
+    },
+    {
+      "id": "671dd547a9339179d10dfce6",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729374881,
+      "text": "[3/14] \u003cstrong\u003e+3\u003c/strong\u003e от \u003cstrong\u003eRoganik\u003c/strong\u003e\u003cbr/\u003e\u003cem\u003eНовые Kindle.\u003cbr/\u003e\u003cbr/\u003e\u003cbr/\u003eKindle \u0026amp; Kindle paperwhite – инкрементальные улучшения\u003cbr/\u003e\u003cbr/\u003eKindle colorsoft – теперь с цветным e-ink экраном\u003cbr/\u003e\u003cbr/\u003eKindle scribe – теперь с AI (суммаризация текста; выравнивание своих кривых рукописных заметок)\u003cbr/\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cbr/\u003eКто-нибудь из ведущих еще пользуется e-ink читалками? Или ipad победил?\u003cbr/\u003e\u003cbr/\u003e\u003c/em\u003e\u003ca href=\"https://www.amazon.com/b?node=6669702011\"\u003ehttps://www.amazon.com/b?node=6669702011\u003c/a\u003e"
+    },
+    {
+      "id": "671dd547a9339179d10dfce7",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729374881,
+      "text": "[4/14] \u003cstrong\u003e+3\u003c/strong\u003e от \u003cstrong\u003eGrayZone\u003c/strong\u003e\u003cbr/\u003e\u003cem\u003eСотрудники Apple опубликовали исследование об AI, в котором утверждается, что текущие SoTA модели не умеют в рассуждения.\u003cbr/\u003e\u003cbr/\u003eAdding a single clause that seems relevant to the question causes significant performance drops (up to 65%) across all state-of-the-art models, even though the clause doesn’t contribute to the reasoning chain needed for the final answer.\u003cbr/\u003e\u003cbr/\u003eОбзор:\u003cbr/\u003e\u003c/em\u003e\u003ca href=\"https://aialmanac.substack.com/p/apple-drops-ai-bomb-claiming-theres\"\u003ehttps://aialmanac.substack.com/p/apple-drops-...\u003c/a\u003e\u003cem\u003e\u003cbr/\u003eСамо исследование:\u003cbr/\u003e\u003c/em\u003e\u003ca href=\"https://arxiv.org/abs/2410.05229\"\u003ehttps://arxiv.org/abs/2410.05229\u003c/a\u003e\u003cem\u003e\u003cbr/\u003e\u003cbr/\u003eЧто думают ведущие насчет новой «Зимы ИИ», наступит ли она и как долго продержится до очередного качественного скачка?\u003c/em\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cstrong\u003eApple Drops AI Bomb Claiming There\u0026#39;s ZERO Evidence LLM\u0026#39;s Can Reason (+Tesla Optimus Robot Scandal)\u003c/strong\u003e\u003cbr/\u003e\u003cbr/\u003e**Краткое резюме**  \u003cbr/\u003eApple обнародовала данные, утверждая, что большие языковые модели (LLMs) не обладают способностью к логическому рассуждению, полагаясь лишь на распознавание шаблонов, что вызывает волну обсуждений в AI-сообществе.\u003cbr/\u003e\u003cbr/\u003e- Apple представила исследование, утверждающее отсутствие доказательств логического рассуждения у LLM.\u003cbr/\u003e- Новое тестирование GSM Symbolic benchmark показало снижение производительности LLM в условиях изменений.\u003cbr/\u003e- Тесты продемонстрировали, что модели не справляются с нерелевантной информацией.\u003cbr/\u003e- Широкие последствия для доверия LLM в критических областях, таких как здравоохранение и правительство.\u003cbr/\u003e- Tesla представила роботов Optimus, но было много вопросов о реальных возможностях.\u003cbr/\u003e- Meta запустила MovieGen, новый AI-модель для генерации видео и аудио, вызывающую споры.\u003cbr/\u003e- Nvidia планирует 100 миллионов AI-сотрудников, что поднимает вопросы трудоустройства и этики."
+    },
+    {
+      "id": "671dd547a9339179d10dfce8",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1729374881,
+      "text": "[5/14] \u003cstrong\u003e+2\u003c/strong\u003e от \u003cstrong\u003eMikhail\u003c/strong\u003e\u003cbr/\u003e\u003cem\u003eРедизайн Chatgpt на что-то намекает\u003cbr/\u003e\u003cbr/\u003e\u003c/em\u003e\u003ca href=\"https://t.me/denissexy/8840\"\u003ehttps://t.me/denissexy/8840\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cstrong\u003eTelegram: Contact \u003c/strong\u003e\u003ca class=\"mention\" href=\"https://t.me/denissexy\"\u003e@denissexy\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e**Резюме:** Контакт в Telegram: \u003ca class=\"mention\" href=\"https://t.me/denissexy\"\u003e@denissexy\u003c/a\u003e - инструмент для общения и обмена информацией.\u003cbr/\u003e\u003cbr/\u003e- Легкий доступ к чату с пользователем \u0026#34;\u003ca class=\"mention\" href=\"https://t.me/denissexy\"\u003e@denissexy\u003c/a\u003e\u0026#34;.\u003cbr/\u003e- Возможность обмена медиафайлами и сообщениями.\u003cbr/\u003e- Поддержка различных языков для международных пользователей.\u003cbr/\u003e- Бесплатное использование с базовыми функциями.\u003cbr/\u003e- Широкие возможности для создания групповых чатов.\u003cbr/\u003e- Возможность интеграции с другими приложениями.\u003cbr/\u003e- Защита личных данных пользователей."
+    },
+    {
+      "id": "671dd547a9339179d10dfce9",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "psssste",
+      "author_name": "P D",
+      "datetime": 1729375075,
+      "text": "а там разве не любой желающий с легкостью может купить рекламу? На тайм сквер"
+    },
+    {
+      "id": "671dd547a9339179d10dfcea",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "kudmn",
+      "author_name": "kudman",
+      "datetime": 1729375729,
+      "text": "А почему \u0026#34;бывшая\u0026#34; дочка в законе?"
+    },
+    {
+      "id": "671dd547a9339179d10dfceb",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "grayodesa",
+      "author_name": "Sergiy Petrenko",
+      "datetime": 1729375739,
+      "text": "я же говорю — programmativ"
+    },
+    {
+      "id": "671dd547a9339179d10dfcec",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "GrigoryKoposov",
+      "author_name": "Grigory Koposov",
+      "datetime": 1729376125,
+      "text": "Леша просто в один глаз смотрит квалификацию в Формуле =)"
+    },
+    {
+      "id": "671dd547a9339179d10dfced",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "psssste",
+      "author_name": "P D",
+      "datetime": 1729376640,
+      "text": "можно"
+    },
+    {
+      "id": "671dd547a9339179d10dfcee",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "semior001",
+      "author_name": "yelsh",
+      "datetime": 1729376647,
+      "text": "spa"
+    },
+    {
+      "id": "671dd547a9339179d10dfcef",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "semior001",
+      "author_name": "yelsh",
+      "datetime": 1729376658,
+      "text": "single page application"
+    },
+    {
+      "id": "671dd547a9339179d10dfcf0",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "Deathdefier666",
+      "author_name": "RumS",
+      "datetime": 1729376675,
+      "text": "Wpa?"
+    },
+    {
+      "id": "671dd547a9339179d10dfcf1",
+      "issue": 931,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "psssste",
+      "author_name": "P D",
+      "datetime": 1729376682,
+      "text": "add to home screen"
+    }
+  ]
+}

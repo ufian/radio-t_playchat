@@ -1,0 +1,2709 @@
+{
+  "chat": [
+    {
+      "id": "65d24c94e12f33aa2c2d7bd1",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "pantafive",
+      "author_name": "Михаил",
+      "datetime": 1630784552,
+      "image_url": "https://chat.radio-t.com/logs/770/AgACAgIAAx0CUPxcWQABA3rZYTPMKIi1MNK6AQNURzwXl6hTNKEAAsG4MRsi_KBJSKjT1m1exsEBAAMCAAN4AAMgBA",
+      "image_width": 800,
+      "image_height": 340,
+      "text": "Что за gitlab-Chuck?!"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bd2",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "elPoohy",
+      "author_name": "Dennis Nerevarine",
+      "datetime": 1630784750,
+      "text": "\u003ca class=\"mention\" href=\"https://t.me/bobuk\"\u003e@bobuk\u003c/a\u003e попытался программировать под российские комедии... отвлекают сильней чем что-то адекватное... хочется регулярно встать из-за компа просто."
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bd3",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "bobuk",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1630784806,
+      "text": "а что смотрел? мылодрамму смотрел?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bd4",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "elPoohy",
+      "author_name": "Dennis Nerevarine",
+      "datetime": 1630784854,
+      "text": "как раз да... второй сезон как раз..."
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bd5",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "elPoohy",
+      "author_name": "Dennis Nerevarine",
+      "datetime": 1630784869,
+      "text": "первый таких чувств не вызывал ))))))))"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bd6",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "Voffka777",
+      "author_name": "Voffka",
+      "datetime": 1630785214,
+      "text": "что за жанр музіки сейчас в эфире звучит ?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bd7",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fedord",
+      "author_name": "Fedor",
+      "datetime": 1630785258,
+      "text": "блюз"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bd8",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630785322,
+      "text": "унца"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bd9",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "batalkin",
+      "author_name": "Kirill Batalkin",
+      "datetime": 1630785347,
+      "text": "унца блюююз"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bda",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630785363,
+      "text": "умпутунос"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bdb",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "efreeman",
+      "author_name": "E Freeman",
+      "datetime": 1630785415,
+      "text": "а откуда музыка?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bdc",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630785449,
+      "text": "из колонок (у меня)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bdd",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fedord",
+      "author_name": "Fedor",
+      "datetime": 1630785472,
+      "text": "с сервисов, где музыка с очищенными правами"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bde",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630785486,
+      "text": "лишенная прав"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bdf",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Yury Green",
+      "datetime": 1630785562,
+      "text": "родительских"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7be0",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fedord",
+      "author_name": "Fedor",
+      "datetime": 1630785580,
+      "text": "разогрев перед Греем?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7be1",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630785589,
+      "text": "хорошо подмечено"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7be2",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630785878,
+      "text": "ребят, а чем пользоваться чтоб поулучшайзить то, что идет из микрофон во всякие зумы и скайпы (всякие хай лоу пасы, ику, компрессор итп)? пользуюсь Audio Hijack , но оно как-то а. слишком сложно б. надо руками включать каждый раз\u003cbr/\u003eмакось"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7be3",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "umputun",
+      "author_name": "Umputun U",
+      "datetime": 1630785930,
+      "text": "SoundSource"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7be4",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630785969,
+      "text": "Ура, Грей"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7be5",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630785974,
+      "text": "эээ … что-то или это ограничение демки … я ничего такого не нашел"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7be6",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "BillMcFly",
+      "author_name": "ßilly McҒly",
+      "datetime": 1630785992,
+      "text": "ахах))"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7be7",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630786016,
+      "text": "Пи чтоли?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7be8",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630786019,
+      "text": "\u0026#34;import java.\u0026#34; ?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7be9",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "andmed",
+      "author_name": "andmеd",
+      "datetime": 1630786022,
+      "text": "42?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bea",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "egor_kokhan",
+      "author_name": "Egor",
+      "datetime": 1630786024,
+      "text": "не деплой в пятницу!"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7beb",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "andmed",
+      "author_name": "andmеd",
+      "datetime": 1630786026,
+      "text": "100500?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bec",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "chuhlomin",
+      "author_name": "Konstantin Chukhlomin",
+      "datetime": 1630786027,
+      "text": "Nil?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bed",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "Michaelousman",
+      "author_name": "Mikhail Shlyakhov",
+      "datetime": 1630786035,
+      "text": "£"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bee",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "petuhovskiy",
+      "author_name": "Arthur Petukhovsky",
+      "datetime": 1630786035,
+      "text": "2^31-1?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bef",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "smsth",
+      "author_name": "Andrey",
+      "datetime": 1630786036,
+      "text": "начало отсчета unixtime?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bf0",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "umputun",
+      "author_name": "Umputun U",
+      "datetime": 1630786047,
+      "image_url": "https://chat.radio-t.com/logs/770/AgACAgEAAx0CUPxcWQABA3r-YTPR_-hg630q9Qk7kzQJvDyLJDcAAnWpMRvNJqBFVVIHIP6pcicBAAMCAAN5AAMgBA",
+      "image_width": 1280,
+      "image_height": 928,
+      "text": ""
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bf1",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630786087,
+      "text": "Гоблин?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bf2",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630786152,
+      "text": "так оно вроди выход улучшайзит, а мне вход"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bf3",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "chuhlomin",
+      "author_name": "Konstantin Chukhlomin",
+      "datetime": 1630786157,
+      "text": "Max int?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bf4",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630786241,
+      "text": "Лёха величину скорости света не знает?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bf5",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630786242,
+      "text": "аблетон + войсмитер?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bf6",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630786263,
+      "text": "я в 2009 на первый курс поступил"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bf7",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630786319,
+      "text": "Уважаемые ведущие, вы бы не хотели как нить осветить ваше отношение к малым детям и гаджетам? Разрешать или запрещать этим мелким наркоманом торчать за экраном? И если запрещать, то как? Family link н идеален"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bf8",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630786337,
+      "text": "Пожалуйста нинада"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bf9",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630786348,
+      "text": "идите в родительские чаты"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bfa",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630786359,
+      "text": "вам там яжматери всё доходчиво объяснят"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bfb",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "terafo",
+      "author_name": "Dmitry",
+      "datetime": 1630786378,
+      "text": "Так там не самое адекватное мнение"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bfc",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630786392,
+      "text": "а, так то уындоус\u003cbr/\u003eа я макодрочер"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bfd",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "andrey_sea",
+      "author_name": "Andrey Sea",
+      "datetime": 1630786395,
+      "text": "зарядку отбирать )"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bfe",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630786421,
+      "text": "Еслиб я хотел послушать яэматерей - я бы туда пощел. А я предпочитаю услышать мнение уважаемых ведущих"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7bff",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "Michaelousman",
+      "author_name": "Mikhail Shlyakhov",
+      "datetime": 1630786445,
+      "text": "Нетфликс отключить и тикток, как и у взрослых. Как Дуров завещает"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c00",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Yury Green",
+      "datetime": 1630786459,
+      "text": "Бобук озвучивал в чатике. этим летом. воспользуйтесь поиском"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c01",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "umputun",
+      "author_name": "Umputun U",
+      "datetime": 1630786460,
+      "image_url": "https://chat.radio-t.com/logs/770/AgACAgEAAx0CUPxcWQABA3sQYTPTnODamiM1xruE0ltJLLMI6UwAAnapMRvNJqBFtAvUVLExcgkBAAMCAAN5AAMgBA",
+      "image_width": 1280,
+      "image_height": 515,
+      "text": ""
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c02",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "batalkin",
+      "author_name": "Kirill Batalkin",
+      "datetime": 1630786470,
+      "text": "Да нет, полностью рабочий Reaper без оплаты"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c03",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "andmed",
+      "author_name": "andmеd",
+      "datetime": 1630786471,
+      "text": "чем он крут?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c04",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1630786480,
+      "text": "Возможно , Алексей не знает базовой константы  об истории о программисте"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c05",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "batalkin",
+      "author_name": "Kirill Batalkin",
+      "datetime": 1630786495,
+      "text": "Я пользуюсь, скоро пойду за лицензией"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c06",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "batalkin",
+      "author_name": "Kirill Batalkin",
+      "datetime": 1630786576,
+      "image_url": "https://chat.radio-t.com/logs/770/AgACAgIAAx0CUPxcWQABA3sXYTPUEDSBeFDlm60HVyVcTM-ZfDcAAsy4MRsi_KBJRRUbmavObO0BAAMCAAN5AAMgBA",
+      "image_width": 1280,
+      "image_height": 873,
+      "text": "Вот такое при старте показывает без лицензии, а дальше все ок"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c07",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "pechkin1007",
+      "author_name": "Al P",
+      "datetime": 1630786585,
+      "text": "Тут был один такой тоже запрещенный сайты хотел правильно запретить так бобук его забанил)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c08",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Yury Green",
+      "datetime": 1630786599,
+      "text": "скорее константу Бобука из формулы Бобука-Бацека"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c09",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fedord",
+      "author_name": "Fedor",
+      "datetime": 1630786620,
+      "text": "а чем фотошоп заменить для растра?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c0a",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "BillMcFly",
+      "author_name": "ßilly McҒly",
+      "datetime": 1630786634,
+      "text": "70 шекелей для студентов)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c0b",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "elPoohy",
+      "author_name": "Dennis Nerevarine",
+      "datetime": 1630786651,
+      "text": "хммм... а почему я тогда плачу 49? или у нас региональные цены..."
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c0c",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630786666,
+      "text": "а про ДиБи будет?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c0d",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "galashov",
+      "author_name": "Владислав Галашов",
+      "datetime": 1630786668,
+      "text": "Алексей, Боттас или Рассел?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c0e",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "batalkin",
+      "author_name": "Kirill Batalkin",
+      "datetime": 1630786706,
+      "text": "У iZotope еще и редактор неплохой, иногда в нем лучше посмотреть чем в reaper, если что-то прямо надо восстанавливать по звуку"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c0f",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fedord",
+      "author_name": "Fedor",
+      "datetime": 1630786799,
+      "text": "третий шот?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c10",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630786800,
+      "text": "3? бобук?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c11",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "BillMcFly",
+      "author_name": "ßilly McҒly",
+      "datetime": 1630786801,
+      "text": "А интернет то как?)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c12",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630786810,
+      "text": "дораха Юниверсал"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c13",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "batalkin",
+      "author_name": "Kirill Batalkin",
+      "datetime": 1630786828,
+      "text": "На \u003ca href=\"https://splice.com\"\u003esplice.com\u003c/a\u003e можно в рассрочку покупать кстати плагины от iZotope, вдруг кому пригодиться \u003ca href=\"https://splice.com/plugins/38765938-ozone-9-standard-vst-au-by-izotope\"\u003ehttps://splice.com/plugins/38765938-ozone-9-standard-vst-au-by-izotope\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c14",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fedord",
+      "author_name": "Fedor",
+      "datetime": 1630786843,
+      "text": "зажрались))"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c15",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630786865,
+      "text": "как тачка)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c16",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630786922,
+      "text": "музыканты бомжи"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c17",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yestema",
+      "author_name": "Tema",
+      "datetime": 1630786944,
+      "text": "В чем преимущество, чтобы за это отдельно платить?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c18",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630786994,
+      "text": "ну правильно, потому что тысячи баксом на плагины всякие тратят"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c19",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "batalkin",
+      "author_name": "Kirill Batalkin",
+      "datetime": 1630787018,
+      "text": "Как и все рассрочки, если не можешь сразу выложить всю сумму, а по итогу у тебя будет полностью нормальная лицензия, не подписка как у adobe"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c1a",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1630787033,
+      "text": "⚠️ Вещание подкаста началось - \u003ca href=\"https://stream.radio-t.com/\"\u003ehttps://stream.radio-t.com/\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c1b",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Yury Green",
+      "datetime": 1630787053,
+      "text": "ну это же для тех кто сразу не может \u003cs\u003eкод без ошибок писать\u003c/s\u003e играть нормально"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c1c",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yestema",
+      "author_name": "Tema",
+      "datetime": 1630787063,
+      "text": "Есть ощущение что с них столько берут, потомучто они не знают что это очень дорого"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c1d",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1630787130,
+      "text": "⚠️ Apple Delaying Rollout of Controversial Child Safety Features - \u003ca href=\"https://www.macrumors.com/2021/09/03/apple-delaying-rollout-of-child-safety-features/\"\u003ehttps://www.macrumors.com/2021/09/03/apple-delaying-rollout-of-child-safety-features/\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c1e",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630787138,
+      "text": "ты посмотри сколько железо-софт для диджеев стоит)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c1f",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630787216,
+      "text": "диджеи не музыканты) ну ладно, я шучу, звук это круто, звук это дорого.  я прада только спустя 10 лет пользования аблетоном смог купить его с 3-4 айтишной зарплаты)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c20",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yestema",
+      "author_name": "Tema",
+      "datetime": 1630787313,
+      "text": "А почему собственно это дорого. Этот софт  чём-то принципиально сложнее ?)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c21",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "Alex_ZHK",
+      "author_name": "A.Z.",
+      "datetime": 1630787326,
+      "text": "У меня одного проблема со звуком?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c22",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1630787329,
+      "text": "Это сила радио-т"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c23",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "punzar",
+      "author_name": "Боренька",
+      "datetime": 1630787349,
+      "text": "он сильно геморен в производстве"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c24",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "Alex_ZHK",
+      "author_name": "A.Z.",
+      "datetime": 1630787382,
+      "text": "Заикается😔"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c25",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630787383,
+      "text": "видимо, жалоб не было в чате"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c26",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "sukharev_andrey",
+      "author_name": "Андрей Сухарев",
+      "datetime": 1630787388,
+      "text": "как WhatsApp отложили ага"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c27",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630787399,
+      "text": "бывает. перезагрузии вкладку"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c28",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630787443,
+      "image_url": "https://chat.radio-t.com/logs/770/AgACAgQAAx0CUPxcWQABA3s8YTPXc9mWr4DAaAnGbQXZzsjcJmAAAre4MRuNPKBRN49cppcceWoBAAMCAAN5AAMgBA",
+      "image_width": 591,
+      "image_height": 1280,
+      "text": "я хоть и почти не пользуюсь, но активно игнорирую )"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c29",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630787484,
+      "text": "Перестал бы сохранять детское порно, Лёха?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c2a",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "stirch",
+      "author_name": "Dmitry Burlakov",
+      "datetime": 1630787598,
+      "text": "Тоже самое ))"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c2b",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630787742,
+      "text": ":) а ковид же для чего?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c2c",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630787860,
+      "text": "оффтоп М. Шевченко сегодня на росии 24 про Навального говориил. но он спойлер"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c2d",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "pantafive",
+      "author_name": "Михаил",
+      "datetime": 1630787900,
+      "text": "зритель россии 24 детектед"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c2e",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630787923,
+      "text": "сквозняком надуло"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c2f",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630787923,
+      "text": "Так есть же - Линукс"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c30",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "terafo",
+      "author_name": "Dmitry",
+      "datetime": 1630787928,
+      "text": "Не сегодня а пару дней назад вроде"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c31",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630787942,
+      "text": "два"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c32",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "terafo",
+      "author_name": "Dmitry",
+      "datetime": 1630787943,
+      "text": "И сейчас вроде чистят"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c33",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630787950,
+      "text": "\u003ca href=\"https://t.me/kshulika/35069\"\u003eпочти\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c34",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "terafo",
+      "author_name": "Dmitry",
+      "datetime": 1630787954,
+      "text": "Кажись 31 августа"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c35",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630787964,
+      "text": "да все равно вообще)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c36",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1630787970,
+      "text": "⚠️ Docker is Updating and Extending Our Product Subscriptions - Docker Blog - \u003ca href=\"https://www.docker.com/blog/updating-product-subscriptions/\"\u003ehttps://www.docker.com/blog/updating-product-subscriptions/\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c37",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630787976,
+      "text": "я отменил подписку 1пассворда кстати … пока осталасб, надо что-то другое найти"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c38",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630787989,
+      "text": "дааа? битварден?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c39",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry",
+      "datetime": 1630788001,
+      "text": "А BlackBerry сканирует фото?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c3a",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630788002,
+      "text": "он тоже елохтрон"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c3b",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630788028,
+      "text": "а чем он плох? на 100 мс дольше открывается?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c3c",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630788036,
+      "text": "это под мак и винду?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c3d",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "ffrip",
+      "author_name": "Frip",
+      "datetime": 1630788041,
+      "text": "keepassxc 👌"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c3e",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630788058,
+      "text": "эта сука отжирает до гига в пике"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c3f",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630788062,
+      "text": "мак"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c40",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630788126,
+      "image_url": "https://chat.radio-t.com/logs/770/AgACAgQAAx0CUPxcWQABA3tUYTPaHv60ue8S1k-PhYFrMmUlnqAAAru4MRuNPKBRUK09GKUrrLEBAAMCAAN4AAMgBA",
+      "image_width": 728,
+      "image_height": 129,
+      "text": "аа, понятно. у меня на пк 32 гига ,  ну и не сказать что много жрёт"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c41",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "sukharev_andrey",
+      "author_name": "Андрей Сухарев",
+      "datetime": 1630788137,
+      "text": "а есть какие альтернативы?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c42",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630788143,
+      "text": "ну у меня на мпб тоже 32"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c43",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630788175,
+      "text": "это старый еще, нативный"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c44",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630788208,
+      "text": "хммм, так а шо, скоро обновится и хана? так и нафига"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c45",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630788221,
+      "text": "ну новая еще не вышла"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c46",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630788233,
+      "text": "блин, страшна"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c47",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630788429,
+      "text": "я ставлю докер энжин на параллелс … и все ок"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c48",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "pantafive",
+      "author_name": "Михаил",
+      "datetime": 1630788438,
+      "text": "надо было ставить линукс - нет юайя нет проблем"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c49",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "aloraman",
+      "author_name": "Evgeniy Alexandrov",
+      "datetime": 1630788468,
+      "text": "А на маках изкоробочная вм вроде попадает\u003cbr/\u003eтолько если сам вм руками создал - тогда не попадает"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c4a",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630788476,
+      "text": "раньше был миникуб"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c4b",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630788561,
+      "text": "Бобук а что за коробочки??"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c4c",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630788572,
+      "text": "нуки?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c4d",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fedord",
+      "author_name": "Fedor",
+      "datetime": 1630788575,
+      "text": "что за коробчка? nuc?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c4e",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "pantafive",
+      "author_name": "Михаил",
+      "datetime": 1630788588,
+      "text": "5 баксов это цена GoLand"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c4f",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fedord",
+      "author_name": "Fedor",
+      "datetime": 1630788731,
+      "text": "virtualbox?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c50",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "sergeibershadsky",
+      "author_name": "Sergey B 💉✅",
+      "datetime": 1630788756,
+      "text": "VirtualBox был еще тот гемморой"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c51",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630788758,
+      "text": "есть же параллелс драйвер для докер-машин"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c52",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630788789,
+      "text": "И эти люди говорят что с линуксом трахаться нужно"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c53",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fedord",
+      "author_name": "Fedor",
+      "datetime": 1630788792,
+      "text": "щас вроде норм"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c54",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630788801,
+      "text": "\u0026#34;с этим со всем можно было жить\u0026#34;"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c55",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630788805,
+      "text": "Бгггг"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c56",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630788810,
+      "text": "в ораклового шары медленные были, у паралела быстрее"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c57",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630788872,
+      "text": "на форточках невозможно без десктопного докера)\u003cbr/\u003eили это какой-то другой докер десктоп имеется в виду?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c58",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630788881,
+      "text": "А если хочется просто какой-то проект потыкать?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c59",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630788923,
+      "text": "Я вообще разработку внутри докера веду, удобно"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c5a",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630788947,
+      "image_url": "https://chat.radio-t.com/logs/770/AgACAgIAAx0CUPxcWQABA3tuYTPdUwrpwYiAVxqsAkOusexlkbwAAve4MRsi_KBJoPHcxokQtZEBAAMCAANtAAMgBA",
+      "image_width": 249,
+      "image_height": 320,
+      "text": ""
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c5b",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630789003,
+      "text": "виртуалка будет мепить"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c5c",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1630789028,
+      "text": "⚠️ containerd \u0026amp; Lima: Open source alternative to Docker for Mac | by Akihiro Suda | nttlabs | Sep, 2021 | Medium - \u003ca href=\"https://medium.com/nttlabs/containerd-and-lima-39e0b64d2a59\"\u003ehttps://medium.com/nttlabs/containerd-and-lima-39e0b64d2a59\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c5d",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "dimetron",
+      "author_name": "Dmitriy Rashko",
+      "datetime": 1630789139,
+      "text": "minikube start --mount-string \u0026#34;$HOME:$HOME\u0026#34; --mount ;\u003cbr/\u003eeval $(minikube -p minikube docker-env)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c5e",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1630789199,
+      "text": "⚠️ An Overview of Docker Desktop Alternatives - \u003ca href=\"https://matt-rickard.com/docker-desktop-alternatives/\"\u003ehttps://matt-rickard.com/docker-desktop-alternatives/\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c5f",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "alxchk",
+      "author_name": "alxchk",
+      "datetime": 1630789307,
+      "text": "а как докер может быть рутлес?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c60",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "alxchk",
+      "author_name": "alxchk",
+      "datetime": 1630789382,
+      "text": "я на своем пет проекте на подман переехал где-то год назад"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c61",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "alxchk",
+      "author_name": "alxchk",
+      "datetime": 1630789409,
+      "text": "но там надо (было) одной рукой пулить с гита, другой писать багрепорты на все подряд )"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c62",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630789445,
+      "text": "я таки и не понял … а зачем ваще докер фо десктоп нужен?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c63",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "alxchk",
+      "author_name": "alxchk",
+      "datetime": 1630789456,
+      "text": "это всё мако-проблемы походу )"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c64",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "BillMcFly",
+      "author_name": "ßilly McҒly",
+      "datetime": 1630789480,
+      "text": "Нищебродский iMac Pro))"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c65",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630789482,
+      "text": "ну я на маке, и таки не понимаю зачем мне докер фо мак"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c66",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "sukharev_andrey",
+      "author_name": "Андрей Сухарев",
+      "datetime": 1630789486,
+      "text": "и виндопроблемы"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c67",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "alxchk",
+      "author_name": "alxchk",
+      "datetime": 1630789498,
+      "text": "домашний сервер на арме это как?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c68",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Yury Green",
+      "datetime": 1630789509,
+      "text": "мак-мини-сервер"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c69",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "bobuk",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1630789538,
+      "image_url": "https://chat.radio-t.com/logs/770/AgACAgIAAx0CUPxcWQABA3t9YTPfogqTObFz3ahtoHL8qhzQNXYAAvu4MRsi_KBJgU31vgABZUkAAQEAAwIAA3kAAyAE",
+      "image_width": 1203,
+      "image_height": 692,
+      "text": ""
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c6a",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "sergeibershadsky",
+      "author_name": "Sergey B 💉✅",
+      "datetime": 1630789604,
+      "image_url": "https://chat.radio-t.com/logs/770/AgACAgIAAx0CUPxcWQABA3t-YTPf5BTtEGqV-9YhDckdIiJj88MAAvy4MRsi_KBJ-IY11uhBh8MBAAMCAAN4AAMgBA",
+      "image_width": 764,
+      "image_height": 258,
+      "text": "Podman даже не cask уже. Стоит посмотреть?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c6b",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "stirch",
+      "author_name": "Dmitry Burlakov",
+      "datetime": 1630789656,
+      "text": "rpi же ))"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c6c",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630789670,
+      "text": "простите)\u003cbr/\u003e\u003ca href=\"https://pbs.twimg.com/media/E-d8QBPXsAIlLwN?format=jpg\u0026amp;name=900x900\"\u003ehttps://pbs.twimg.com/media/E-d8QBPXsAIlLwN?format=jpg\u0026amp;name=900x900\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c6d",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630789706,
+      "text": ":)))"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c6e",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "aloraman",
+      "author_name": "Evgeniy Alexandrov",
+      "datetime": 1630789715,
+      "text": "Бобук теперь не только директор MSFT, но еще и директор IBM?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c6f",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "stirch",
+      "author_name": "Dmitry Burlakov",
+      "datetime": 1630789735,
+      "text": "обжимка у них найдется там наверное ))"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c70",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1630789769,
+      "text": "⚠️ AWS introduces Amazon MemoryDB for Redis | ZDNet - \u003ca href=\"https://www.zdnet.com/article/aws-introduces-amazon-memorydb-for-redis/\"\u003ehttps://www.zdnet.com/article/aws-introduces-amazon-memorydb-for-redis/\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c71",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "spoterianski",
+      "author_name": "Sergey Poterianski",
+      "datetime": 1630789839,
+      "text": "В ИКЕА сдох уже давно"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c72",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630789859,
+      "text": "ой, а обесните, чем отличаются випи оф инжиниринг от ситио от директор оф инжиниринг?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c73",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630789888,
+      "text": "ЛСДУ3 и ЙФЯУ9"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c74",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "punzar",
+      "author_name": "Боренька",
+      "datetime": 1630789916,
+      "text": "у моей сестры такой, удобный"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c75",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630789938,
+      "text": "не верьте, у меня друг умер от этого"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c76",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "punzar",
+      "author_name": "Боренька",
+      "datetime": 1630789967,
+      "text": "Там надо просто не забыть держатель прикрутить:)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c77",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630790074,
+      "text": "випи друг ситио, а работает директор"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c78",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Yury Green",
+      "datetime": 1630790149,
+      "text": "а его нет в комплекте!"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c79",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630790173,
+      "text": "какой из них?\u003cbr/\u003eхотя не важно, видать жизнь у сестры удалась)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c7a",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "aloraman",
+      "author_name": "Evgeniy Alexandrov",
+      "datetime": 1630790328,
+      "text": "А они еще поди выпустят скоро свою:\u003cbr/\u003eколоночную базу ColumnDB\u003cbr/\u003eреляционную базу RelationalDB"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c7b",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "bobuk",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1630790398,
+      "text": "последнее же есть, Aurora"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c7c",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "vo1dee",
+      "author_name": "Maxim Agarkov",
+      "datetime": 1630790449,
+      "text": "вырубите смски плез"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c7d",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630790452,
+      "text": "это в эфире смски ходять?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c7e",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630790455,
+      "text": "а да"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c7f",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630790498,
+      "text": "ClickClackHouseDB"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c80",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630790641,
+      "text": "а 500 евро !"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c81",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yestema",
+      "author_name": "Tema",
+      "datetime": 1630790657,
+      "text": "Даже 3 доллара бывает"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c82",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "stirch",
+      "author_name": "Dmitry Burlakov",
+      "datetime": 1630790659,
+      "text": "их скоро уже не станет ))"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c83",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630790664,
+      "text": "в Одессе на продажу видел двудолларовые купюры :)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c84",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630790697,
+      "text": "я когда в ес жил приезжать с 200 ками, у людей глаза выпадали"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c85",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630790720,
+      "text": "но 2 + 1 ?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c86",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Yury Green",
+      "datetime": 1630790725,
+      "text": "известное кидалово. это две однодолларовые, склеенные между собой одинаковыми сторонами."
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c87",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "aloraman",
+      "author_name": "Evgeniy Alexandrov",
+      "datetime": 1630790734,
+      "text": "У них есть GCP (пока что, по крайней мере), может хотят свои гравитоны?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c88",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630790743,
+      "text": "чего ж ещё ждать от привоза?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c89",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630790850,
+      "text": "У гугла с мессенджерами не получается, решили с процессорами попробовать"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c8a",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1630790922,
+      "text": "⚠️ Prevent duplicate cron job running. - \u003ca href=\"https://www.pankajtanwar.in/blog/prevent-duplicate-cron-job-running\"\u003ehttps://www.pankajtanwar.in/blog/prevent-duplicate-cron-job-running\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c8b",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "grayru",
+      "author_name": "Sergey Petrenko",
+      "datetime": 1630790954,
+      "text": "\u003ca href=\"https://en.wikipedia.org/wiki/United_States_two-dollar_bill\"\u003ehttps://en.wikipedia.org/wiki/United_States_two-dollar_bill\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c8c",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630791001,
+      "text": "Так, не надо за 2 бакса отмазываться, я приехал в вас нет!"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c8d",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "alxchk",
+      "author_name": "alxchk",
+      "datetime": 1630791031,
+      "text": "чего только люди не делают лишь бы системде не юзать"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c8e",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630791049,
+      "text": "не везде есть системд"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c8f",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630791058,
+      "text": "ну а если тулза встроенная … лень ее патчить"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c90",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "alxchk",
+      "author_name": "alxchk",
+      "datetime": 1630791083,
+      "text": "ну, в целом да, согласен. напихают в докеры кронов, и страдают"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c91",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "evgeniy groov",
+      "datetime": 1630791141,
+      "text": "Что за cronN ?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c92",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630791170,
+      "text": "лучше бы спросить \u0026#34;кто тут написал кронн\u0026#34; ?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c93",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "evgeniy groov",
+      "datetime": 1630791196,
+      "text": "\u0026#34;кто тут написал кронн\u0026#34; ? 🙂"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c94",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "evgeniy groov",
+      "datetime": 1630791218,
+      "text": "Это что, Умпутун написал? 🙂"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c95",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "pantafive",
+      "author_name": "Михаил",
+      "datetime": 1630791248,
+      "text": "вбей \u003ccode\u003ecronn\u003c/code\u003e в гугл"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c96",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "bobuk",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1630791271,
+      "text": "\u003ca href=\"https://github.com/umputun/cronn\"\u003ehttps://github.com/umputun/cronn\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c97",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "evgeniy groov",
+      "datetime": 1630791287,
+      "text": "Точно  🙂"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c98",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Sergey Ivanov",
+      "datetime": 1630791305,
+      "text": "а объясните, причем джиттер к количеству серверов..."
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c99",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630791361,
+      "text": "а прекрасная четвертина будет сегодня?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c9a",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1630791362,
+      "text": "⚠️ GitHub - mathaou/termdbms: A TUI for viewing and (eventually) editing database files. Only support for SQLite currently. MySQL support will be added soon. - \u003ca href=\"https://github.com/mathaou/termdbms\"\u003ehttps://github.com/mathaou/termdbms\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c9b",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Sergey Ivanov",
+      "datetime": 1630791374,
+      "text": "Бобук не закончил с объяснением..."
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c9c",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "kvanbrud",
+      "author_name": "Kvan Brud",
+      "datetime": 1630791407,
+      "text": "Как там этот сайт называется который все блогеры рекламируют, где по всем сайтам можно технику искать по множеству параметров отсеивать?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c9d",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "pantafive",
+      "author_name": "Михаил",
+      "datetime": 1630791435,
+      "text": "мы не хотим чтобы они делали работу параллельно, может они недоступны во время работы задачи будут или еще что..."
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c9e",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "devdz",
+      "author_name": "Denis Erygin",
+      "datetime": 1630791449,
+      "text": "\u003ca href=\"https://vc.ru/transport/288770-shvedskiy-startap-cake-predstavil-elektromotocikl-ot-3500-dlya-ezdy-po-gorodu\"\u003ehttps://vc.ru/transport/288770-shvedskiy-startap-cake-predstavil-elektromotocikl-ot-3500-dlya-ezdy-po-gorodu\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7c9f",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630791492,
+      "text": "с запасом хода до 60 км может разгоняться до 25 км/ч и стоит €3500"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ca0",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630791497,
+      "text": "неси обратно"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ca1",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "pantafive",
+      "author_name": "Михаил",
+      "datetime": 1630791502,
+      "text": "и lazygit туда же"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ca2",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Sergey Ivanov",
+      "datetime": 1630791516,
+      "text": "странные какие-то, не хотеть делать работу параллельно..."
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ca3",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "devdz",
+      "author_name": "Denis Erygin",
+      "datetime": 1630791532,
+      "text": "до 45 км/ч"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ca4",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "batalkin",
+      "author_name": "Kirill Batalkin",
+      "datetime": 1630791551,
+      "text": "\u003ca href=\"https://github.com/derailed/k9s\"\u003ehttps://github.com/derailed/k9s\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ca5",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "chuhlomin",
+      "author_name": "Konstantin Chukhlomin",
+      "datetime": 1630791558,
+      "text": "Есть ещё dive"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ca6",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "pantafive",
+      "author_name": "Михаил",
+      "datetime": 1630791597,
+      "text": "да, мы не хотим чтобы сервис был недоступен из-за того что запустились какие-то задачи."
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ca7",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "chuhlomin",
+      "author_name": "Konstantin Chukhlomin",
+      "datetime": 1630791626,
+      "text": "Radio-t wiki"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ca8",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "aloraman",
+      "author_name": "Evgeniy Alexandrov",
+      "datetime": 1630791627,
+      "text": "И канал завести в телеграме, Daily Geek Tools"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ca9",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Sergey Ivanov",
+      "datetime": 1630791631,
+      "text": "у вас 500 серваков, и вы чего-то не хотите?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7caa",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630791634,
+      "text": "Delfast, 367 км на одном заряде батареи."
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cab",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "devdz",
+      "author_name": "Denis Erygin",
+      "datetime": 1630791754,
+      "text": "\u0026#39;Legacy\u0026#39; is a fancy word for \u0026#39;deployed\u0026#39;. 😂"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cac",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "bobuk",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1630791826,
+      "text": "\u003ca href=\"https://github.com/Canop/broot\"\u003ehttps://github.com/Canop/broot\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cad",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fedord",
+      "author_name": "Fedor",
+      "datetime": 1630791870,
+      "text": "\u003ca href=\"https://github.com/ogham/exa\"\u003ehttps://github.com/ogham/exa\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cae",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630792007,
+      "text": "коллективные закладки - норм бизнес"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7caf",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "bot",
+      "author_nickname": "radiot_superbot",
+      "author_name": "radio-t bot",
+      "datetime": 1630792009,
+      "text": "⚠️ Темы слушателей 770 - \u003ca href=\"https://radio-t.com/p/2021/08/31/prep-770/\"\u003ehttps://radio-t.com/p/2021/08/31/prep-770/\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cb0",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Yury Green",
+      "datetime": 1630792124,
+      "text": "главное коллектив лично не знать. чтоб сдать не мог.\u003cbr/\u003eну и правильнее говорить не коллектив, а \u0026#34;группа лиц по предварительному сговору\u0026#34;"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cb1",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630792145,
+      "text": "это уже групповые политики"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cb2",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "aloraman",
+      "author_name": "Evgeniy Alexandrov",
+      "datetime": 1630792164,
+      "text": "В Австралии самая жесть - права то в том числе и на запись"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cb3",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Yury Green",
+      "datetime": 1630792217,
+      "text": "\u0026#34;групповые политики\u0026#34; - это партия!"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cb4",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630792265,
+      "text": "как у Эскобара"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cb5",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Yury Green",
+      "datetime": 1630792300,
+      "text": "\u0026#34;у Павла. который брат Коли\u0026#34;"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cb6",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "demonnsd",
+      "author_name": "Demoninhatter",
+      "datetime": 1630792341,
+      "text": "логично логично.."
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cb7",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630792385,
+      "text": "вспоминается минорити репорт"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cb8",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "BillMcFly",
+      "author_name": "ßilly McҒly",
+      "datetime": 1630792532,
+      "text": "Давай прям сейчас)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cb9",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "pechkin1007",
+      "author_name": "Al P",
+      "datetime": 1630792537,
+      "text": "+!"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cba",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630792580,
+      "text": "\\o"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cbb",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Yury Green",
+      "datetime": 1630792580,
+      "image_url": "https://chat.radio-t.com/logs/770/AgACAgIAAx0CUPxcWQABA3vSYTPrhHXoJHIFQfcQZmSTwjqYYD4AAsu1MRunxphJIQa71B_EV1YBAAMCAAN4AAMgBA",
+      "image_width": 800,
+      "image_height": 800,
+      "text": "Премьера фильма «Empire V» с Оксимироном состоится 25 ноября. Рэперу досталась роль главного злодея — Митры.\u003cbr/\u003e\u003cbr/\u003eЭкранизация одноимённого романа Виктора Пелевина расскажет  социально-сатирическую историю о молодом москвиче Романе Шторкине, в фантастических обстоятельствах превратившемся в вампира и ставшим начальником мира.\u003cbr/\u003e\u003cbr/\u003eВпервые фильм был анонсирован ещё в 2017 году."
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cbc",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "devdz",
+      "author_name": "Denis Erygin",
+      "datetime": 1630792822,
+      "text": "Walking Dead 11 season! 😂"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cbd",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630792860,
+      "text": "Будь здаров"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cbe",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630792985,
+      "text": "Это Шамсетдинов?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cbf",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630792987,
+      "text": "Да блин, когда этот js умеет?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cc0",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630793016,
+      "text": "Js главного мозга"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cc1",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630793039,
+      "text": "Как"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cc2",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630793062,
+      "text": "Как ловили ошибки в рантайме, так и будем"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cc3",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630793068,
+      "text": "а, ну он там в каментах гг :)"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cc4",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "bobuk",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1630793105,
+      "image_url": "https://chat.radio-t.com/logs/770/AgACAgIAAx0CUPxcWQABA3vcYTPtkcBc3LOFxOt3elzsfvDeKikAAgi5MRsi_KBJczDHpmoSzdcBAAMCAAN4AAMgBA",
+      "image_width": 550,
+      "image_height": 400,
+      "text": ""
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cc5",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630793134,
+      "text": "да это локальная истерика + 1 препод ЖСа"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cc6",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630793134,
+      "text": "Я не понимаю как пописав на типах, можно уйти от них"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cc7",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "devdz",
+      "author_name": "Denis Erygin",
+      "datetime": 1630793136,
+      "text": "\u003ca href=\"https://www.opennet.ru/opennews/art.shtml?num=55694\"\u003ehttps://www.opennet.ru/opennews/art.shtml?num=55694\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cc8",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630793157,
+      "text": "спасибо!"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cc9",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "bobuk",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1630793168,
+      "text": "правда только в врчат на десктопных, на окулус квесте не работает"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cca",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "pantafive",
+      "author_name": "Михаил",
+      "datetime": 1630793200,
+      "text": "Кажется наброс на Климова и typescript был мимом кассы - он какую-то другую штуку предлагает использовать для проверки типов."
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ccb",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "demonnsd",
+      "author_name": "Demoninhatter",
+      "datetime": 1630793228,
+      "text": "действительно..слабая проверка типов или ее полное отсутствие..логично логично"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ccc",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630793299,
+      "text": "а шамсетдинов говорит - зачем писать код дважды? ))\u003cbr/\u003eно мне кажется он сильно упорот на ЖСе"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ccd",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630793315,
+      "text": "ну т.е. академически, а не для бизнеса"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cce",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "pantafive",
+      "author_name": "Михаил",
+      "datetime": 1630793366,
+      "text": "Я не могу вспомнить что конкретно он использует, но точно помню что он строгой типизации придерживается, в Мы Обречены недавно об этом рассказывал."
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ccf",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "alek_sys",
+      "author_name": "Alexey Nesterov",
+      "datetime": 1630793378,
+      "text": "У TS как раз система типов крута тем, что ее можно постепенно добавлять"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cd0",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "fon_vosi",
+      "author_name": "Volodymyr",
+      "datetime": 1630793385,
+      "text": "он что-то на мл подобном предлагает"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cd1",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630793399,
+      "text": "Это кальян"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cd2",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630793402,
+      "text": "Сейчас не говорят грустные. Говорят - душные"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cd3",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "pantafive",
+      "author_name": "Михаил",
+      "datetime": 1630793428,
+      "text": "Если проект без типов. А если новый стартуем, то зачем нам такое?"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cd4",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630793428,
+      "text": "ты душный"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cd5",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "devdz",
+      "author_name": "Denis Erygin",
+      "datetime": 1630793442,
+      "text": "\u003ca href=\"https://www.linux.org.ru/news/hardware/16506300\"\u003ehttps://www.linux.org.ru/news/hardware/16506300\u003c/a\u003e"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cd6",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630793486,
+      "text": "Так и в джаве можно постепенно. Вначале все Object`ами помечать 😂"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cd7",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630793503,
+      "text": "👍"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cd8",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "host",
+      "author_nickname": "alek_sys",
+      "author_name": "Alexey Nesterov",
+      "datetime": 1630793507,
+      "text": "Нельзя в Java, компилятор так не умеет"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cd9",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630793528,
+      "image_url": "https://chat.radio-t.com/logs/770/AgACAgIAAx0CUPxcWQABA3vxYTPvOCffw5utfhn3xhmSMvY3Ql8AAgq5MRsi_KBJ_1A8xzbOXoQBAAMCAAN4AAMgBA",
+      "image_width": 342,
+      "image_height": 422,
+      "text": ""
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cda",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "chuhlomin",
+      "author_name": "Konstantin Chukhlomin",
+      "datetime": 1630793538,
+      "text": "Линейные можно поставить на разные модификаторы: cmd, alt, control"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cdb",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630793604,
+      "text": "Грустный != душный"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cdc",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "yakimka",
+      "author_name": "yakimka",
+      "datetime": 1630793618,
+      "text": "Вот ты душный, а свичи грустные"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cdd",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630793659,
+      "text": "Чугунные"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cde",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Nopileus",
+      "datetime": 1630793726,
+      "text": "не болей Бобук"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7cdf",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630793727,
+      "text": "Спокойной ночи"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ce0",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "MercurieVV",
+      "author_name": "Victor Kalinin",
+      "datetime": 1630793755,
+      "text": "Спасибо за выпуск. Пока"
+    },
+    {
+      "id": "65d24c94e12f33aa2c2d7ce1",
+      "issue": 770,
+      "type": "chat",
+      "author_type": "listener",
+      "author_nickname": "Raj_Kapoor",
+      "author_name": "Raj_Kapoor",
+      "datetime": 1630793797,
+      "text": "Споки)"
+    }
+  ]
+}

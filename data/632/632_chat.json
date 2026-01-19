@@ -1,0 +1,3056 @@
+{
+  "chat": [
+    {
+      "id": "65d408650ff1e422047b2d37",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "SERGEY",
+      "datetime": 1547317432,
+      "text": "ку всем!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d38",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "battlmonstr",
+      "datetime": 1547319033,
+      "text": "hi"
+    },
+    {
+      "id": "65d408650ff1e422047b2d39",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547319035,
+      "text": "\u003cstrong\u003ehello 💬\u003c/strong\u003e  Hello!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d3a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Umputun",
+      "datetime": 1547319641,
+      "text": "на тему aws documentdb сегодня бы пришелся по теме тот, кто со стороны противника. Тут у нас был как-то чувак из атласа. Если ты тут -отзовись"
+    },
+    {
+      "id": "65d408650ff1e422047b2d3b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ArturK777",
+      "datetime": 1547320727,
+      "text": "Hi!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d3c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ArturK777",
+      "datetime": 1547320732,
+      "text": "help!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d3d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547320732,
+      "text": "\u003cem\u003esay! как? доколе? правила? ping пинг когда? when? кто? who? how? rules? news! новости! анекдот! анкедот! joke! chuck! so! ??                           \u003c/em\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2d3e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ArturK777",
+      "datetime": 1547320746,
+      "text": "news!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d3f",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547320748,
+      "text": "\u003cul\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"https://blog.github.com/2019-01-07-new-year-new-github/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eNew year, new GitHub: Announcing unlimited free private repos and unified Enterprise offering | The GitHub Blog\u003c/a\u003e 2019-01-09\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"https://aws.amazon.com/documentdb/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eAmazon DocumentDB (with MongoDB compatibility)\u003c/a\u003e 2019-01-10\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"https://techcrunch.com/2019/01/09/aws-gives-open-source-the-middle-finger/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eAWS gives open source the middle finger\u003c/a\u003e 2019-01-10\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"https://techcrunch.com/2019/01/11/google-cans-the-chromecast-audio/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eGoogle cans the Chromecast Audio\u003c/a\u003e 2019-01-12\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cem\u003e\u003ca href=\"https://mashable.com/article/google-chrome-block-intrusive-ads-worldwide/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eGoogle Chrome to start blocking intrusive ads worldwide\u003c/a\u003e 2019-01-11\u003c/em\u003e\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003e\u003ca href=\"https://news.radio-t.com\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eвсе новости и темы\u003c/a\u003e\u003c/strong\u003e\u003c/li\u003e\n\u003c/ul\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2d40",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "battlmonstr",
+      "datetime": 1547320824,
+      "text": "joke!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d41",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547320825,
+      "text": "Один студент говорит другому:\u003cul\u003e\n\u003cli\u003eПойдём, прогуляем лекцию...\u003c/li\u003e\n\u003cli\u003eДа нет, не могу - выспаться надо! \u003c/li\u003e\n\u003c/ul\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2d42",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "battlmonstr",
+      "datetime": 1547320900,
+      "text": "доколе?"
+    },
+    {
+      "id": "65d408650ff1e422047b2d43",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547320902,
+      "text": "\u003cem\u003eникто не знает. пока не надоест\u003c/em\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2d44",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "battlmonstr",
+      "datetime": 1547320938,
+      "text": "правила?"
+    },
+    {
+      "id": "65d408650ff1e422047b2d45",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547320938,
+      "text": "\u003cem\u003eЗнайте меру и не насилуйте бота. Если получили предупреждение \u003cstrong\u003eвас слишком много...\u003c/strong\u003e – не надо продолжать и создавать шум. Это бото-бан и он пройдет сам минут через 15, если не будете активничать. Тем, кому этого мягкого бана мало, припасен и супер-дупер-бан, так что \u003cstrong\u003eне доводите до крайностей\u003c/strong\u003e\u003c/em\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2d46",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547321442,
+      "text": "Быстро неделя пролетела."
+    },
+    {
+      "id": "65d408650ff1e422047b2d47",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547321464,
+      "text": "Сегодня снова в скайпе, или опять эксперименты?"
+    },
+    {
+      "id": "65d408650ff1e422047b2d48",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1547321727,
+      "text": "Всем привет"
+    },
+    {
+      "id": "65d408650ff1e422047b2d49",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1547321734,
+      "text": "Музыку слышно"
+    },
+    {
+      "id": "65d408650ff1e422047b2d4a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1547321780,
+      "text": "Доколе?"
+    },
+    {
+      "id": "65d408650ff1e422047b2d4b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547321781,
+      "text": "\u003cem\u003eникто не знает. пока не надоест\u003c/em\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2d4c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1547321799,
+      "text": "Анекдот!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d4d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547321800,
+      "text": "сын подходит к отцу:\u003cul\u003e\n\u003cli\u003eПапа! А зачем на руках по 5 пальцев?\u003c/li\u003e\n\u003cli\u003eНу смотри сынок: большой - чтобы \u0026#34;во!\u0026#34; показывать,\u003cbr/\u003eуказательный - на дураков показывать, на безымянном кольцо\u003cbr/\u003eносить, а мизинцем в носу ковыряться.\u003c/li\u003e\n\u003cli\u003eА средний зачем?\u003c/li\u003e\n\u003cli\u003eВырастешь - узнаешь...\u003cbr/\u003eНу, сын, вроде вырос. Снова приходит.\u003c/li\u003e\n\u003cli\u003eТак что там со средним пальцем-то?\u003c/li\u003e\n\u003cli\u003eА этот палец, сын мой, для того, чтобы, когда к тебе жена но\u003cbr/\u003eначинает приставать, тыкать в лоб и говорить: \u0026#34;Дура! Мне же с\u003cbr/\u003eутра на работу!\u003c/li\u003e\n\u003c/ul\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2d4e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Arxivarius",
+      "datetime": 1547321820,
+      "text": "здравствуйте чатлане и школьники"
+    },
+    {
+      "id": "65d408650ff1e422047b2d4f",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547321917,
+      "text": "Приветики"
+    },
+    {
+      "id": "65d408650ff1e422047b2d50",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547321918,
+      "text": "\u003cstrong\u003ehello 💬\u003c/strong\u003e  Hi!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d51",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1547322049,
+      "text": "re/hi ppl all"
+    },
+    {
+      "id": "65d408650ff1e422047b2d52",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Paul",
+      "datetime": 1547322201,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e Как здоровье?"
+    },
+    {
+      "id": "65d408650ff1e422047b2d53",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1547322224,
+      "text": "На Х и не думайте что Хорошо"
+    },
+    {
+      "id": "65d408650ff1e422047b2d54",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1547322227,
+      "text": "Но жить буду поди"
+    },
+    {
+      "id": "65d408650ff1e422047b2d55",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1547322229,
+      "text": "наверное"
+    },
+    {
+      "id": "65d408650ff1e422047b2d56",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1547322231,
+      "text": "Мож быть"
+    },
+    {
+      "id": "65d408650ff1e422047b2d57",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547322256,
+      "text": "Жить вообще опасно, говорят умирают..."
+    },
+    {
+      "id": "65d408650ff1e422047b2d58",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Paul",
+      "datetime": 1547322275,
+      "text": "Здоровья Бобукам!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d59",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547322420,
+      "text": "Смотрели как Муртазин прошелся по яндекс телефону?"
+    },
+    {
+      "id": "65d408650ff1e422047b2d5a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Медведь в машине",
+      "datetime": 1547322831,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"umputunsCAT\" class=\"mention\"\u003e@umputunsCAT\u003c/span\u003e легко пинать лежачего. Гораздо сложнее каждый год закапывать аппле"
+    },
+    {
+      "id": "65d408650ff1e422047b2d5b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547323012,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"ursusexmachina_twitter\" class=\"mention\"\u003e@ursusexmachina_twitter\u003c/span\u003e нокию закопал и эпле закопает"
+    },
+    {
+      "id": "65d408650ff1e422047b2d5c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1547323196,
+      "text": "Унца есть, а голосов нету"
+    },
+    {
+      "id": "65d408650ff1e422047b2d5d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1547323257,
+      "text": "Наконец-то праздники закончились и можно в прямом эфире послушать!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d5e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547323277,
+      "text": "Hello everyone!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d5f",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547323278,
+      "text": "\u003cstrong\u003ehello 💬\u003c/strong\u003e  Hi!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d60",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547323287,
+      "text": "Наверное опять мучают другие программы для связи"
+    },
+    {
+      "id": "65d408650ff1e422047b2d61",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "MercurieVV",
+      "datetime": 1547323351,
+      "text": "Всем здрасте"
+    },
+    {
+      "id": "65d408650ff1e422047b2d62",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547323432,
+      "text": "другие программы глючат из за того что не в состоянии обработать все нч гармоники голоса умпутуна, уж слишком там их накручено..."
+    },
+    {
+      "id": "65d408650ff1e422047b2d63",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Vladimir Klubov",
+      "datetime": 1547323468,
+      "text": "чет концерт задерживается"
+    },
+    {
+      "id": "65d408650ff1e422047b2d64",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547323479,
+      "text": "радио-т живи"
+    },
+    {
+      "id": "65d408650ff1e422047b2d65",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Arxivarius",
+      "datetime": 1547323485,
+      "text": "мы уже нервничаем"
+    },
+    {
+      "id": "65d408650ff1e422047b2d66",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547323589,
+      "text": "прорезались"
+    },
+    {
+      "id": "65d408650ff1e422047b2d67",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Vladimir Klubov",
+      "datetime": 1547323659,
+      "text": "вестник стоматологов"
+    },
+    {
+      "id": "65d408650ff1e422047b2d68",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1547323786,
+      "text": "После того ада, что стоматологи мне устраивали в детстве, я сейчас чуть ли не засыпаю у стоматолога."
+    },
+    {
+      "id": "65d408650ff1e422047b2d69",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Egor Baranov",
+      "datetime": 1547323826,
+      "text": "полный рот крови? похоже на бойцовский клуб"
+    },
+    {
+      "id": "65d408650ff1e422047b2d6a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1547323855,
+      "text": "Это нормально при пескоструйной чистке."
+    },
+    {
+      "id": "65d408650ff1e422047b2d6b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "MercurieVV",
+      "datetime": 1547323856,
+      "text": "Ну как чистят... петарду кинули..."
+    },
+    {
+      "id": "65d408650ff1e422047b2d6c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547323864,
+      "text": "аахах"
+    },
+    {
+      "id": "65d408650ff1e422047b2d6d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1547323869,
+      "text": "Если отсасывать то вс"
+    },
+    {
+      "id": "65d408650ff1e422047b2d6e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ArturK777",
+      "datetime": 1547323911,
+      "text": "одни гусары собрались"
+    },
+    {
+      "id": "65d408650ff1e422047b2d6f",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kdvperm",
+      "datetime": 1547323944,
+      "text": "Я вот ниразу зубы не лечил.  У меня папа первый раз и единственный раз лечил зубы в 55 лет."
+    },
+    {
+      "id": "65d408650ff1e422047b2d70",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1547323957,
+      "text": "У вас наследственность хорошая"
+    },
+    {
+      "id": "65d408650ff1e422047b2d71",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "MercurieVV",
+      "datetime": 1547323964,
+      "text": "Кстати кто пробовал щетку которя сразу все зубы чистит?"
+    },
+    {
+      "id": "65d408650ff1e422047b2d72",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Paul",
+      "datetime": 1547323978,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"kdvperm\" class=\"mention\"\u003e@kdvperm\u003c/span\u003e Надеюсь, сэкономленные миллионы пошли на хорошее дело ;)"
+    },
+    {
+      "id": "65d408650ff1e422047b2d73",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kdvperm",
+      "datetime": 1547323987,
+      "text": "Угу сын в 22 тоже не лечил ни разу"
+    },
+    {
+      "id": "65d408650ff1e422047b2d74",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "kdvperm",
+      "datetime": 1547324036,
+      "text": "Потратил сэкономленное на коньяк ;-)"
+    },
+    {
+      "id": "65d408650ff1e422047b2d75",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547324050,
+      "text": "Я со школы не переношу стоматологов и не хожу"
+    },
+    {
+      "id": "65d408650ff1e422047b2d76",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1547324051,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"qqalexqq\" class=\"mention\"\u003e@qqalexqq\u003c/span\u003e Сильно зависит от того, что ешь, в каких условиях живёшь, как воспитали и мн. др."
+    },
+    {
+      "id": "65d408650ff1e422047b2d77",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "MercurieVV",
+      "datetime": 1547324068,
+      "text": "что то типа такой \u003ca href=\"https://www.google.com/search?q=y+brush\u0026amp;client=firefox-b-ab\u0026amp;source=lnms\u0026amp;tbm=isch\u0026amp;sa=X\u0026amp;ved=0ahUKEwjqgZmeh-nfAhXEDywKHX73BUgQ_AUIDigB\u0026amp;biw=1620\u0026amp;bih=966\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.google.com/search?q=y+brush\u0026amp;client=firefox-b-ab\u0026amp;source=lnms\u0026amp;tbm=isch\u0026amp;sa=X\u0026amp;ved=0ahUKEwjqgZmeh-nfAhXEDywKHX73BUgQ_AUIDigB\u0026amp;biw=1620\u0026amp;bih=966\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2d78",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547324069,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  400. That’s an error. Your client has issued a malformed or illegal request. That’s all we ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eError 400 (Bad Request)!!1\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2d79",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547324094,
+      "text": "say!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d7a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547324095,
+      "text": "\u003cem\u003eКуст - это совокупность веток и листьев, произрастающих из одной точки на плоскости.\u003c/em\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2d7b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Arthur Petukhovsky",
+      "datetime": 1547324106,
+      "text": "say!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d7c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547324107,
+      "text": "\u003cem\u003eЕсли хочешь быть покоен, не принимай горя и неприятностей ла свой счет, но всегда относи их на казенный.\u003c/em\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2d7d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1547324124,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Mansiper\" class=\"mention\"\u003e@Mansiper\u003c/span\u003e больше от наследственности, проблемы с зубами бывают и у животных которых кормят одинаково, а у них у всех зубы выглядят по-разному"
+    },
+    {
+      "id": "65d408650ff1e422047b2d7e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Arxivarius",
+      "datetime": 1547324129,
+      "text": "мне 25 последний раз был у стомотолога в 2004"
+    },
+    {
+      "id": "65d408650ff1e422047b2d7f",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547324142,
+      "text": "Надо меньше сладкого есть"
+    },
+    {
+      "id": "65d408650ff1e422047b2d80",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Arxivarius",
+      "datetime": 1547324167,
+      "text": "пойду зубы почищу"
+    },
+    {
+      "id": "65d408650ff1e422047b2d81",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547324191,
+      "text": "умпутун громче остальных на 4dB!"
+    },
+    {
+      "id": "65d408650ff1e422047b2d82",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1547324194,
+      "text": "Регулярные проверки у стоматолога помогут ещё и кучу денег сэкономить. Правильно Umputun говорит."
+    },
+    {
+      "id": "65d408650ff1e422047b2d83",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547324229,
+      "text": "У меня была искусственная трещина: чтобы гной от флюса вышел, рассверлили зуб, а потом плохо заделали - зуб сломался, когда я ел вяленую рыбу"
+    },
+    {
+      "id": "65d408650ff1e422047b2d84",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547324245,
+      "text": "Дешево в Беларуси и делают все"
+    },
+    {
+      "id": "65d408650ff1e422047b2d85",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547324259,
+      "text": "Внешне всё было нормально, дырка была внутри"
+    },
+    {
+      "id": "65d408650ff1e422047b2d86",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Paul",
+      "datetime": 1547324276,
+      "text": "И, что тоже приятно, при регулярных визитах лечение того же кариеса на ранних стадиях - кайф, по сравнению с запущенными."
+    },
+    {
+      "id": "65d408650ff1e422047b2d87",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547324311,
+      "text": "Он ходит к лору раз в 4 месяца"
+    },
+    {
+      "id": "65d408650ff1e422047b2d88",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547324316,
+      "text": "6-дб в 2 раза"
+    },
+    {
+      "id": "65d408650ff1e422047b2d89",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "qqalexqq",
+      "datetime": 1547324354,
+      "text": "Ubiquity"
+    },
+    {
+      "id": "65d408650ff1e422047b2d8a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ingr1",
+      "datetime": 1547324355,
+      "text": "6 дБ - в 4 раза по мощности"
+    },
+    {
+      "id": "65d408650ff1e422047b2d8b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ingr1",
+      "datetime": 1547324367,
+      "text": "люди ощущают мощность"
+    },
+    {
+      "id": "65d408650ff1e422047b2d8c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1547324397,
+      "text": "Очень важно чистить нитью боковую часть зуба!!! (На стыке двух зубов)"
+    },
+    {
+      "id": "65d408650ff1e422047b2d8d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Egor Baranov",
+      "datetime": 1547324403,
+      "text": "что-то ты часто болеешь, \u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2d8e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Egor Baranov",
+      "datetime": 1547324409,
+      "text": "береги себя"
+    },
+    {
+      "id": "65d408650ff1e422047b2d8f",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547324425,
+      "text": "у бобука интернет всегда конченный"
+    },
+    {
+      "id": "65d408650ff1e422047b2d90",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1547324428,
+      "text": "Инет у Бобука тоже болеет."
+    },
+    {
+      "id": "65d408650ff1e422047b2d91",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "bubuger",
+      "datetime": 1547324430,
+      "text": "температура по 39 в течении 4 часов штырит не подецки\u003cbr/\u003eгалюники"
+    },
+    {
+      "id": "65d408650ff1e422047b2d92",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "MercurieVV",
+      "datetime": 1547324431,
+      "text": "бобук пропадает"
+    },
+    {
+      "id": "65d408650ff1e422047b2d93",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547324434,
+      "text": "Так и не услышим кулстори от бобука"
+    },
+    {
+      "id": "65d408650ff1e422047b2d94",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1547324442,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"mylastnameisboyko_gitlab\" class=\"mention\"\u003e@mylastnameisboyko_gitlab\u003c/span\u003e наверно ростелеком."
+    },
+    {
+      "id": "65d408650ff1e422047b2d95",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547324458,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Mansiper\" class=\"mention\"\u003e@Mansiper\u003c/span\u003e каждый выпуск"
+    },
+    {
+      "id": "65d408650ff1e422047b2d96",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "MercurieVV",
+      "datetime": 1547324464,
+      "text": "ща лучше"
+    },
+    {
+      "id": "65d408650ff1e422047b2d97",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "bubuger",
+      "datetime": 1547324466,
+      "text": "торренты руби"
+    },
+    {
+      "id": "65d408650ff1e422047b2d98",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547324468,
+      "text": "Каналы перебиваются"
+    },
+    {
+      "id": "65d408650ff1e422047b2d99",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ArturK777",
+      "datetime": 1547324483,
+      "text": "Бобук не надо цепляться к соседскому WiFi"
+    },
+    {
+      "id": "65d408650ff1e422047b2d9a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547324486,
+      "text": "БОБУК пингани на большие потери большим пакетом -1472"
+    },
+    {
+      "id": "65d408650ff1e422047b2d9b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "MercurieVV",
+      "datetime": 1547324502,
+      "text": "у бобука дома яндекс хостится"
+    },
+    {
+      "id": "65d408650ff1e422047b2d9c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ArturK777",
+      "datetime": 1547324584,
+      "text": "Меня прёт потому что Новый Год"
+    },
+    {
+      "id": "65d408650ff1e422047b2d9d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547324584,
+      "text": "люди ощущают звуковое давление"
+    },
+    {
+      "id": "65d408650ff1e422047b2d9e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547324640,
+      "text": "если плачет то месячные"
+    },
+    {
+      "id": "65d408650ff1e422047b2d9f",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547324650,
+      "text": "При температуре около 40 я начинаю искромётно шутить"
+    },
+    {
+      "id": "65d408650ff1e422047b2da0",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547324657,
+      "text": "особенно на на частотах до 137Гц"
+    },
+    {
+      "id": "65d408650ff1e422047b2da1",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ArturK777",
+      "datetime": 1547324661,
+      "text": "Отходняк тяжелый с температуры, лучше более традиционные психоделики"
+    },
+    {
+      "id": "65d408650ff1e422047b2da2",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmytro",
+      "datetime": 1547324692,
+      "text": "Галюцинации это хорошо, только организм долго не выдержит так"
+    },
+    {
+      "id": "65d408650ff1e422047b2da3",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547324740,
+      "text": "хрипящим таким голосом"
+    },
+    {
+      "id": "65d408650ff1e422047b2da4",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1547324750,
+      "text": "Стал интересен средний возраст всех слушателей и ведущих."
+    },
+    {
+      "id": "65d408650ff1e422047b2da5",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547324771,
+      "text": "однажды в школьные годы я наблюдал материю в виде струн"
+    },
+    {
+      "id": "65d408650ff1e422047b2da6",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547324826,
+      "text": "Кушайте квашенную капусту с луком и будет всё хорошо!"
+    },
+    {
+      "id": "65d408650ff1e422047b2da7",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547324829,
+      "text": "расскажите про вегетососудистую дистонию!"
+    },
+    {
+      "id": "65d408650ff1e422047b2da8",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547324835,
+      "text": "После того как Бобук начал заниматься в Яндексе здоровьем - стало интересно узнавать от него на данную тему"
+    },
+    {
+      "id": "65d408650ff1e422047b2da9",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1547324853,
+      "text": "бгггг, ВСД дааааа тема!"
+    },
+    {
+      "id": "65d408650ff1e422047b2daa",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547324867,
+      "text": "главное в стоматологии, чтобы был ассистент, который делает всю грязную работу и врач не отвлекается"
+    },
+    {
+      "id": "65d408650ff1e422047b2dab",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Egor Baranov",
+      "datetime": 1547324916,
+      "text": "если у Ксю 15 лет опыта программирования, то получается что она начала карьеру в 3 года? о_О"
+    },
+    {
+      "id": "65d408650ff1e422047b2dac",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "MercurieVV",
+      "datetime": 1547324924,
+      "text": "У него отрицательный опыт"
+    },
+    {
+      "id": "65d408650ff1e422047b2dad",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547324927,
+      "text": "-12 лет"
+    },
+    {
+      "id": "65d408650ff1e422047b2dae",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1547324931,
+      "text": "С какого момента считать опыт? Если в 3 года для Спектрума программы писал - считается ?"
+    },
+    {
+      "id": "65d408650ff1e422047b2daf",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1547324941,
+      "text": "Тогда у меня 30 лет опыта )"
+    },
+    {
+      "id": "65d408650ff1e422047b2db0",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Egor Baranov",
+      "datetime": 1547324954,
+      "text": "так \u003cspan data-link-type=\"mention\" data-screen-name=\"umputun\" class=\"mention\"\u003e@umputun\u003c/span\u003e вроде и накидывает каждый раз, не?"
+    },
+    {
+      "id": "65d408650ff1e422047b2db1",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Rassokhin",
+      "datetime": 1547324957,
+      "text": "Считать профессиональный опыт надо, в области связанной с программированием."
+    },
+    {
+      "id": "65d408650ff1e422047b2db2",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547324961,
+      "text": "==\u0026gt;  --\u0026gt; Официальный кат! - \u003ca href=\"http://news.radio-t.com\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttp://news.radio-t.com\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2db3",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1547324968,
+      "text": "номер!"
+    },
+    {
+      "id": "65d408650ff1e422047b2db4",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547324969,
+      "text": "\u003cstrong\u003ertnumber-bot 💬\u003c/strong\u003e  Выпуск # 632, не гиковский"
+    },
+    {
+      "id": "65d408650ff1e422047b2db5",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "MercurieVV",
+      "datetime": 1547324971,
+      "text": "В 3 года ты программы пИсал а не писАл"
+    },
+    {
+      "id": "65d408650ff1e422047b2db6",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547324978,
+      "text": "номер 631"
+    },
+    {
+      "id": "65d408650ff1e422047b2db7",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547324985,
+      "text": ":D troll face"
+    },
+    {
+      "id": "65d408650ff1e422047b2db8",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547324996,
+      "text": "Ба! Знакомые все лица!"
+    },
+    {
+      "id": "65d408650ff1e422047b2db9",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1547325005,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"MercurieVV\" class=\"mention\"\u003e@MercurieVV\u003c/span\u003e не завидуй"
+    },
+    {
+      "id": "65d408650ff1e422047b2dba",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ingr1",
+      "datetime": 1547325010,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"macwords\" class=\"mention\"\u003e@macwords\u003c/span\u003e ок, ощущения пропорциональны мощности, но нелинейно (звучат они в среднем одинаково, хотя Умпутун \u0026#34;больше\u0026#34;)"
+    },
+    {
+      "id": "65d408650ff1e422047b2dbb",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547325013,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e программу LOAD \u0026#34;\u0026#34;  --\u0026gt;enter?"
+    },
+    {
+      "id": "65d408650ff1e422047b2dbc",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547325035,
+      "text": "\\o/"
+    },
+    {
+      "id": "65d408650ff1e422047b2dbd",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1547325054,
+      "text": "Да, какую-то элементарную хрень, какие-то кружки и линии ещё на экран выводил"
+    },
+    {
+      "id": "65d408650ff1e422047b2dbe",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547325067,
+      "text": "Буду пить кефирчик с вкусняшками"
+    },
+    {
+      "id": "65d408650ff1e422047b2dbf",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "MercurieVV",
+      "datetime": 1547325072,
+      "text": "ну не в 3 же"
+    },
+    {
+      "id": "65d408650ff1e422047b2dc0",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547325092,
+      "text": "Ну шо? CES?"
+    },
+    {
+      "id": "65d408650ff1e422047b2dc1",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Tema",
+      "datetime": 1547325098,
+      "text": "Без 2х месяцев 4 года, так что формально 3"
+    },
+    {
+      "id": "65d408650ff1e422047b2dc2",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547325145,
+      "text": "Телеки в тумбочке самая новинка"
+    },
+    {
+      "id": "65d408650ff1e422047b2dc3",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Andriy Byzhynar (GitHub)",
+      "datetime": 1547325147,
+      "text": "Tesla сбила робота)"
+    },
+    {
+      "id": "65d408650ff1e422047b2dc4",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547325168,
+      "text": "Бобук! бляяя!"
+    },
+    {
+      "id": "65d408650ff1e422047b2dc5",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547325172,
+      "text": ")))"
+    },
+    {
+      "id": "65d408650ff1e422047b2dc6",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Zima",
+      "datetime": 1547325188,
+      "text": "rofl"
+    },
+    {
+      "id": "65d408650ff1e422047b2dc7",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1547325199,
+      "text": "\u003ca href=\"https://loradicarlo.com/pages/cesgenderbias\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://loradicarlo.com/pages/cesgenderbias\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2dc8",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547325200,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Then they took it back. Gender-bias at CES is stifling innovation Everything we do at Lora DiCarlo is rooted in sex-positivity and inclusion. We don’t hide what we do, and we firmly believe that women, non-binary, gender non-conforming, and LGBTQI folks should be vocally claiming our space in ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003e\u003cbr/\u003e    Our Sex Toy Won a CES Robotics Innovation Award, then they took it back – Lora DiCarlo\n  \u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2dc9",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1547325201,
+      "text": "Надо в порнорежиме гуглить же."
+    },
+    {
+      "id": "65d408650ff1e422047b2dca",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "MercurieVV",
+      "datetime": 1547325215,
+      "text": "boston dynamics?"
+    },
+    {
+      "id": "65d408650ff1e422047b2dcb",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547325218,
+      "text": "==\u0026gt;"
+    },
+    {
+      "id": "65d408650ff1e422047b2dcc",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547325219,
+      "text": "массажёр простаты какойто"
+    },
+    {
+      "id": "65d408650ff1e422047b2dcd",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547325224,
+      "text": "Только включаю звук подкаста и первые слова Бобука про ВИБРАТОР !!! )))"
+    },
+    {
+      "id": "65d408650ff1e422047b2dce",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547325237,
+      "text": "На Япе было \u0026#34;зачем морковь в душе?\u0026#34;"
+    },
+    {
+      "id": "65d408650ff1e422047b2dcf",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1547325264,
+      "text": "В CES секса нет!"
+    },
+    {
+      "id": "65d408650ff1e422047b2dd0",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547325271,
+      "text": "дрон массажёр ? О_о"
+    },
+    {
+      "id": "65d408650ff1e422047b2dd1",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547325318,
+      "text": "Ждем вибратор от xiaomi"
+    },
+    {
+      "id": "65d408650ff1e422047b2dd2",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547325340,
+      "text": "\u003ca href=\"https://www.youtube.com/watch?v=vbnySBqioB0\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.youtube.com/watch?v=vbnySBqioB0\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2dd3",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547325342,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Published on May 19, 2008 A press conference by Gary Kasparov is interrupted by a flying penis. ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eGary Kasparov and the Flying Penis - YouTube\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2dd4",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547325343,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"ingr1\" class=\"mention\"\u003e@ingr1\u003c/span\u003e да в том то и дело что он громче по басам, спектроанализатор так показывает, а так как большая мощность сигнала сосредоточена в нижнем диапазоне то умпутун звучит гораздо мощней, лучше всех звук у бобука."
+    },
+    {
+      "id": "65d408650ff1e422047b2dd5",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547325348,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Mansiper\" class=\"mention\"\u003e@Mansiper\u003c/span\u003e Кстати вкурсе, что фраза \u0026#34;В СССР секса нет\u0026#34; была в контексте, что в СССР не показывают порно по телеку!!?? Там просто женщина слово порно не знала!"
+    },
+    {
+      "id": "65d408650ff1e422047b2dd6",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1547325351,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"umputunsCAT\" class=\"mention\"\u003e@umputunsCAT\u003c/span\u003e С синхронизацией на телефон."
+    },
+    {
+      "id": "65d408650ff1e422047b2dd7",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ingr1",
+      "datetime": 1547325379,
+      "text": "Бобук, напомню старую идею по интеграции Алисы и надувных изделий - будет еще веселее"
+    },
+    {
+      "id": "65d408650ff1e422047b2dd8",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Kozlov",
+      "datetime": 1547325402,
+      "text": "кстати унцу можно чуть убавить"
+    },
+    {
+      "id": "65d408650ff1e422047b2dd9",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547325416,
+      "text": "Унцу, да, точно лучше потише"
+    },
+    {
+      "id": "65d408650ff1e422047b2dda",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547325422,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Mansiper\" class=\"mention\"\u003e@Mansiper\u003c/span\u003e счетчик колебаний и калорий. Уровень оргазма можно прикрутить"
+    },
+    {
+      "id": "65d408650ff1e422047b2ddb",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547325448,
+      "text": "может её вообще выключить для интима"
+    },
+    {
+      "id": "65d408650ff1e422047b2ddc",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547325456,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"ingr1\" class=\"mention\"\u003e@ingr1\u003c/span\u003e алису нужно встраивать в секс куклы"
+    },
+    {
+      "id": "65d408650ff1e422047b2ddd",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547325476,
+      "text": "незнаю как у вас у меня на айпаде унца чутка громче сегодня"
+    },
+    {
+      "id": "65d408650ff1e422047b2dde",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547325491,
+      "text": "хотя хрен с ней!"
+    },
+    {
+      "id": "65d408650ff1e422047b2ddf",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547325566,
+      "text": "отключите ктото бобука"
+    },
+    {
+      "id": "65d408650ff1e422047b2de0",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Mansiper",
+      "datetime": 1547325577,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"umputunsCAT\" class=\"mention\"\u003e@umputunsCAT\u003c/span\u003e ещё лучше встроить в фитнес-трекер наравне с анализом сна. Самому было бы интересно отслеживать, когда начал, когда закончил, сколько движений было, сколько энергии ушло. :)"
+    },
+    {
+      "id": "65d408650ff1e422047b2de1",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547325584,
+      "text": "==\u0026gt; The Night Before CES, a Promobot Got Run Over by a Self-Driving Tesla – Adweek - \u003ca href=\"https://www.adweek.com/digital/like-grandma-promobot-got-run-over/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.adweek.com/digital/like-grandma-promobot-got-run-over/\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2de2",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547325605,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"taime\" class=\"mention\"\u003e@taime\u003c/span\u003e мы с друзьями на спектруме делали синтезатор голоса(адаптировали под русский язык, расшифровали его api), визуализации музыки по бордюру и так же переводили ноты в бипы... как же было весело"
+    },
+    {
+      "id": "65d408650ff1e422047b2de3",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Захар",
+      "datetime": 1547325605,
+      "text": "а как же ITunes на телеках, это ж победа"
+    },
+    {
+      "id": "65d408650ff1e422047b2de4",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547325614,
+      "text": "Нужен новый закон робототехники, прото, что бот не может причинить вред другому боту"
+    },
+    {
+      "id": "65d408650ff1e422047b2de5",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547325626,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"zageeeek_twitter\" class=\"mention\"\u003e@zageeeek_twitter\u003c/span\u003e Это поражение"
+    },
+    {
+      "id": "65d408650ff1e422047b2de6",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Denis Zhuravlev",
+      "datetime": 1547325630,
+      "text": "тесла мимо проехала, а робота за веревку дернули"
+    },
+    {
+      "id": "65d408650ff1e422047b2de7",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmytro",
+      "datetime": 1547325650,
+      "text": "Он хотел сбить денег по страховке"
+    },
+    {
+      "id": "65d408650ff1e422047b2de8",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547325654,
+      "text": "Бей своих, чтобы кожанные мешки боялись"
+    },
+    {
+      "id": "65d408650ff1e422047b2de9",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547325658,
+      "text": "пока киборги разбираются между собой, мы можем набраться сил"
+    },
+    {
+      "id": "65d408650ff1e422047b2dea",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Denis Zhuravlev",
+      "datetime": 1547325661,
+      "text": "\u003ca href=\"https://electrek.co/2019/01/08/tesla-crash-robot-pr-stunt-media/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://electrek.co/2019/01/08/tesla-crash-robot-pr-stunt-media/\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2deb",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547325663,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  A company has staged a Tesla accident for what appears to be a PR stunt and several media outlets have bought into it – propagating some misinformation about Tesla’s autonomous driving capabilities. A Russian company called Promobot, which is commercializing a humanoid robot for businesses, is ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eA robot company stages Tesla crash as a PR stunt, media buys it - Electrek\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2dec",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Захар",
+      "datetime": 1547325672,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"pasha-gooff\" class=\"mention\"\u003e@pasha-gooff\u003c/span\u003e почему?"
+    },
+    {
+      "id": "65d408650ff1e422047b2ded",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547325686,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"zageeeek_twitter\" class=\"mention\"\u003e@zageeeek_twitter\u003c/span\u003e Apple прогнулись"
+    },
+    {
+      "id": "65d408650ff1e422047b2dee",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Захар",
+      "datetime": 1547325731,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"pasha-gooff\" class=\"mention\"\u003e@pasha-gooff\u003c/span\u003e но пользователи же в итоге выиграли"
+    },
+    {
+      "id": "65d408650ff1e422047b2def",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547325908,
+      "text": "Вороны каркают на фоне?"
+    },
+    {
+      "id": "65d408650ff1e422047b2df0",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547326205,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"umputunsCAT\" class=\"mention\"\u003e@umputunsCAT\u003c/span\u003e хватит кушать таблетки"
+    },
+    {
+      "id": "65d408650ff1e422047b2df1",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547326246,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"mylastnameisboyko_gitlab\" class=\"mention\"\u003e@mylastnameisboyko_gitlab\u003c/span\u003e перестало"
+    },
+    {
+      "id": "65d408650ff1e422047b2df2",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547326276,
+      "text": "wow процессоры разводить? трассировку логики процессора в кристалле???"
+    },
+    {
+      "id": "65d408650ff1e422047b2df3",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547326339,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"umputunsCAT\" class=\"mention\"\u003e@umputunsCAT\u003c/span\u003e значит отпустило"
+    },
+    {
+      "id": "65d408650ff1e422047b2df4",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547326430,
+      "text": "==\u0026gt; New year, new GitHub: Announcing unlimited free private repos and unified Enterprise offering | The GitHub Blog - \u003ca href=\"https://blog.github.com/2019-01-07-new-year-new-github/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://blog.github.com/2019-01-07-new-year-new-github/\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2df5",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547326628,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"umputun\" class=\"mention\"\u003e@umputun\u003c/span\u003e так ? \u003ca href=\"http://pages.cs.wisc.edu/~cain/images/diephotos/STI_Cell.jpg\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttp://pages.cs.wisc.edu/~cain/images/diephotos/STI_Cell.jpg\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2df6",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547326657,
+      "text": "Там Ксюша что-то говорила?"
+    },
+    {
+      "id": "65d408650ff1e422047b2df7",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Stas",
+      "datetime": 1547326673,
+      "text": "А кто-то щупал github actions для ci уже?"
+    },
+    {
+      "id": "65d408650ff1e422047b2df8",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547326719,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"pasha-gooff\" class=\"mention\"\u003e@pasha-gooff\u003c/span\u003e перебивающий дух грея всевился в них"
+    },
+    {
+      "id": "65d408650ff1e422047b2df9",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Volodymyr",
+      "datetime": 1547326851,
+      "text": "у меня также как в umputun, двє organization"
+    },
+    {
+      "id": "65d408650ff1e422047b2dfa",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547326894,
+      "text": "А потом американцы стырят все яндексовые разработки..."
+    },
+    {
+      "id": "65d408650ff1e422047b2dfb",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmytro",
+      "datetime": 1547326899,
+      "text": "сейчас ещё статусы есть в github"
+    },
+    {
+      "id": "65d408650ff1e422047b2dfc",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Pavel Krasnikov",
+      "datetime": 1547327072,
+      "text": "Умпутун закурил? Голос с дико-западной хрипотцой."
+    },
+    {
+      "id": "65d408650ff1e422047b2dfd",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547327089,
+      "text": "Посмотрите на Фейсбук, явно средние писали..."
+    },
+    {
+      "id": "65d408650ff1e422047b2dfe",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547327279,
+      "text": "Счастливые люди там в долине! Тут, что не день, то новый проект или новое решение!"
+    },
+    {
+      "id": "65d408650ff1e422047b2dff",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Egor Baranov",
+      "datetime": 1547327295,
+      "text": "в америке проблема уволить программиста? о_О"
+    },
+    {
+      "id": "65d408650ff1e422047b2e00",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Egor Baranov",
+      "datetime": 1547327301,
+      "text": "в кино врут что ли?"
+    },
+    {
+      "id": "65d408650ff1e422047b2e01",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmytro",
+      "datetime": 1547327424,
+      "text": "Может программист врёт просто?"
+    },
+    {
+      "id": "65d408650ff1e422047b2e02",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547327429,
+      "text": "Три года  и архитектор, хочу к тебе в подаваны!"
+    },
+    {
+      "id": "65d408650ff1e422047b2e03",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547327445,
+      "text": "==\u0026gt; Amazon DocumentDB (with MongoDB compatibility) - \u003ca href=\"https://aws.amazon.com/documentdb/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://aws.amazon.com/documentdb/\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e04",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Paul",
+      "datetime": 1547327551,
+      "text": "wowtf"
+    },
+    {
+      "id": "65d408650ff1e422047b2e05",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547328554,
+      "text": "==\u0026gt; AWS gives open source the middle finger - \u003ca href=\"https://techcrunch.com/2019/01/09/aws-gives-open-source-the-middle-finger/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://techcrunch.com/2019/01/09/aws-gives-open-source-the-middle-finger/\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e06",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547329009,
+      "text": "say!"
+    },
+    {
+      "id": "65d408650ff1e422047b2e07",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547329011,
+      "text": "\u003cem\u003e Каждый французский солдат носит в своем ранце маршальский жезл.\u003c/em\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e08",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547329071,
+      "text": "==\u0026gt; Google Chrome to start blocking intrusive ads worldwide - \u003ca href=\"https://mashable.com/article/google-chrome-block-intrusive-ads-worldwide/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://mashable.com/article/google-chrome-block-intrusive-ads-worldwide/\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e09",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547329105,
+      "text": "google продвигает свою рекламу"
+    },
+    {
+      "id": "65d408650ff1e422047b2e0a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmytro",
+      "datetime": 1547329118,
+      "text": "как и яндекс со своим браузером"
+    },
+    {
+      "id": "65d408650ff1e422047b2e0b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547329208,
+      "text": "кстати бобук как то спрашивал- как создать рандомный неповторяющийся идентификатор для рекламы, вижу удалось (( некоторая яндекс реклама не блокируется адблоком"
+    },
+    {
+      "id": "65d408650ff1e422047b2e0c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547329209,
+      "text": "\u003cstrong\u003ebrackets-bot 💬\u003c/strong\u003e  ))\u003cbr/\u003eЗакрывай скобки, \u003cspan data-link-type=\"mention\" data-screen-name=\"macwords\" class=\"mention\"\u003e@macwords\u003c/span\u003e !!!"
+    },
+    {
+      "id": "65d408650ff1e422047b2e0d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547329279,
+      "text": "opera"
+    },
+    {
+      "id": "65d408650ff1e422047b2e0e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547329301,
+      "text": "опера кстати воскресла в виде нового браузера"
+    },
+    {
+      "id": "65d408650ff1e422047b2e0f",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547329321,
+      "text": "Когда?"
+    },
+    {
+      "id": "65d408650ff1e422047b2e10",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547329322,
+      "text": "\u003cem\u003e\u003ca href=\"https://radio-t.com/online/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003eкаждую субботу, 23:00 мск\u003c/a\u003e\u003c/em\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e11",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547329332,
+      "text": "Ахаха"
+    },
+    {
+      "id": "65d408650ff1e422047b2e12",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547329362,
+      "text": "OTTER"
+    },
+    {
+      "id": "65d408650ff1e422047b2e13",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547329398,
+      "text": "\u003ca href=\"https://otter-browser.org/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://otter-browser.org/\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e14",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547329401,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  News Weekly report \u003ca target=\"_blank\" data-link-type=\"issue\" data-issue=\"262\" class=\"issue\"\u003e#262\u003c/a\u003e (2019-01-07) Still working to resolve the packaging crisis: 11 commits by two authors,four new issues (1 closed),168 issues still open (including 6 bugs). First stable version has been released! Not all planned features were finished in time, but hopefully at least some of ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eOtter Browser\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e15",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547329401,
+      "text": "Когда научатся вырезать рекламу букмекеров из пиратских фильмов?"
+    },
+    {
+      "id": "65d408650ff1e422047b2e16",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547329453,
+      "text": "НУ как бы мы  и так смотрим пиратку, грех жаловатся"
+    },
+    {
+      "id": "65d408650ff1e422047b2e17",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547329561,
+      "text": "adservice.google.ru (1)\u003cbr/\u003eplatform.twitter.com (1)\u003cbr/\u003essl.google-analytics.com (1)\u003cbr/\u003emc.yandex.ru (1)\u003cbr/\u003eradio-t.com (6)\u003cbr/\u003ecdn.radio-t.com (7)\u003cbr/\u003eremark42.radio-t.com (2)\u003cbr/\u003esecurepubads.g.doubleclick.net (1)\u003cbr/\u003eadservice.google.com (1)\u003cbr/\u003egoogletagservices.com (1)"
+    },
+    {
+      "id": "65d408650ff1e422047b2e18",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547329590,
+      "text": "remark42?"
+    },
+    {
+      "id": "65d408650ff1e422047b2e19",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547329703,
+      "text": "Да жопа полная"
+    },
+    {
+      "id": "65d408650ff1e422047b2e1a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547329712,
+      "text": "Я потеряю кучу бабла"
+    },
+    {
+      "id": "65d408650ff1e422047b2e1b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "battlmonstr",
+      "datetime": 1547329715,
+      "text": "уроды они evilcorp"
+    },
+    {
+      "id": "65d408650ff1e422047b2e1c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547329738,
+      "text": "Будем в сериалах слушать \u0026#34;ставки на спорт\u0026#34;!!!"
+    },
+    {
+      "id": "65d408650ff1e422047b2e1d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547329777,
+      "text": "да нет первые 4 норм"
+    },
+    {
+      "id": "65d408650ff1e422047b2e1e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547329807,
+      "text": "==\u0026gt; How developers will work in 2019 - \u003ca href=\"https://thenextweb.com/dd/2019/01/01/how-developers-will-work-in-2019/?utm_campaign=OGshare\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://thenextweb.com/dd/2019/01/01/how-developers-will-work-in-2019/?utm_campaign=OGshare\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e1f",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmytro",
+      "datetime": 1547330292,
+      "text": "Это как программирование wordpress плагинами"
+    },
+    {
+      "id": "65d408650ff1e422047b2e20",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmitry Polishchuk",
+      "datetime": 1547330370,
+      "text": "Программирование - это как в 1С ©Bobuk"
+    },
+    {
+      "id": "65d408650ff1e422047b2e21",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Volodymyr",
+      "datetime": 1547330425,
+      "text": "и в конце конце появится позиция как Jira admin, но такое же появитсья для других сервисов"
+    },
+    {
+      "id": "65d408650ff1e422047b2e22",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Paul",
+      "datetime": 1547330595,
+      "text": "Но банджи не были частью активижна."
+    },
+    {
+      "id": "65d408650ff1e422047b2e23",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Paul",
+      "datetime": 1547330611,
+      "text": "\u0026#34; In April 2010, Bungie announced that it was entering into a 10-year publishing agreement with publisher Activision Blizzard\u0026#34;"
+    },
+    {
+      "id": "65d408650ff1e422047b2e24",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "bubuger",
+      "datetime": 1547330624,
+      "text": "blue book"
+    },
+    {
+      "id": "65d408650ff1e422047b2e25",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Alexander Kozlov",
+      "datetime": 1547330631,
+      "text": "Проект засекречен"
+    },
+    {
+      "id": "65d408650ff1e422047b2e26",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547330681,
+      "text": "==\u0026gt; OpenNews: Выпуск RancherOS 1.5, ОС на базе контейнерной изоляции  - \u003ca href=\"http://www.opennet.ru/opennews/art.shtml?num=49877\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttp://www.opennet.ru/opennews/art.shtml?num=49877\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e27",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "bubuger",
+      "datetime": 1547330721,
+      "text": "Малкович, в «Новом Папе» (The New Pope) будет =)"
+    },
+    {
+      "id": "65d408650ff1e422047b2e28",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmytro",
+      "datetime": 1547330769,
+      "text": "Это место работа?"
+    },
+    {
+      "id": "65d408650ff1e422047b2e29",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "xtwist",
+      "datetime": 1547330777,
+      "text": "самая смешная шутка Ксющи за последние N лет?)"
+    },
+    {
+      "id": "65d408650ff1e422047b2e2a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "xtwist",
+      "datetime": 1547330782,
+      "text": "хрюкаю как сволочь"
+    },
+    {
+      "id": "65d408650ff1e422047b2e2b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Rustam Gilyaziev",
+      "datetime": 1547330881,
+      "text": "или утренник"
+    },
+    {
+      "id": "65d408650ff1e422047b2e2c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547330994,
+      "text": "Мне в ранчере даже предлогали индивидуальное обучение с их менеджером и главное бессплатно"
+    },
+    {
+      "id": "65d408650ff1e422047b2e2d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547331011,
+      "text": "Там то ли час то ли два рассказывают о ранчере"
+    },
+    {
+      "id": "65d408650ff1e422047b2e2e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547331023,
+      "text": "Но я так и не попал туда"
+    },
+    {
+      "id": "65d408650ff1e422047b2e2f",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Maverick Crank GRey",
+      "datetime": 1547331154,
+      "text": "Позовите lemonjet, она вам все расскажет"
+    },
+    {
+      "id": "65d408650ff1e422047b2e30",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Maverick Crank GRey",
+      "datetime": 1547331165,
+      "text": "Про ранчер"
+    },
+    {
+      "id": "65d408650ff1e422047b2e31",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Maverick Crank GRey",
+      "datetime": 1547331227,
+      "text": "\u003ca href=\"https://twitter.com/Lemonjet\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://twitter.com/Lemonjet\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e32",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1547331299,
+      "text": "\u003ca href=\"https://www.youtube.com/watch?v=gfWjsKsEry0\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.youtube.com/watch?v=gfWjsKsEry0\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e33",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547331301,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Watch Queue Queue Watch QueueQueue The next video is ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eRiding in a Driverless Taxi at CES 2019! - YouTube\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e34",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547331381,
+      "text": "==\u0026gt; VLC gets Airplay soon: what 3 billion downloads mean for the app - \u003ca href=\"https://www.slashgear.com/vlc-gets-airplay-soon-what-3-billion-downloads-mean-for-the-app-10561306/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.slashgear.com/vlc-gets-airplay-soon-what-3-billion-downloads-mean-for-the-app-10561306/\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e35",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547331419,
+      "text": "VLC популярный потому что из него удобно МОДЫ делать"
+    },
+    {
+      "id": "65d408650ff1e422047b2e36",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547331453,
+      "text": "его можно сделать быстро до неузнаваемости под себя"
+    },
+    {
+      "id": "65d408650ff1e422047b2e37",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmytro",
+      "datetime": 1547331458,
+      "text": "попробуйте iina \u003ca href=\"https://github.com/iina/iina\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://github.com/iina/iina\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e38",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547331459,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  README. md IINAIINA is the modern video player for macOS. Website ·Releases ·Telegram Group FeaturesBased on mpv, which provides the best decoding capacity on macOSDesigned for modern macOS (10.11+), aims to offer the best user experienceAll the features you need for videos, audios, subtitles, ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eGitHub - iina/iina: The modern video player for macOS.\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e39",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Maverick Crank GRey",
+      "datetime": 1547331471,
+      "text": "Я вас сейчас с vlc слушаю"
+    },
+    {
+      "id": "65d408650ff1e422047b2e3a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547331479,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Maverick-Crank-GRey\" class=\"mention\"\u003e@Maverick-Crank-GRey\u003c/span\u003e =)"
+    },
+    {
+      "id": "65d408650ff1e422047b2e3b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Maverick Crank GRey",
+      "datetime": 1547331498,
+      "text": "Chromecast же"
+    },
+    {
+      "id": "65d408650ff1e422047b2e3c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Semior001",
+      "datetime": 1547331564,
+      "text": "itunes?"
+    },
+    {
+      "id": "65d408650ff1e422047b2e3d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547331569,
+      "text": "уже 2 года слушаю vlc"
+    },
+    {
+      "id": "65d408650ff1e422047b2e3e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547331631,
+      "text": "\u003cp\u003eсоздал  плейлист  такой \u003c/p\u003e\u003ch1\u003eEXTM3U\u003c/h1\u003e\n\u003ch1\u003eEXTINF:0,radio-t\u003c/h1\u003e\n\u003cp\u003e\u003ca href=\"http://stream.radio-t.com/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttp://stream.radio-t.com/\u003c/a\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e3f",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Maverick Crank GRey",
+      "datetime": 1547331646,
+      "text": "А зачем качать? Я стримлю."
+    },
+    {
+      "id": "65d408650ff1e422047b2e40",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Evgeny Shevchenko",
+      "datetime": 1547331668,
+      "text": "Я смотрю видео ютуба в  VLC, если много рекламы достает. На андроиде."
+    },
+    {
+      "id": "65d408650ff1e422047b2e41",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547331724,
+      "text": "во, я так тоже делал, но не компе непомню как прямую ссылку получать ютуба"
+    },
+    {
+      "id": "65d408650ff1e422047b2e42",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547331734,
+      "text": "Я на айпаде юзаю VLC !!"
+    },
+    {
+      "id": "65d408650ff1e422047b2e43",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Flash",
+      "datetime": 1547331759,
+      "text": "Я не знаю другого способа соединиться с моим роутерным диском кроме VLC"
+    },
+    {
+      "id": "65d408650ff1e422047b2e44",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547331766,
+      "text": "на айпад коди норм"
+    },
+    {
+      "id": "65d408650ff1e422047b2e45",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547331873,
+      "text": "нееее xbmc"
+    },
+    {
+      "id": "65d408650ff1e422047b2e46",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547331883,
+      "text": "Ace stream на vlc какраз"
+    },
+    {
+      "id": "65d408650ff1e422047b2e47",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "bubuger",
+      "datetime": 1547331909,
+      "text": "Soda player"
+    },
+    {
+      "id": "65d408650ff1e422047b2e48",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547331927,
+      "text": "==\u0026gt; Темы слушателей 632 - \u003ca href=\"https://radio-t.com/p/2019/01/08/prep-632/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://radio-t.com/p/2019/01/08/prep-632/\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e49",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "umputunsCAT",
+      "datetime": 1547331932,
+      "text": "А вообще есть вконтакте"
+    },
+    {
+      "id": "65d408650ff1e422047b2e4a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547332020,
+      "text": "у меня айпед старый, я нищеброд."
+    },
+    {
+      "id": "65d408650ff1e422047b2e4b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547332060,
+      "text": "Что за статья"
+    },
+    {
+      "id": "65d408650ff1e422047b2e4c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547332073,
+      "text": "ссылочку плиз в чат, если можно"
+    },
+    {
+      "id": "65d408650ff1e422047b2e4d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547332126,
+      "text": "\u003ca href=\"https://drive.google.com/file/d/1GmnFrPS626tdn2LVGGLnTHNjJ_F-ELkE/view?usp=sharing\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://drive.google.com/file/d/1GmnFrPS626tdn2LVGGLnTHNjJ_F-ELkE/view?usp=sharing\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e4e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547332128,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Sign inMain ...\u003c/p\u003e\u003cp\u003e  _IMG_20190113\u003cem\u003e042355.jpg - Google Drive\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e4f",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1547332163,
+      "text": "апт и линуксовые пакетные менеджеры дерьмо собачее на самом деле"
+    },
+    {
+      "id": "65d408650ff1e422047b2e50",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Andrew Medvedev",
+      "datetime": 1547332165,
+      "text": "brew вроде пермишны на системные директории меняет"
+    },
+    {
+      "id": "65d408650ff1e422047b2e51",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Andrew Medvedev",
+      "datetime": 1547332178,
+      "text": "?"
+    },
+    {
+      "id": "65d408650ff1e422047b2e52",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1547332192,
+      "text": "с нетерпением жду когда снапы и флатпаки заборят традиционные репы"
+    },
+    {
+      "id": "65d408650ff1e422047b2e53",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1547332200,
+      "text": "или хоумбрю"
+    },
+    {
+      "id": "65d408650ff1e422047b2e54",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1547332208,
+      "text": "сделает это вместо снапов"
+    },
+    {
+      "id": "65d408650ff1e422047b2e55",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Maverick Crank GRey",
+      "datetime": 1547332223,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Erusy\" class=\"mention\"\u003e@Erusy\u003c/span\u003e, а ты не жди! Закатай рукава и помогай!"
+    },
+    {
+      "id": "65d408650ff1e422047b2e56",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Andrew Medvedev",
+      "datetime": 1547332225,
+      "text": "без гуя"
+    },
+    {
+      "id": "65d408650ff1e422047b2e57",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Andrew Medvedev",
+      "datetime": 1547332226,
+      "text": "ага"
+    },
+    {
+      "id": "65d408650ff1e422047b2e58",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1547332312,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"Maverick-Crank-GRey\" class=\"mention\"\u003e@Maverick-Crank-GRey\u003c/span\u003e а как помогать?"
+    },
+    {
+      "id": "65d408650ff1e422047b2e59",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1547332484,
+      "text": "Добавлены встроенные реализации команд rm, stat, seq и fdflags;"
+    },
+    {
+      "id": "65d408650ff1e422047b2e5a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547332816,
+      "text": "блин почему то гуглшаринг фото не удаляет gps_extif"
+    },
+    {
+      "id": "65d408650ff1e422047b2e5b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ArturK777",
+      "datetime": 1547332903,
+      "text": "троллейбуса из буханки не хватает"
+    },
+    {
+      "id": "65d408650ff1e422047b2e5c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547333336,
+      "text": "102GB за прошлый месяц потратил"
+    },
+    {
+      "id": "65d408650ff1e422047b2e5d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547333364,
+      "text": "11725руб"
+    },
+    {
+      "id": "65d408650ff1e422047b2e5e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547333365,
+      "text": "\u003cstrong\u003emoney-bot 💬\u003c/strong\u003e  \u003cspan data-link-type=\"mention\" data-screen-name=\"macwords\" class=\"mention\"\u003e@macwords\u003c/span\u003e упомянул 11 725 RUB\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth style=\"text-align:center\"\u003eRUB\u003c/th\u003e\n\u003cth style=\"text-align:center\"\u003e11725\u003c/th\u003e\n\u003cth style=\"text-align:center\"\u003eКурсы\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eUSD\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e175.28\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e0.01\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eEUR\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e152.82\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e0.01\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eUAH\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e4 956.10\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e0.42\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eBYN\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e376.90\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e0.03\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eBTC\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e0.05\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e0.00\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e65",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "mellafon",
+      "datetime": 1547333393,
+      "text": "Никогда не считал трафик"
+    },
+    {
+      "id": "65d408650ff1e422047b2e66",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547333400,
+      "text": "а он в винде считается сам"
+    },
+    {
+      "id": "65d408650ff1e422047b2e67",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Andriy Byzhynar (GitHub)",
+      "datetime": 1547333405,
+      "text": "65$ AT\u0026amp;T unlimited calls \u0026amp; internet"
+    },
+    {
+      "id": "65d408650ff1e422047b2e68",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547333405,
+      "text": "Тоже само"
+    },
+    {
+      "id": "65d408650ff1e422047b2e69",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547333406,
+      "text": "\u003cstrong\u003emoney-bot 💬\u003c/strong\u003e  \u003cspan data-link-type=\"mention\" data-screen-name=\"AByzhynar\" class=\"mention\"\u003e@AByzhynar\u003c/span\u003e упомянул 65 USD\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth style=\"text-align:center\"\u003eUSD\u003c/th\u003e\n\u003cth style=\"text-align:center\"\u003e65\u003c/th\u003e\n\u003cth style=\"text-align:center\"\u003eКурсы\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eEUR\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e56.67\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e0.87\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eUAH\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e1 837.94\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e28.28\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eRUB\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e4 348.16\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e66.89\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eBYN\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e139.77\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e2.15\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd style=\"text-align:center\"\u003eBTC\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e0.02\u003c/td\u003e\n\u003ctd style=\"text-align:center\"\u003e0.00\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e70",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547333426,
+      "text": "надо говорить в процентах от зарплаты!!"
+    },
+    {
+      "id": "65d408650ff1e422047b2e71",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547333434,
+      "text": "Хехе"
+    },
+    {
+      "id": "65d408650ff1e422047b2e72",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547333456,
+      "text": "Наверно тогда от средней по стране"
+    },
+    {
+      "id": "65d408650ff1e422047b2e73",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547333501,
+      "text": "Ну разве что вышло Го 1.12"
+    },
+    {
+      "id": "65d408650ff1e422047b2e74",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547333526,
+      "text": "Вот что было интересное на этой неделе"
+    },
+    {
+      "id": "65d408650ff1e422047b2e75",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547333554,
+      "text": "Жаль что не закинул в темы там вроде GC стал работать быстрее"
+    },
+    {
+      "id": "65d408650ff1e422047b2e76",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547333580,
+      "text": "И обещали там модулипочинить а то они падали изза несовместимости либ"
+    },
+    {
+      "id": "65d408650ff1e422047b2e77",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ArturK777",
+      "datetime": 1547333745,
+      "text": "Скоро либо настанет синергия либо будем в раю"
+    },
+    {
+      "id": "65d408650ff1e422047b2e78",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547333902,
+      "image_url": "https://drive.google.com/file/d/1Ox5HWSncUhgHZiZbKUe33JJAGn4V4R2s/view?usp=sharing",
+      "text": ""
+    },
+    {
+      "id": "65d408650ff1e422047b2e79",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547333904,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Sign inMain ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eфотография.PNG - Google Drive\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e7a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547334077,
+      "text": "png не работает \u003ca href=\"https://drive.google.com/file/d/1Ox5HWSncUhgHZiZbKUe33JJAGn4V4R2s/view?usp=sharing\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003epng_scr\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e7b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547334078,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Sign inMain ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eфотография.PNG - Google Drive\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e7c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ArturK777",
+      "datetime": 1547334108,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"macwords\" class=\"mention\"\u003e@macwords\u003c/span\u003e давно заметил"
+    },
+    {
+      "id": "65d408650ff1e422047b2e7d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ArturK777",
+      "datetime": 1547334211,
+      "text": "\u003ca href=\"http://ip-scan.ru\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttp://ip-scan.ru\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e7e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547334213,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  На сайте публикуются фотографии с видео камер, которые подключены к интернету с паролем по умолчанию. Многие из них установлены в кафе, магазинах, на промышленных объектах, парковках, квартирах,  и так далее. На фотографиях есть модель и местоположение камеры. Чтобы подключаться к камерам ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eОткрытые IP камеры мира — Подсматриваем в камеры видео наблюдения\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e7f",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "matrixbot",
+      "datetime": 1547334365,
+      "text": "\u003ccode\u003edskrylnikov\u003c/code\u003e Пошёл искать камеру бобука..."
+    },
+    {
+      "id": "65d408650ff1e422047b2e80",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547334392,
+      "text": "новый баг какой то \u003ca href=\"https://xakep.ru/2019/01/10/side-channel-attack/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://xakep.ru/2019/01/10/side-channel-attack/\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e81",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547334394,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Сводная группа экспертов из Грацского технического университета, Бостонского университета, а также компаний NetApp, CrowdStrike и Intel обнародовала доклад, посвященный новой атаке по стороннему каналу (side-channel). Данная методика отличается от других подобных атак и вариаций на тему Meltdown и ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eSide-channel атака, связанная со страничной памятью, работает против Windows и Linux - «Хакер»\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e82",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmytro",
+      "datetime": 1547334537,
+      "text": "они тоже люди"
+    },
+    {
+      "id": "65d408650ff1e422047b2e83",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Volodymyr Tartynskyi",
+      "datetime": 1547334543,
+      "text": "хипстота"
+    },
+    {
+      "id": "65d408650ff1e422047b2e84",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Paul",
+      "datetime": 1547334565,
+      "text": "Это же идеально - на собеседовании рубиста спрашивать про питон."
+    },
+    {
+      "id": "65d408650ff1e422047b2e85",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1547334575,
+      "text": "про архитектуру бекэнда и паттерны"
+    },
+    {
+      "id": "65d408650ff1e422047b2e86",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547334695,
+      "text": "На новом сайте закладки (метки) времени обязательно!"
+    },
+    {
+      "id": "65d408650ff1e422047b2e87",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547334719,
+      "text": "Этот плеер который в Ghromium просто издевательство!"
+    },
+    {
+      "id": "65d408650ff1e422047b2e88",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmytro",
+      "datetime": 1547334749,
+      "text": "думаю руби не сильно от джава архитектора будет отличаться"
+    },
+    {
+      "id": "65d408650ff1e422047b2e89",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Andrei Sosnov",
+      "datetime": 1547334781,
+      "text": "В принципе, гугл может в аудио-капчу добавлять фоном звук, в котором кодировать уник.последовательность, а в сервисе распознования звука проверять, что ее нет."
+    },
+    {
+      "id": "65d408650ff1e422047b2e8a",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547334825,
+      "text": "руби японец какойто придумал =) всё что я о нём знаю, и ещё что много статик генераторов на нём написано"
+    },
+    {
+      "id": "65d408650ff1e422047b2e8b",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "ArturK777",
+      "datetime": 1547334933,
+      "text": "Грэй не забыт, бородатая байка"
+    },
+    {
+      "id": "65d408650ff1e422047b2e8c",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547334995,
+      "text": "Я пожалуй с простудой посижу чем без ноги"
+    },
+    {
+      "id": "65d408650ff1e422047b2e8d",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1547335000,
+      "text": "нормально звучит вроде"
+    },
+    {
+      "id": "65d408650ff1e422047b2e8e",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Igor",
+      "datetime": 1547335018,
+      "text": "Спасибо за подкаст"
+    },
+    {
+      "id": "65d408650ff1e422047b2e8f",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Dmytro",
+      "datetime": 1547335023,
+      "text": "Пока"
+    },
+    {
+      "id": "65d408650ff1e422047b2e90",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Erusy",
+      "datetime": 1547335037,
+      "text": "руби как PHP в радиоте стал, через выпуск хоронят"
+    },
+    {
+      "id": "65d408650ff1e422047b2e91",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547335038,
+      "text": "\u003cstrong\u003eПятиминутка PHP 💬\u003c/strong\u003e  Существует заблуждение, что на каждый запрос PHP заново интерпретирует весь код. На самом деле при первом обращении исходники компилируются в байт-код, который сохраняется в памяти Opcache. При последующих обращениях используется уже закешированный байт-код. По умолчанию проверка исходников на наличие новых происходит не чаще чем раз в 2 секунды, но эту проверку можно вообще отключить и всегда использовать скомпилированный и закешированный байт-код."
+    },
+    {
+      "id": "65d408650ff1e422047b2e92",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "macwords",
+      "datetime": 1547335049,
+      "text": "Всем долгих лет. Пока"
+    },
+    {
+      "id": "65d408650ff1e422047b2e93",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "host",
+      "author_name": "Grigory Bakunov",
+      "datetime": 1547335112,
+      "text": "\u003ca href=\"https://www.youtube.com/watch?v=DuxvdWCquaM\u0026amp;feature=youtu.be\" rel=\"nofollow noopener noreferrer\" target=\"_blank\" class=\"link\"\u003ehttps://www.youtube.com/watch?v=DuxvdWCquaM\u0026amp;feature=youtu.be\u003c/a\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e94",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "bot",
+      "author_name": "радио-т бот",
+      "datetime": 1547335114,
+      "text": "\u003cp\u003e\u003cstrong\u003eexcerpt 💬\u003c/strong\u003e  Published on Jan 12, 2019 она сказала \u0026#34;ДА!\u0026#34; :))))) Category ...\u003c/p\u003e\u003cp\u003e  \u003cem\u003eСделал предложение в Factorio - YouTube\u003c/em\u003e\u003c/p\u003e"
+    },
+    {
+      "id": "65d408650ff1e422047b2e95",
+      "issue": 632,
+      "type": "chat",
+      "author_type": "listener",
+      "author_name": "Olek",
+      "datetime": 1547335563,
+      "text": "\u003cspan data-link-type=\"mention\" data-screen-name=\"bobuk\" class=\"mention\"\u003e@bobuk\u003c/span\u003e соундтреки в игре просто жесть"
+    }
+  ]
+}
